@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>A Machine Learning-Based Prediction System for Unpredictable Public Bus Travel Times | CSE-466</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="RouteWise home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span>RouteWise<span class="brand-dot">.</span></span>
+      </a>
+      <span class="course-tag">CSE-466 <span>·</span> Python Based Project</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span> CHITTAGONG, BANGLADESH</p>
+          <h1>A smarter estimate<br>for the <span>unpredictable</span>.</h1>
+          <p class="hero-description">Plan your bus trip with machine learning. See how route, traffic and weather may shape your journey across Chattogram.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="map-line line-one"></div><div class="map-line line-two"></div>
+          <div class="map-node node-one"></div><div class="map-node node-two"></div>
+          <div class="map-pin"><span>↗</span></div>
+          <div class="art-label">CTG <span>→</span> 24.9°N</div>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <div class="panel prediction-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-kicker">TRIP PLANNER</p>
+              <h2>Predict your journey</h2>
+            </div>
+            <span class="step-badge">01</span>
+          </div>
+          <form id="prediction-form">
+            <label class="field-label" for="route">Bus route</label>
+            <div class="select-wrap route-select">
+              <span class="field-icon" aria-hidden="true">↗</span>
+              <select id="route" name="route" required>
+                {% for route, distance in routes.items() %}
+                <option value="{{ route }}" data-distance="{{ distance }}">{{ route }}</option>
+                {% endfor %}
+              </select>
+              <span class="select-chevron">⌄</span>
+            </div>
+            <div class="route-meta">
+              <span><span class="meta-icon">⌁</span> Route distance <strong id="distance-value">6.5 km</strong></span>
+              <span id="rush-badge" class="rush-badge"><span></span> Rush hour</span>
+            </div>
+
+            <div class="field-row">
+              <div>
+                <label class="field-label" for="traffic">Traffic level</label>
+                <div class="select-wrap"><select id="traffic" name="traffic">
+                  <option>Low</option><option selected>Medium</option><option>High</option><option>Severe</option>
+                </select><span class="select-chevron">⌄</span></div>
+              </div>
+              <div>
+                <label class="field-label" for="weather">Weather</label>
+                <div class="select-wrap"><select id="weather" name="weather">
+                  <option selected>Clear</option><option>Cloudy</option><option>Rainy</option><option>Heavy Rain</option>
+                </select><span class="select-chevron">⌄</span></div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div>
+                <label class="field-label" for="road">Road condition</label>
+                <div class="select-wrap"><select id="road" name="road">
+                  <option selected>Good</option><option>Average</option><option>Poor</option>
+                </select><span class="select-chevron">⌄</span></div>
+              </div>
+              <div>
+                <label class="field-label" for="passenger_load">Passenger load</label>
+                <div class="select-wrap"><select id="passenger_load" name="passenger_load">
+                  <option>Low</option><option selected>Medium</option><option>High</option>
+                </select><span class="select-chevron">⌄</span></div>
+              </div>
+            </div>
+
+            <div class="hour-heading">
+              <label class="field-label" for="departure_hour">Departure time</label>
+              <output id="hour-output" for="departure_hour">08:00 AM</output>
+            </div>
+            <input id="departure_hour" name="departure_hour" type="range" min="6" max="22" value="8" step="1">
+            <div class="range-labels"><span>6:00 AM</span><span>10:00 AM</span><span>2:00 PM</span><span>6:00 PM</span><span>10:00 PM</span></div>
+
+            <button class="submit-button" type="submit"><span>Estimate travel time</span><span class="button-arrow">→</span></button>
+            <p class="form-note">AI-powered estimate · Results are indicative</p>
+          </form>
+        </div>
+
+        <div class="results-column">
+          <section class="panel result-panel" aria-live="polite">
+            <div class="panel-heading result-heading">
+              <div><p class="section-kicker">YOUR TRIP FORECAST</p><h2>Journey estimate</h2></div>
+              <span class="forecast-icon" aria-hidden="true">◷</span>
+            </div>
+            <div id="empty-state" class="empty-state">
+              <div class="empty-illustration" aria-hidden="true"><span>↗</span></div>
+              <h3>Your forecast is waiting</h3>
+              <p>Choose your trip conditions and request an estimate to see the prediction.</p>
+            </div>
+            <div id="result-content" class="result-content" hidden>
+              <div class="estimate-main"><span class="estimate-label">ESTIMATED TRAVEL TIME</span><div><strong id="estimated-time">—</strong><span>min</span></div><p id="result-route">Route name</p></div>
+              <div class="result-stats">
+                <div><span class="stat-icon normal-icon">◷</span><span><small>Normal time</small><strong id="normal-time">— min</strong></span></div>
+                <div><span class="stat-icon delay-icon">↗</span><span><small>Expected delay</small><strong id="delay-time">+— min</strong></span></div>
+              </div>
+              <div id="advisory-box" class="advisory-box"><span class="advisory-symbol">✦</span><div><strong>Travel advisory</strong><p id="advisory-text"></p></div></div>
+            </div>
+            <div id="error-message" class="error-message" role="alert" hidden></div>
+            <div id="loading-state" class="loading-state" hidden><span class="spinner"></span> Calculating your estimate…</div>
+          </section>
+
+          <section class="panel metrics-panel">
+            <div class="panel-heading compact-heading"><div><p class="section-kicker">MODEL PERFORMANCE</p><h2>How accurate is it?</h2></div><span class="step-badge">02</span></div>
+            <div class="metric-cards">
+              <div class="metric-card"><span class="metric-label">MAE</span><strong id="metric-mae">—</strong><small>minutes average error</small></div>
+              <div class="metric-card"><span class="metric-label">RMSE</span><strong id="metric-rmse">—</strong><small>minutes root mean error</small></div>
+              <div class="metric-card"><span class="metric-label">R² SCORE</span><strong id="metric-r2">—</strong><small>variance explained</small></div>
+            </div>
+            <p id="metrics-note" class="metrics-note">Evaluated on held-out trip records.</p>
+          </section>
+        </div>
+      </section>
+
+      <section class="insights-section">
+        <div class="insights-heading"><div><p class="section-kicker">UNDER THE HOOD</p><h2>Model insights</h2></div><p>Random Forest · 2,500 synthetic trip records</p></div>
+        <div class="chart-grid">
+          <article class="panel chart-card"><div class="chart-heading"><div><h3>Actual vs predicted</h3><p>Closer to the line means a better estimate</p></div><span class="chart-index">01</span></div><img src="{{ url_for('static', filename='plots/actual_vs_predicted.png') }}" alt="Scatter plot comparing actual and predicted travel times"></article>
+          <article class="panel chart-card"><div class="chart-heading"><div><h3>Feature importance</h3><p>Held-out R² decrease when each feature is shuffled</p></div><span class="chart-index">02</span></div><img src="{{ url_for('static', filename='plots/feature_importance.png') }}" alt="Permutation feature importance measured on held-out test trips"></article>
+        </div>
+      </section>
+    </main>
+    <footer><span class="brand footer-brand"><span class="brand-mark">R</span><span>RouteWise<span class="brand-dot">.</span></span></span><span>A Machine Learning-Based Prediction System for Unpredictable Public Bus Travel Times</span><span>Chattogram, Bangladesh</span></footer>
+  </div>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

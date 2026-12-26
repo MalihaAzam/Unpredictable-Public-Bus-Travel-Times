@@ -1,0 +1,2501 @@
+Route,Distance_km,Departure_Hour,Is_Rush_Hour,Traffic_Level,Weather,Road_Condition,Passenger_Load,Travel_Time_Min
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Average,Low,44.35
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Average,Medium,56.63
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Good,Medium,52.24
+2 No. Gate to Halishahar,7.5,20,0,Medium,Cloudy,Average,High,33.43
+Bahaddarhat to Agrabad,9.0,19,1,Medium,Clear,Good,Low,36.02
+Nasirabad to EPZ,11.5,18,1,Severe,Clear,Average,Medium,94.54
+Oxygen to Chawkbazar,6.2,8,1,High,Clear,Average,Medium,38.73
+2 No. Gate to Halishahar,7.5,20,0,High,Clear,Good,Medium,36.1
+2 No. Gate to Halishahar,7.5,9,1,Low,Rainy,Average,Medium,33.61
+AK Khan to New Market,9.5,13,0,Medium,Clear,Good,Medium,36.09
+2 No. Gate to Halishahar,7.5,15,0,Medium,Cloudy,Average,Medium,32.7
+AK Khan to New Market,9.5,6,0,Medium,Clear,Average,High,38.93
+2 No. Gate to Halishahar,7.5,6,0,Low,Clear,Average,Medium,24.51
+Nasirabad to EPZ,11.5,17,1,High,Rainy,Good,Low,71.77
+2 No. Gate to Halishahar,7.5,18,1,High,Clear,Average,Low,44.11
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Average,Medium,23.38
+Muradpur to Patenga,18.0,8,1,Severe,Rainy,Average,Low,170.31
+Muradpur to Patenga,18.0,19,1,High,Clear,Good,Low,91.98
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Average,Low,16.12
+GEC Circle to Agrabad,6.5,18,1,High,Clear,,Medium,39.64
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Clear,Average,Medium,37.04
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Clear,Poor,Medium,39.91
+AK Khan to New Market,9.5,16,1,Low,Heavy Rain,Average,High,57.33
+Muradpur to Patenga,18.0,14,0,Medium,Rainy,Average,Medium,89.8
+Nasirabad to EPZ,11.5,11,0,Medium,Clear,Good,High,44.65
+AK Khan to New Market,9.5,8,1,High,Clear,Average,Medium,58.87
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Poor,Low,58.89
+New Market to Bahaddarhat,5.8,15,0,Medium,Rainy,Poor,Medium,34.27
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Poor,Low,59.77
+Muradpur to Patenga,18.0,13,0,Severe,Rainy,Average,High,162.56
+GEC Circle to Agrabad,6.5,14,0,Low,Rainy,Average,Medium,26.21
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Rainy,Good,Low,46.01
+Nasirabad to EPZ,11.5,8,1,Medium,Cloudy,Poor,Low,58.99
+Nasirabad to EPZ,11.5,19,1,Severe,Clear,Good,Low,80.64
+Muradpur to Patenga,18.0,8,1,High,Clear,Average,Medium,106.4
+Oxygen to Chawkbazar,6.2,9,1,Severe,Cloudy,Average,Low,48.12
+Nasirabad to EPZ,11.5,11,0,Medium,Cloudy,Poor,Medium,54.66
+Oxygen to Chawkbazar,6.2,6,0,Medium,Cloudy,Good,Low,22.25
+GEC Circle to Agrabad,6.5,22,0,Medium,Rainy,Poor,Medium,36.52
+2 No. Gate to Halishahar,7.5,6,0,Low,Rainy,Average,Low,27.72
+2 No. Gate to Halishahar,7.5,16,1,Severe,Cloudy,Average,Medium,64.05
+GEC Circle to Agrabad,6.5,17,1,Severe,Clear,Good,Low,42.47
+2 No. Gate to Halishahar,7.5,19,1,Medium,Clear,Average,Low,35.41
+Muradpur to Patenga,18.0,11,0,Low,Rainy,Good,Medium,63.02
+Oxygen to Chawkbazar,6.2,7,0,Low,Clear,Good,Low,17.47
+AK Khan to New Market,9.5,17,1,High,Clear,Average,High,60.91
+AK Khan to New Market,9.5,6,0,Low,Clear,Good,Medium,28.16
+Muradpur to Patenga,18.0,6,0,Medium,Clear,Good,High,70.24
+Oxygen to Chawkbazar,6.2,21,0,Low,Rainy,Poor,High,29.75
+AK Khan to New Market,9.5,19,1,High,Rainy,Good,Medium,63.85
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Average,Low,43.09
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Average,Medium,24.7
+Oxygen to Chawkbazar,6.2,12,0,Medium,Clear,Poor,High,33.1
+2 No. Gate to Halishahar,7.5,11,0,Medium,Rainy,Average,High,39.05
+2 No. Gate to Halishahar,7.5,16,1,Medium,Cloudy,Good,Medium,32.14
+Nasirabad to EPZ,11.5,16,1,Medium,Cloudy,Good,High,52.84
+Nasirabad to EPZ,11.5,22,0,High,Cloudy,Average,High,65.89
+GEC Circle to Agrabad,6.5,10,1,High,Clear,Average,Low,39.11
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Average,High,30.05
+New Market to Bahaddarhat,5.8,16,1,Severe,Clear,Good,Low,39.52
+Bahaddarhat to Agrabad,9.0,13,0,High,Cloudy,Good,High,48.0
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Clear,Good,Low,37.0
+AK Khan to New Market,9.5,13,0,Medium,Cloudy,Average,High,42.99
+AK Khan to New Market,9.5,14,0,Medium,Heavy Rain,Average,High,61.67
+Muradpur to Patenga,18.0,20,0,Medium,Clear,Average,Medium,73.22
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Average,Medium,35.27
+AK Khan to New Market,9.5,21,0,High,Clear,Poor,High,61.94
+2 No. Gate to Halishahar,7.5,20,0,Low,Heavy Rain,Average,Medium,37.03
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Good,High,29.15
+GEC Circle to Agrabad,6.5,21,0,Medium,Clear,Good,Low,19.69
+Nasirabad to EPZ,11.5,19,1,Medium,Rainy,Good,High,61.53
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Good,Low,42.72
+AK Khan to New Market,9.5,16,1,Severe,Clear,Average,Low,71.1
+GEC Circle to Agrabad,6.5,18,1,Severe,Cloudy,Good,Medium,48.91
+New Market to Bahaddarhat,5.8,21,0,Medium,Clear,Good,Low,18.59
+AK Khan to New Market,9.5,13,0,High,Cloudy,Average,Low,52.19
+AK Khan to New Market,9.5,11,0,Medium,Cloudy,Average,High,43.32
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Good,Low,21.33
+GEC Circle to Agrabad,6.5,11,0,Medium,Cloudy,Average,Medium,26.33
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Good,Medium,43.92
+New Market to Bahaddarhat,5.8,9,1,High,Cloudy,Average,Medium,37.26
+AK Khan to New Market,9.5,11,0,High,Clear,Average,Medium,55.46
+Nasirabad to EPZ,11.5,14,0,Medium,Rainy,Poor,Medium,65.53
+Muradpur to Patenga,18.0,19,1,Medium,Rainy,Average,Low,98.71
+2 No. Gate to Halishahar,7.5,20,0,Low,Clear,Good,Low,21.79
+GEC Circle to Agrabad,6.5,18,1,Low,Rainy,Poor,Medium,35.38
+New Market to Bahaddarhat,5.8,16,1,Medium,Clear,Poor,High,33.88
+Oxygen to Chawkbazar,6.2,11,0,Medium,Cloudy,Average,Medium,25.99
+Bahaddarhat to Agrabad,9.0,9,1,High,Clear,Good,High,55.43
+Nasirabad to EPZ,11.5,15,0,High,Heavy Rain,Good,Medium,80.21
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Average,Low,65.49
+New Market to Bahaddarhat,5.8,21,0,Low,Clear,Good,Medium,18.04
+Bahaddarhat to Agrabad,9.0,14,0,Low,Clear,Poor,Medium,33.52
+Oxygen to Chawkbazar,6.2,17,1,High,Clear,Average,Medium,38.88
+Nasirabad to EPZ,11.5,20,0,Medium,Cloudy,Poor,Medium,55.51
+Muradpur to Patenga,18.0,15,0,High,Clear,Average,Medium,93.11
+GEC Circle to Agrabad,6.5,12,0,High,Cloudy,Good,Medium,33.16
+Muradpur to Patenga,18.0,6,0,,Clear,Good,Medium,85.63
+Oxygen to Chawkbazar,6.2,10,1,High,Cloudy,Poor,Medium,47.46
+Nasirabad to EPZ,11.5,18,1,Severe,Cloudy,Poor,High,116.12
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Average,Medium,28.31
+GEC Circle to Agrabad,6.5,22,0,Low,Cloudy,Average,Medium,19.84
+Muradpur to Patenga,18.0,6,0,High,Clear,Poor,Medium,105.52
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Average,High,33.63
+Oxygen to Chawkbazar,6.2,19,1,,Clear,Good,Low,19.72
+2 No. Gate to Halishahar,7.5,18,1,High,Rainy,Average,High,60.27
+Nasirabad to EPZ,11.5,9,1,High,Rainy,Good,Medium,75.6
+AK Khan to New Market,9.5,6,0,Medium,Rainy,Average,Low,39.88
+AK Khan to New Market,9.5,11,0,High,Clear,Average,Medium,50.23
+AK Khan to New Market,9.5,21,0,Low,Clear,Good,Medium,28.73
+AK Khan to New Market,9.5,22,0,Low,Clear,Good,Medium,24.32
+GEC Circle to Agrabad,6.5,12,0,High,Clear,Good,Medium,29.64
+Muradpur to Patenga,18.0,9,1,Low,Clear,Average,Medium,65.91
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Good,High,40.56
+AK Khan to New Market,9.5,11,0,High,Clear,Average,Medium,51.25
+GEC Circle to Agrabad,6.5,11,0,Low,Clear,,High,20.51
+GEC Circle to Agrabad,6.5,15,0,High,Rainy,Average,Medium,43.92
+AK Khan to New Market,9.5,17,1,Severe,Rainy,Average,Low,88.97
+Muradpur to Patenga,18.0,7,0,Medium,Heavy Rain,Average,Medium,111.09
+Nasirabad to EPZ,11.5,22,0,Low,Clear,Good,Low,29.35
+Muradpur to Patenga,18.0,14,0,Low,Clear,Good,Medium,55.64
+Nasirabad to EPZ,11.5,17,1,Medium,Clear,Average,Medium,53.5
+Muradpur to Patenga,18.0,7,0,High,Clear,Average,Medium,90.79
+Oxygen to Chawkbazar,6.2,13,0,High,Rainy,Good,Medium,33.38
+Nasirabad to EPZ,11.5,14,0,Medium,Clear,Good,High,41.8
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Good,Low,21.47
+GEC Circle to Agrabad,6.5,6,0,Low,Clear,Good,Medium,20.03
+GEC Circle to Agrabad,6.5,15,0,Medium,Rainy,Good,High,32.78
+Oxygen to Chawkbazar,6.2,8,1,High,Rainy,Good,High,43.03
+Nasirabad to EPZ,11.5,16,1,Severe,Clear,Poor,Medium,108.26
+GEC Circle to Agrabad,6.5,16,1,Medium,Clear,Good,Low,25.91
+Bahaddarhat to Agrabad,9.0,11,0,Low,Clear,Average,Medium,32.11
+2 No. Gate to Halishahar,7.5,11,0,High,Cloudy,Good,Low,33.53
+GEC Circle to Agrabad,6.5,8,1,High,Heavy Rain,Good,Low,52.01
+AK Khan to New Market,9.5,15,0,Low,Rainy,Poor,Medium,41.59
+New Market to Bahaddarhat,5.8,10,1,Low,Cloudy,Good,Medium,18.08
+New Market to Bahaddarhat,5.8,6,0,,Clear,Poor,Low,24.77
+New Market to Bahaddarhat,5.8,15,0,Medium,Cloudy,Average,Medium,24.27
+Bahaddarhat to Agrabad,9.0,22,0,Medium,Clear,Good,High,35.1
+Oxygen to Chawkbazar,6.2,12,0,Low,Rainy,,Medium,24.81
+Muradpur to Patenga,18.0,22,0,Low,Clear,Poor,High,68.12
+Muradpur to Patenga,18.0,13,0,Medium,Rainy,Average,Medium,93.05
+Bahaddarhat to Agrabad,9.0,18,1,High,Cloudy,Good,High,53.44
+2 No. Gate to Halishahar,7.5,19,1,Medium,Clear,Average,Low,35.66
+Nasirabad to EPZ,11.5,12,0,Medium,Rainy,,Medium,63.76
+AK Khan to New Market,9.5,15,0,Medium,Cloudy,Poor,Medium,48.06
+Muradpur to Patenga,18.0,12,0,Medium,Clear,Good,Medium,58.39
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Average,High,21.58
+Oxygen to Chawkbazar,6.2,9,1,Medium,Clear,Average,Low,27.55
+GEC Circle to Agrabad,6.5,14,0,Severe,Cloudy,Average,Low,44.38
+New Market to Bahaddarhat,5.8,11,0,Medium,Rainy,Poor,High,34.21
+Muradpur to Patenga,18.0,22,0,Low,Clear,Good,Medium,43.44
+2 No. Gate to Halishahar,7.5,20,0,Medium,Clear,Good,Low,25.12
+GEC Circle to Agrabad,6.5,20,0,Medium,Cloudy,Good,Medium,24.91
+GEC Circle to Agrabad,6.5,18,1,High,Clear,Poor,Low,43.45
+Bahaddarhat to Agrabad,9.0,7,0,Low,Rainy,Good,Medium,32.7
+New Market to Bahaddarhat,5.8,10,1,High,Rainy,Poor,Medium,51.05
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Clear,Poor,High,50.85
+Muradpur to Patenga,18.0,14,0,Medium,Clear,Average,Medium,73.11
+Muradpur to Patenga,18.0,8,1,Severe,Clear,Poor,Low,159.82
+Nasirabad to EPZ,11.5,9,1,Medium,Clear,Good,High,52.89
+Nasirabad to EPZ,11.5,16,1,High,Clear,Average,Low,60.22
+New Market to Bahaddarhat,5.8,19,1,High,Clear,Good,High,32.63
+AK Khan to New Market,9.5,6,0,Low,Rainy,Average,High,40.74
+2 No. Gate to Halishahar,7.5,9,1,Severe,Clear,Average,Low,54.69
+Muradpur to Patenga,18.0,10,1,Low,Clear,Good,Low,56.09
+Oxygen to Chawkbazar,6.2,12,0,High,Clear,Average,Medium,32.63
+Bahaddarhat to Agrabad,9.0,16,1,High,Heavy Rain,Good,Low,70.19
+Nasirabad to EPZ,11.5,20,0,Low,Clear,Poor,Medium,44.55
+Oxygen to Chawkbazar,6.2,15,0,Medium,Clear,Poor,Medium,30.68
+Oxygen to Chawkbazar,6.2,12,0,Medium,Cloudy,Average,High,28.8
+New Market to Bahaddarhat,5.8,17,1,Medium,Clear,Average,Low,25.84
+Muradpur to Patenga,18.0,17,1,High,Cloudy,Good,Medium,107.64
+New Market to Bahaddarhat,5.8,19,1,Severe,Clear,Average,Low,43.5
+2 No. Gate to Halishahar,7.5,8,1,,Cloudy,Poor,Low,40.64
+AK Khan to New Market,9.5,17,1,Severe,Cloudy,Good,Medium,72.52
+Bahaddarhat to Agrabad,9.0,22,0,Medium,Cloudy,Good,Medium,33.82
+Nasirabad to EPZ,11.5,16,1,High,Rainy,Poor,Medium,102.19
+Bahaddarhat to Agrabad,9.0,14,0,Medium,Clear,Good,High,35.6
+Muradpur to Patenga,18.0,20,0,Severe,Cloudy,Average,High,147.32
+Bahaddarhat to Agrabad,9.0,13,0,Low,Cloudy,Good,Low,26.29
+Muradpur to Patenga,18.0,12,0,Low,Rainy,Poor,Low,77.65
+GEC Circle to Agrabad,6.5,11,0,High,Rainy,Good,High,38.94
+GEC Circle to Agrabad,6.5,12,0,Severe,Clear,Good,Medium,43.89
+Nasirabad to EPZ,11.5,21,0,Severe,Clear,Good,High,76.33
+Oxygen to Chawkbazar,6.2,21,0,Medium,Clear,Poor,Low,27.15
+AK Khan to New Market,9.5,15,0,Medium,Cloudy,Average,High,44.85
+GEC Circle to Agrabad,6.5,7,0,Medium,Heavy Rain,Good,Medium,35.53
+New Market to Bahaddarhat,5.8,6,0,Medium,Clear,Average,High,24.14
+Nasirabad to EPZ,11.5,13,0,Low,Cloudy,Poor,Medium,44.42
+Muradpur to Patenga,18.0,8,1,Severe,Clear,Good,Medium,125.26
+AK Khan to New Market,9.5,6,0,Low,Clear,Average,Low,28.53
+Bahaddarhat to Agrabad,9.0,19,1,Medium,Clear,,High,51.38
+Oxygen to Chawkbazar,6.2,19,1,Medium,Clear,Average,Low,27.27
+New Market to Bahaddarhat,5.8,14,0,Medium,Clear,Average,Low,21.54
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Clear,Good,Low,37.05
+GEC Circle to Agrabad,6.5,12,0,Severe,Clear,Average,Medium,45.39
+New Market to Bahaddarhat,5.8,20,0,Severe,Rainy,Good,Low,41.09
+Nasirabad to EPZ,11.5,10,1,High,Cloudy,Average,High,82.29
+Oxygen to Chawkbazar,6.2,6,0,Low,Cloudy,Average,Low,18.51
+Muradpur to Patenga,18.0,18,1,Severe,Cloudy,Average,Low,142.81
+New Market to Bahaddarhat,5.8,11,0,Medium,Cloudy,Good,Low,19.04
+AK Khan to New Market,9.5,21,0,Medium,Clear,Poor,Medium,46.46
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Average,Low,21.58
+GEC Circle to Agrabad,6.5,9,1,Medium,Clear,Average,Low,28.41
+Bahaddarhat to Agrabad,9.0,20,0,Low,,Good,Medium,26.53
+Nasirabad to EPZ,11.5,16,1,Medium,Rainy,Poor,Low,68.48
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Poor,High,34.15
+Bahaddarhat to Agrabad,9.0,14,0,Severe,Clear,Average,Medium,61.66
+GEC Circle to Agrabad,6.5,15,0,High,Clear,Poor,Medium,40.41
+2 No. Gate to Halishahar,7.5,12,0,Medium,Clear,Good,Low,27.79
+2 No. Gate to Halishahar,7.5,20,0,Medium,Clear,Average,Medium,30.45
+Oxygen to Chawkbazar,6.2,21,0,High,Clear,Good,Medium,31.37
+Oxygen to Chawkbazar,6.2,13,0,Medium,Cloudy,Good,Medium,23.26
+AK Khan to New Market,9.5,7,0,Low,Cloudy,Average,Low,29.37
+2 No. Gate to Halishahar,7.5,18,1,Medium,Rainy,Poor,Medium,50.28
+Nasirabad to EPZ,11.5,6,0,High,Clear,Poor,Medium,71.36
+AK Khan to New Market,9.5,6,0,Medium,Cloudy,Good,Medium,31.77
+New Market to Bahaddarhat,5.8,14,0,Medium,Clear,Average,Medium,23.45
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Good,High,39.63
+New Market to Bahaddarhat,5.8,15,0,Severe,Heavy Rain,Poor,Low,64.36
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Poor,Medium,53.47
+Bahaddarhat to Agrabad,9.0,22,0,Medium,,Average,Medium,34.4
+Nasirabad to EPZ,11.5,19,1,Severe,Clear,Good,High,87.18
+Nasirabad to EPZ,11.5,14,0,Medium,Cloudy,Good,Medium,43.17
+2 No. Gate to Halishahar,7.5,16,1,Low,Clear,Average,Low,26.17
+AK Khan to New Market,9.5,9,1,Medium,Clear,Poor,Medium,52.07
+Oxygen to Chawkbazar,6.2,22,0,Low,Cloudy,Poor,Medium,23.29
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Poor,High,23.6
+New Market to Bahaddarhat,5.8,17,1,Medium,Rainy,Good,High,29.92
+Nasirabad to EPZ,11.5,7,0,Low,Rainy,Good,Medium,39.45
+2 No. Gate to Halishahar,7.5,15,0,Medium,Clear,Good,High,30.13
+2 No. Gate to Halishahar,7.5,9,1,Medium,Heavy Rain,Good,High,50.55
+AK Khan to New Market,9.5,20,0,Severe,Rainy,Poor,Low,89.01
+Muradpur to Patenga,18.0,15,0,Medium,Rainy,Poor,Medium,93.31
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Average,Low,22.39
+AK Khan to New Market,9.5,19,1,High,Rainy,Average,Low,68.01
+2 No. Gate to Halishahar,7.5,9,1,Severe,Clear,Average,High,61.99
+GEC Circle to Agrabad,6.5,10,1,Low,Clear,Good,Low,21.25
+Muradpur to Patenga,18.0,21,0,Medium,Cloudy,Good,High,79.78
+Bahaddarhat to Agrabad,9.0,20,0,High,Clear,Good,Low,42.21
+AK Khan to New Market,9.5,22,0,Medium,Rainy,Average,Low,46.79
+New Market to Bahaddarhat,5.8,17,1,High,Clear,Good,Medium,32.64
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Average,Medium,29.0
+Nasirabad to EPZ,11.5,13,0,Severe,Clear,Average,Medium,80.85
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Cloudy,Good,High,44.07
+Oxygen to Chawkbazar,6.2,21,0,Medium,Clear,Poor,Medium,28.66
+Nasirabad to EPZ,11.5,13,0,Medium,Rainy,Average,Medium,57.57
+2 No. Gate to Halishahar,7.5,17,1,Severe,Clear,Average,High,64.06
+GEC Circle to Agrabad,6.5,18,1,High,Clear,Average,Low,39.07
+Muradpur to Patenga,18.0,16,1,High,Rainy,Good,Low,108.64
+2 No. Gate to Halishahar,7.5,8,1,Medium,Clear,Average,High,37.69
+New Market to Bahaddarhat,5.8,18,1,Medium,Clear,Average,Low,25.67
+New Market to Bahaddarhat,5.8,11,0,Low,Cloudy,Average,Low,17.2
+New Market to Bahaddarhat,5.8,19,1,High,Rainy,Average,High,45.65
+Muradpur to Patenga,18.0,12,0,Low,Clear,Average,Low,54.83
+New Market to Bahaddarhat,5.8,11,0,Low,Clear,Average,Medium,16.57
+Nasirabad to EPZ,11.5,10,1,High,Rainy,Average,Medium,81.95
+AK Khan to New Market,9.5,22,0,Medium,Rainy,Poor,High,60.0
+2 No. Gate to Halishahar,7.5,7,0,Low,Clear,Average,Medium,24.73
+2 No. Gate to Halishahar,7.5,15,0,High,Clear,Good,High,35.72
+2 No. Gate to Halishahar,7.5,22,0,High,Rainy,Good,Medium,43.5
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Average,Medium,60.61
+New Market to Bahaddarhat,5.8,9,1,Low,Rainy,Average,High,27.39
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Rainy,Good,High,48.88
+Muradpur to Patenga,18.0,17,1,Severe,Clear,Good,High,137.71
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,High,28.03
+Bahaddarhat to Agrabad,9.0,20,0,Low,Clear,Average,High,31.66
+New Market to Bahaddarhat,5.8,9,1,High,Rainy,Good,Medium,37.02
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Average,Medium,17.22
+AK Khan to New Market,9.5,16,1,,Heavy Rain,Average,Medium,86.81
+GEC Circle to Agrabad,6.5,10,1,High,Cloudy,Good,Medium,35.32
+New Market to Bahaddarhat,5.8,9,1,High,Clear,Average,High,37.56
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Clear,Good,High,40.79
+Nasirabad to EPZ,11.5,9,1,Severe,Clear,Good,Low,77.65
+Oxygen to Chawkbazar,6.2,19,1,Medium,Rainy,Poor,High,45.44
+AK Khan to New Market,9.5,6,0,High,Clear,Average,High,54.07
+GEC Circle to Agrabad,6.5,19,1,Severe,Cloudy,Average,High,57.44
+Nasirabad to EPZ,11.5,18,1,Severe,Cloudy,Good,Low,77.37
+Muradpur to Patenga,18.0,14,0,Medium,Cloudy,Average,High,79.03
+2 No. Gate to Halishahar,7.5,10,1,High,Cloudy,Average,Low,45.77
+Oxygen to Chawkbazar,6.2,22,0,Medium,Rainy,Poor,Medium,35.41
+Bahaddarhat to Agrabad,9.0,14,0,Severe,Clear,Average,High,67.27
+AK Khan to New Market,9.5,19,1,High,Heavy Rain,Poor,Medium,99.85
+New Market to Bahaddarhat,5.8,11,0,Medium,Cloudy,Poor,Low,25.07
+Nasirabad to EPZ,11.5,18,1,High,Clear,Good,Medium,61.9
+2 No. Gate to Halishahar,7.5,6,0,Medium,Rainy,Good,Medium,32.84
+AK Khan to New Market,9.5,20,0,Medium,Rainy,Good,Medium,41.04
+2 No. Gate to Halishahar,7.5,10,1,Medium,Clear,Poor,Medium,40.72
+Muradpur to Patenga,18.0,18,1,High,Clear,Average,Medium,114.11
+GEC Circle to Agrabad,6.5,21,0,High,Clear,Average,Low,31.5
+New Market to Bahaddarhat,5.8,21,0,High,Clear,Good,Low,27.26
+New Market to Bahaddarhat,5.8,8,1,Low,Heavy Rain,Good,Low,25.88
+Bahaddarhat to Agrabad,9.0,15,0,High,Cloudy,Poor,Medium,57.67
+Nasirabad to EPZ,11.5,18,1,High,,Average,Low,64.85
+2 No. Gate to Halishahar,7.5,10,1,Medium,Clear,Poor,Medium,41.48
+Bahaddarhat to Agrabad,9.0,20,0,Low,Cloudy,Good,Low,24.2
+Bahaddarhat to Agrabad,9.0,21,0,Low,Cloudy,Good,Medium,30.0
+Oxygen to Chawkbazar,6.2,16,1,High,Clear,Average,Medium,37.35
+AK Khan to New Market,9.5,7,0,Medium,Clear,Good,Low,30.72
+2 No. Gate to Halishahar,7.5,18,1,Medium,Rainy,Average,High,43.55
+AK Khan to New Market,9.5,14,0,Medium,Rainy,Average,Medium,44.87
+Nasirabad to EPZ,11.5,18,1,Low,Clear,Average,High,47.16
+AK Khan to New Market,9.5,13,0,Severe,Clear,Good,Low,52.7
+AK Khan to New Market,9.5,6,0,Medium,Cloudy,Average,Low,37.13
+Nasirabad to EPZ,11.5,8,1,Severe,Clear,Average,Medium,91.39
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Poor,Medium,84.7
+Oxygen to Chawkbazar,6.2,20,0,Severe,Clear,Good,Low,36.56
+Bahaddarhat to Agrabad,9.0,15,0,Severe,Heavy Rain,Average,Medium,89.1
+Oxygen to Chawkbazar,6.2,21,0,Low,Clear,Poor,Medium,24.32
+New Market to Bahaddarhat,5.8,22,0,Severe,Rainy,Average,Low,45.23
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Average,Medium,38.97
+2 No. Gate to Halishahar,7.5,11,0,Low,Clear,Good,High,21.24
+GEC Circle to Agrabad,6.5,9,1,High,Cloudy,Good,Medium,36.29
+Muradpur to Patenga,18.0,17,1,Medium,Clear,,Medium,74.22
+GEC Circle to Agrabad,6.5,20,0,Low,Cloudy,Average,Medium,23.64
+Oxygen to Chawkbazar,6.2,19,1,Severe,Clear,Good,High,46.8
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Cloudy,Average,Medium,41.74
+2 No. Gate to Halishahar,7.5,14,0,Low,Clear,Average,Low,23.95
+GEC Circle to Agrabad,6.5,11,0,Medium,Clear,Average,Medium,24.99
+Bahaddarhat to Agrabad,9.0,19,1,Severe,Cloudy,Good,Medium,64.95
+Bahaddarhat to Agrabad,9.0,10,1,Low,Clear,Average,Medium,32.74
+New Market to Bahaddarhat,5.8,20,0,High,Clear,Poor,Low,34.62
+AK Khan to New Market,9.5,22,0,Low,Cloudy,Poor,High,38.17
+New Market to Bahaddarhat,5.8,15,0,Low,Rainy,Average,Medium,22.23
+Bahaddarhat to Agrabad,9.0,15,0,Low,Cloudy,Good,Medium,23.76
+AK Khan to New Market,9.5,14,0,Medium,Clear,Poor,Medium,46.2
+Nasirabad to EPZ,11.5,8,1,Medium,Clear,Poor,Medium,59.16
+Nasirabad to EPZ,11.5,20,0,Medium,Rainy,Good,Medium,47.9
+GEC Circle to Agrabad,6.5,10,1,High,Heavy Rain,Good,Low,48.85
+2 No. Gate to Halishahar,7.5,11,0,Low,Clear,Average,Medium,21.74
+GEC Circle to Agrabad,6.5,20,0,Medium,Rainy,Average,High,33.86
+New Market to Bahaddarhat,5.8,7,0,High,Clear,Good,Low,25.29
+New Market to Bahaddarhat,5.8,6,0,Low,Clear,Average,Medium,18.52
+Muradpur to Patenga,18.0,10,1,Low,Cloudy,Average,Medium,63.2
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Average,High,21.44
+2 No. Gate to Halishahar,7.5,15,0,Medium,Clear,Average,Medium,29.2
+Bahaddarhat to Agrabad,9.0,7,0,High,Rainy,Good,Medium,52.53
+Nasirabad to EPZ,11.5,10,1,High,,Poor,High,89.93
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Good,High,69.02
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Average,High,37.84
+GEC Circle to Agrabad,6.5,8,1,Low,Rainy,Good,Medium,25.54
+AK Khan to New Market,9.5,13,0,High,Clear,Poor,Low,55.45
+Bahaddarhat to Agrabad,9.0,20,0,Medium,Clear,Poor,Medium,41.46
+Nasirabad to EPZ,11.5,22,0,Low,Clear,Good,Medium,34.86
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Cloudy,Good,Medium,40.03
+Muradpur to Patenga,18.0,18,1,High,Clear,Poor,Medium,130.07
+GEC Circle to Agrabad,6.5,21,0,Low,Clear,Average,Low,23.4
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Rainy,Poor,Medium,58.28
+Oxygen to Chawkbazar,6.2,18,1,Severe,Clear,Good,Medium,43.95
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Poor,Low,49.97
+Nasirabad to EPZ,11.5,7,0,Low,Clear,Good,Low,28.54
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Good,Low,40.05
+New Market to Bahaddarhat,5.8,9,1,High,Heavy Rain,Poor,Medium,60.7
+Nasirabad to EPZ,11.5,11,0,High,Cloudy,Poor,High,80.86
+GEC Circle to Agrabad,6.5,19,1,Severe,Clear,,Low,58.9
+Oxygen to Chawkbazar,6.2,19,1,Medium,Cloudy,Good,High,27.96
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Good,Medium,54.32
+Bahaddarhat to Agrabad,9.0,13,0,Low,,Average,High,31.25
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Average,Medium,30.45
+Muradpur to Patenga,18.0,14,0,Low,Clear,Average,Medium,61.95
+Nasirabad to EPZ,11.5,10,1,Severe,Rainy,Poor,High,138.21
+Nasirabad to EPZ,11.5,14,0,Low,Rainy,Average,Low,42.13
+Nasirabad to EPZ,11.5,7,0,Medium,Cloudy,Good,Medium,45.28
+GEC Circle to Agrabad,6.5,7,0,Medium,,Average,Low,23.48
+Muradpur to Patenga,18.0,21,0,Low,Clear,Average,Medium,55.72
+Oxygen to Chawkbazar,6.2,8,1,Medium,Heavy Rain,Average,High,46.28
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Poor,High,29.17
+Muradpur to Patenga,18.0,12,0,Medium,Clear,Good,High,69.52
+Oxygen to Chawkbazar,6.2,17,1,Low,Clear,Average,Medium,23.36
+Oxygen to Chawkbazar,6.2,7,0,High,Cloudy,Poor,Low,37.17
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Good,Medium,41.64
+Bahaddarhat to Agrabad,9.0,12,0,Low,Clear,Average,Medium,27.74
+Bahaddarhat to Agrabad,9.0,15,0,High,Clear,Average,High,50.75
+GEC Circle to Agrabad,6.5,21,0,High,Clear,Average,Medium,35.94
+2 No. Gate to Halishahar,7.5,13,0,Low,Cloudy,Good,High,23.9
+GEC Circle to Agrabad,6.5,18,1,Severe,Cloudy,Average,High,56.71
+AK Khan to New Market,9.5,20,0,Low,Cloudy,Good,High,30.95
+Oxygen to Chawkbazar,6.2,13,0,,Clear,Average,Low,17.7
+Oxygen to Chawkbazar,6.2,21,0,Medium,Clear,Good,High,22.93
+AK Khan to New Market,9.5,16,1,Medium,Clear,Good,Medium,38.13
+Nasirabad to EPZ,11.5,6,0,Medium,Rainy,Average,Medium,51.56
+2 No. Gate to Halishahar,7.5,13,0,Low,Clear,Average,Medium,25.07
+AK Khan to New Market,9.5,22,0,Low,Clear,Good,Medium,28.9
+Muradpur to Patenga,18.0,8,1,High,Clear,Poor,Low,117.35
+GEC Circle to Agrabad,6.5,12,0,Low,Clear,Poor,Low,25.39
+New Market to Bahaddarhat,5.8,15,0,Medium,Cloudy,Average,High,26.33
+Bahaddarhat to Agrabad,9.0,13,0,Medium,Rainy,Average,Medium,41.72
+Muradpur to Patenga,18.0,8,1,Low,Cloudy,Good,Medium,65.42
+Nasirabad to EPZ,11.5,20,0,High,Clear,Good,Low,49.8
+Bahaddarhat to Agrabad,9.0,9,1,High,Clear,Average,Medium,55.32
+Nasirabad to EPZ,11.5,22,0,Low,Rainy,Good,Medium,40.68
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Average,Medium,39.6
+Muradpur to Patenga,18.0,13,0,Low,Clear,Good,Medium,53.81
+2 No. Gate to Halishahar,7.5,20,0,Medium,,Average,High,30.14
+Oxygen to Chawkbazar,6.2,8,1,Low,Clear,Average,High,25.6
+Muradpur to Patenga,18.0,18,1,Low,Cloudy,Average,Medium,69.06
+Muradpur to Patenga,18.0,16,1,Severe,Clear,Good,Low,123.95
+AK Khan to New Market,9.5,16,1,High,Cloudy,Poor,High,71.14
+AK Khan to New Market,9.5,15,0,Low,Clear,Poor,Medium,33.89
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Good,Low,20.68
+New Market to Bahaddarhat,5.8,7,0,High,Clear,Good,High,31.26
+New Market to Bahaddarhat,5.8,21,0,Medium,Clear,Average,Medium,23.38
+GEC Circle to Agrabad,6.5,20,0,Medium,Cloudy,Good,Medium,23.67
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Average,High,28.92
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Average,Low,37.45
+2 No. Gate to Halishahar,7.5,15,0,Medium,Cloudy,Average,Medium,30.57
+2 No. Gate to Halishahar,7.5,16,1,High,Cloudy,Good,Low,39.86
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Average,Low,40.74
+Nasirabad to EPZ,11.5,20,0,Medium,Cloudy,Good,Medium,38.11
+GEC Circle to Agrabad,6.5,18,1,High,Clear,Good,Low,35.04
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Good,Low,27.24
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Poor,Low,51.27
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Poor,High,58.85
+Nasirabad to EPZ,11.5,15,0,Low,Rainy,Average,Low,41.85
+2 No. Gate to Halishahar,7.5,22,0,High,Clear,Good,High,36.95
+GEC Circle to Agrabad,6.5,15,0,Medium,,Average,Low,22.44
+Bahaddarhat to Agrabad,9.0,9,1,Severe,Clear,Good,Medium,63.0
+Muradpur to Patenga,18.0,8,1,High,Clear,Average,High,116.4
+Nasirabad to EPZ,11.5,21,0,High,Rainy,Average,Medium,75.42
+AK Khan to New Market,9.5,17,1,Low,Heavy Rain,Average,High,55.74
+Muradpur to Patenga,18.0,6,0,Medium,Clear,Average,Medium,72.84
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Medium,21.53
+GEC Circle to Agrabad,6.5,16,1,Severe,Clear,Average,Low,49.4
+Muradpur to Patenga,18.0,13,0,Low,Cloudy,Average,Medium,61.84
+Bahaddarhat to Agrabad,9.0,16,1,High,Clear,Good,Medium,50.75
+Oxygen to Chawkbazar,6.2,6,0,Medium,,Poor,Medium,28.27
+Muradpur to Patenga,18.0,17,1,Severe,Clear,Poor,Low,151.6
+Muradpur to Patenga,18.0,7,0,Low,Clear,Average,Medium,56.42
+New Market to Bahaddarhat,5.8,13,0,Medium,Cloudy,Poor,Medium,29.49
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Poor,High,36.76
+2 No. Gate to Halishahar,7.5,17,1,High,Cloudy,Good,Low,43.26
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,,High,54.03
+Muradpur to Patenga,18.0,19,1,Medium,Clear,Good,High,84.86
+Nasirabad to EPZ,11.5,21,0,High,Heavy Rain,Good,High,84.48
+New Market to Bahaddarhat,5.8,13,0,Medium,Clear,Good,Low,20.48
+AK Khan to New Market,9.5,14,0,High,Cloudy,Average,Medium,51.03
+AK Khan to New Market,9.5,9,1,Severe,Clear,Average,High,81.69
+Muradpur to Patenga,18.0,20,0,,Rainy,Average,High,77.94
+New Market to Bahaddarhat,5.8,20,0,Severe,Clear,Poor,Medium,45.95
+Nasirabad to EPZ,11.5,21,0,Medium,Cloudy,Good,Low,43.87
+Bahaddarhat to Agrabad,9.0,12,0,Medium,Clear,Average,High,38.49
+AK Khan to New Market,9.5,7,0,Medium,Clear,Average,Medium,37.74
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Average,High,28.71
+GEC Circle to Agrabad,6.5,11,0,High,Rainy,Good,Medium,37.63
+2 No. Gate to Halishahar,7.5,18,1,Medium,Cloudy,Good,Medium,31.0
+Oxygen to Chawkbazar,6.2,12,0,High,Heavy Rain,Poor,Low,55.11
+AK Khan to New Market,9.5,6,0,Medium,Rainy,Average,Medium,46.75
+Bahaddarhat to Agrabad,9.0,19,1,High,Clear,Poor,Low,59.66
+AK Khan to New Market,9.5,16,1,Severe,Clear,Good,Low,66.39
+Nasirabad to EPZ,11.5,9,1,High,Heavy Rain,Good,Medium,92.97
+Nasirabad to EPZ,11.5,19,1,Medium,Clear,Good,Medium,46.86
+Muradpur to Patenga,18.0,8,1,High,Rainy,Good,Medium,122.84
+GEC Circle to Agrabad,6.5,11,0,Low,Clear,Good,Medium,20.73
+GEC Circle to Agrabad,6.5,15,0,Low,Rainy,Good,High,25.67
+Oxygen to Chawkbazar,6.2,19,1,Medium,Clear,Average,Low,28.75
+GEC Circle to Agrabad,6.5,18,1,Severe,,,High,66.12
+AK Khan to New Market,9.5,17,1,High,Clear,Average,High,63.77
+AK Khan to New Market,9.5,11,0,Low,Rainy,Average,Medium,38.25
+2 No. Gate to Halishahar,7.5,22,0,Low,Rainy,Poor,Low,32.33
+AK Khan to New Market,9.5,12,0,Medium,Clear,,Low,34.27
+2 No. Gate to Halishahar,7.5,7,0,Medium,Clear,Good,Medium,26.26
+Bahaddarhat to Agrabad,9.0,15,0,High,Clear,Poor,Low,50.64
+New Market to Bahaddarhat,5.8,22,0,High,Cloudy,Average,Medium,31.18
+2 No. Gate to Halishahar,7.5,19,1,Severe,Clear,Good,Medium,52.42
+Muradpur to Patenga,18.0,10,1,Medium,Cloudy,Good,Low,72.82
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Good,Medium,21.09
+2 No. Gate to Halishahar,7.5,16,1,High,Rainy,Good,Medium,51.44
+Nasirabad to EPZ,11.5,22,0,Severe,Cloudy,Average,Low,77.02
+AK Khan to New Market,9.5,18,1,Medium,Clear,Average,High,48.18
+Muradpur to Patenga,18.0,16,1,High,Clear,Average,Low,102.73
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Good,Medium,23.67
+AK Khan to New Market,9.5,7,0,Medium,Clear,Average,Medium,37.63
+Oxygen to Chawkbazar,6.2,11,0,Medium,Rainy,Average,Medium,31.41
+Nasirabad to EPZ,11.5,13,0,Medium,Clear,Good,Medium,43.69
+2 No. Gate to Halishahar,7.5,12,0,Medium,Rainy,Good,Medium,30.32
+GEC Circle to Agrabad,6.5,6,0,Low,Clear,Good,Low,17.21
+Muradpur to Patenga,18.0,14,0,Low,Clear,Good,Medium,54.62
+Oxygen to Chawkbazar,6.2,15,0,Low,Clear,Poor,Low,21.99
+New Market to Bahaddarhat,5.8,8,1,Severe,Cloudy,Average,High,50.46
+Oxygen to Chawkbazar,6.2,22,0,Low,Cloudy,Average,Medium,21.53
+Muradpur to Patenga,18.0,8,1,Severe,Clear,Average,High,155.61
+Oxygen to Chawkbazar,6.2,21,0,Medium,Cloudy,Good,Medium,24.23
+GEC Circle to Agrabad,6.5,13,0,Low,Clear,Poor,Low,22.03
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Average,Low,20.81
+Muradpur to Patenga,18.0,17,1,High,Clear,Average,Medium,112.34
+Nasirabad to EPZ,11.5,15,0,High,Cloudy,Average,Medium,61.54
+Nasirabad to EPZ,11.5,10,1,Low,Heavy Rain,Good,High,58.5
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Average,High,58.94
+Nasirabad to EPZ,11.5,8,1,High,Clear,Poor,Medium,80.21
+Bahaddarhat to Agrabad,9.0,8,1,Low,Clear,Poor,High,40.33
+Nasirabad to EPZ,11.5,7,0,Medium,Clear,Average,Medium,45.31
+New Market to Bahaddarhat,5.8,15,0,Low,Clear,Average,Low,18.98
+Nasirabad to EPZ,11.5,14,0,High,Cloudy,Average,Medium,63.89
+New Market to Bahaddarhat,5.8,16,1,Medium,Clear,Average,Low,24.34
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Average,High,25.95
+New Market to Bahaddarhat,5.8,11,0,Medium,Cloudy,Average,Medium,23.59
+2 No. Gate to Halishahar,7.5,22,0,Low,Rainy,Average,Low,25.42
+GEC Circle to Agrabad,6.5,7,0,High,Cloudy,Good,Low,30.45
+Muradpur to Patenga,18.0,10,1,Severe,Cloudy,Average,Low,143.88
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Good,Medium,18.08
+AK Khan to New Market,9.5,14,0,Medium,Clear,Good,Low,35.92
+GEC Circle to Agrabad,6.5,16,1,Medium,Rainy,Good,Low,29.1
+New Market to Bahaddarhat,5.8,22,0,Medium,Cloudy,Good,Low,20.5
+Nasirabad to EPZ,11.5,12,0,High,Cloudy,Average,Medium,60.94
+New Market to Bahaddarhat,5.8,13,0,Medium,Rainy,Good,High,28.97
+2 No. Gate to Halishahar,7.5,17,1,High,Cloudy,Average,Medium,48.22
+2 No. Gate to Halishahar,7.5,9,1,Medium,Cloudy,Average,Low,34.16
+Muradpur to Patenga,18.0,12,0,,Clear,Good,Medium,67.86
+Muradpur to Patenga,18.0,6,0,Severe,Rainy,Average,High,162.05
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Cloudy,Good,Low,35.96
+New Market to Bahaddarhat,5.8,17,1,High,Cloudy,Good,Low,30.52
+Bahaddarhat to Agrabad,9.0,15,0,High,Rainy,Poor,High,70.48
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Average,Low,17.11
+Nasirabad to EPZ,11.5,22,0,Low,Heavy Rain,Average,Medium,56.36
+AK Khan to New Market,9.5,11,0,Medium,Clear,Poor,Medium,44.45
+Oxygen to Chawkbazar,6.2,18,1,High,Clear,Average,Low,35.35
+2 No. Gate to Halishahar,7.5,10,1,Medium,Clear,Good,Medium,33.21
+GEC Circle to Agrabad,6.5,9,1,Medium,Clear,Good,Medium,25.6
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Good,Medium,31.25
+AK Khan to New Market,9.5,20,0,Low,Rainy,Average,Medium,38.32
+Oxygen to Chawkbazar,6.2,22,0,Low,Rainy,Average,Medium,25.4
+New Market to Bahaddarhat,5.8,20,0,Low,Clear,Average,Medium,19.94
+Oxygen to Chawkbazar,6.2,9,1,Medium,Clear,Good,High,28.34
+2 No. Gate to Halishahar,7.5,22,0,Severe,Clear,Average,Medium,51.26
+New Market to Bahaddarhat,5.8,7,0,Low,Clear,Average,High,19.29
+New Market to Bahaddarhat,5.8,18,1,Severe,Cloudy,Good,High,47.13
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Rainy,Good,Medium,38.28
+GEC Circle to Agrabad,6.5,6,0,Low,Cloudy,Poor,Low,24.9
+Muradpur to Patenga,18.0,9,1,Low,Cloudy,Average,Medium,70.34
+Muradpur to Patenga,18.0,15,0,Low,,Poor,High,73.53
+2 No. Gate to Halishahar,7.5,21,0,Medium,Rainy,Average,Low,34.04
+New Market to Bahaddarhat,5.8,7,0,Low,Clear,Average,High,22.2
+Bahaddarhat to Agrabad,9.0,8,1,High,Clear,Good,Medium,48.69
+2 No. Gate to Halishahar,7.5,10,1,Severe,Cloudy,Average,Low,59.3
+Nasirabad to EPZ,11.5,17,1,Medium,Cloudy,,Medium,61.53
+New Market to Bahaddarhat,5.8,14,0,Low,Clear,Good,High,18.49
+New Market to Bahaddarhat,5.8,12,0,Low,Rainy,Average,High,23.41
+New Market to Bahaddarhat,5.8,7,0,Medium,Clear,Poor,High,29.91
+GEC Circle to Agrabad,6.5,22,0,Medium,Clear,Average,Low,23.59
+GEC Circle to Agrabad,6.5,7,0,Low,Cloudy,Good,Low,17.22
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Good,Low,61.66
+Muradpur to Patenga,18.0,22,0,Low,Heavy Rain,Average,Medium,89.78
+AK Khan to New Market,9.5,17,1,Severe,Clear,Average,Medium,76.83
+Bahaddarhat to Agrabad,9.0,17,1,Low,Clear,Good,Low,28.3
+GEC Circle to Agrabad,6.5,16,1,High,Clear,Average,Medium,38.3
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Poor,High,42.22
+2 No. Gate to Halishahar,7.5,14,0,Low,Rainy,Good,Low,25.84
+Nasirabad to EPZ,11.5,7,0,Low,Cloudy,Good,High,35.79
+AK Khan to New Market,9.5,15,0,Medium,Clear,Good,Medium,36.35
+GEC Circle to Agrabad,6.5,7,0,,Clear,Average,Medium,20.0
+AK Khan to New Market,9.5,16,1,Severe,Clear,Poor,Medium,85.73
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Medium,17.7
+Muradpur to Patenga,18.0,14,0,High,Clear,Average,Medium,94.48
+Muradpur to Patenga,18.0,8,1,,Clear,Average,High,93.03
+Nasirabad to EPZ,11.5,19,1,High,Clear,,Low,61.62
+New Market to Bahaddarhat,5.8,14,0,Medium,Cloudy,Average,Medium,23.8
+2 No. Gate to Halishahar,7.5,11,0,Low,Cloudy,Average,Medium,24.67
+AK Khan to New Market,9.5,17,1,High,Clear,Average,High,61.16
+2 No. Gate to Halishahar,7.5,20,0,Low,Clear,Average,Low,23.7
+AK Khan to New Market,9.5,13,0,Severe,Clear,Poor,High,82.71
+AK Khan to New Market,9.5,9,1,High,Clear,Poor,Medium,67.43
+Nasirabad to EPZ,11.5,8,1,High,Heavy Rain,Good,Medium,95.86
+2 No. Gate to Halishahar,7.5,7,0,Low,Cloudy,Average,Low,25.13
+Oxygen to Chawkbazar,6.2,14,0,High,Rainy,Poor,Medium,46.93
+Nasirabad to EPZ,11.5,14,0,Low,Cloudy,Good,Medium,34.03
+Oxygen to Chawkbazar,6.2,11,0,Low,Cloudy,Average,Low,21.69
+Muradpur to Patenga,18.0,20,0,Low,Cloudy,Average,Low,59.03
+Bahaddarhat to Agrabad,9.0,7,0,High,Rainy,Poor,Medium,67.49
+Nasirabad to EPZ,11.5,22,0,Low,Clear,Average,Medium,37.6
+Oxygen to Chawkbazar,6.2,6,0,Medium,Clear,Good,Low,19.62
+GEC Circle to Agrabad,6.5,20,0,Low,Cloudy,Average,Medium,19.98
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Good,High,37.66
+Muradpur to Patenga,18.0,21,0,High,Clear,,Medium,93.86
+Muradpur to Patenga,18.0,6,0,Low,Cloudy,Average,Medium,58.86
+Oxygen to Chawkbazar,6.2,11,0,Severe,Clear,Average,Medium,43.87
+Oxygen to Chawkbazar,6.2,15,0,Medium,Rainy,Poor,High,38.86
+Muradpur to Patenga,18.0,13,0,Medium,Rainy,Average,Medium,94.62
+2 No. Gate to Halishahar,7.5,9,1,High,Cloudy,Good,High,42.72
+Muradpur to Patenga,18.0,8,1,Severe,Cloudy,Average,Medium,153.11
+Nasirabad to EPZ,11.5,13,0,Medium,Clear,Average,Medium,44.4
+Bahaddarhat to Agrabad,9.0,14,0,High,Cloudy,Good,High,48.96
+GEC Circle to Agrabad,6.5,22,0,Severe,Rainy,Average,Medium,55.86
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Poor,Low,28.86
+2 No. Gate to Halishahar,7.5,14,0,Medium,Clear,Good,High,30.29
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Good,Medium,18.78
+AK Khan to New Market,9.5,9,1,High,Clear,Good,High,56.95
+AK Khan to New Market,9.5,21,0,Low,Clear,Average,Medium,34.5
+New Market to Bahaddarhat,5.8,7,0,High,Rainy,Average,Medium,37.47
+Muradpur to Patenga,18.0,10,1,High,Clear,Poor,Medium,127.6
+AK Khan to New Market,9.5,18,1,High,Rainy,Good,High,70.15
+2 No. Gate to Halishahar,7.5,20,0,Medium,Rainy,Good,High,34.91
+New Market to Bahaddarhat,5.8,11,0,Medium,Clear,Average,High,24.98
+Bahaddarhat to Agrabad,9.0,18,1,Low,Cloudy,Average,Medium,37.12
+Oxygen to Chawkbazar,6.2,21,0,High,Clear,Average,High,35.84
+Oxygen to Chawkbazar,6.2,19,1,Medium,Rainy,Good,Low,30.93
+AK Khan to New Market,9.5,20,0,High,Heavy Rain,Average,Medium,75.01
+GEC Circle to Agrabad,6.5,14,0,Low,Rainy,Good,Low,19.66
+AK Khan to New Market,9.5,9,1,Medium,Cloudy,Good,Medium,40.85
+Nasirabad to EPZ,11.5,16,1,High,Clear,Good,Medium,60.15
+AK Khan to New Market,9.5,16,1,Medium,Clear,Poor,Medium,51.96
+2 No. Gate to Halishahar,7.5,21,0,,Cloudy,Good,Low,28.09
+AK Khan to New Market,9.5,16,1,High,Cloudy,Good,High,54.69
+Muradpur to Patenga,18.0,19,1,High,Clear,Good,High,102.42
+Oxygen to Chawkbazar,6.2,6,0,Medium,Clear,Average,Low,25.66
+2 No. Gate to Halishahar,7.5,11,0,Low,Clear,Good,Medium,22.81
+AK Khan to New Market,9.5,8,1,High,Rainy,Good,Low,60.59
+Oxygen to Chawkbazar,6.2,21,0,Medium,Clear,Average,Low,23.77
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Average,Medium,44.79
+Nasirabad to EPZ,11.5,19,1,Severe,Clear,Average,Low,86.03
+GEC Circle to Agrabad,6.5,18,1,Medium,Clear,Average,Low,29.74
+AK Khan to New Market,9.5,11,0,Severe,Cloudy,Average,Low,61.9
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Average,Medium,38.94
+Oxygen to Chawkbazar,6.2,6,0,Medium,Rainy,Good,Medium,28.74
+AK Khan to New Market,9.5,7,0,Low,Clear,Average,Medium,29.16
+Bahaddarhat to Agrabad,9.0,20,0,Medium,Heavy Rain,Average,High,59.58
+Oxygen to Chawkbazar,6.2,18,1,Severe,Rainy,Average,Medium,60.35
+Bahaddarhat to Agrabad,9.0,20,0,Medium,Rainy,Average,High,44.7
+AK Khan to New Market,9.5,18,1,High,Rainy,Poor,Medium,85.23
+Nasirabad to EPZ,11.5,8,1,Severe,Clear,Average,High,100.02
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Rainy,,Low,46.65
+New Market to Bahaddarhat,5.8,10,1,Severe,Clear,Good,Low,38.92
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Good,Low,26.27
+GEC Circle to Agrabad,6.5,21,0,Low,Heavy Rain,Good,Low,24.94
+2 No. Gate to Halishahar,7.5,6,0,High,Clear,Good,Medium,35.97
+Bahaddarhat to Agrabad,9.0,21,0,Severe,Cloudy,Poor,High,85.14
+Oxygen to Chawkbazar,6.2,17,1,Low,Cloudy,Poor,Low,27.81
+Muradpur to Patenga,18.0,21,0,Low,Clear,Poor,High,71.94
+Nasirabad to EPZ,11.5,11,0,Medium,Clear,Good,Low,38.81
+GEC Circle to Agrabad,6.5,15,0,Medium,Cloudy,Average,Medium,27.18
+New Market to Bahaddarhat,5.8,6,0,Low,Clear,Good,Low,16.32
+Oxygen to Chawkbazar,6.2,17,1,High,Rainy,Average,Medium,46.35
+Nasirabad to EPZ,11.5,15,0,Low,Clear,Average,Medium,35.62
+New Market to Bahaddarhat,5.8,17,1,Severe,Cloudy,Average,Medium,47.75
+AK Khan to New Market,9.5,18,1,High,Clear,Good,High,52.46
+AK Khan to New Market,9.5,14,0,Medium,Clear,Average,Medium,37.13
+Bahaddarhat to Agrabad,9.0,17,1,Low,Rainy,Good,Medium,36.11
+AK Khan to New Market,9.5,17,1,High,Heavy Rain,Average,Medium,87.1
+AK Khan to New Market,9.5,10,1,Medium,Clear,Good,Medium,39.36
+Oxygen to Chawkbazar,6.2,16,1,Medium,Rainy,Average,Medium,34.69
+GEC Circle to Agrabad,6.5,13,0,Low,Cloudy,Good,High,19.71
+Muradpur to Patenga,18.0,15,0,Low,Cloudy,Average,Medium,57.36
+New Market to Bahaddarhat,5.8,7,0,Low,Heavy Rain,Average,Low,28.19
+New Market to Bahaddarhat,5.8,6,0,Medium,Cloudy,Poor,Medium,26.7
+Muradpur to Patenga,18.0,22,0,Low,Heavy Rain,Poor,High,106.56
+AK Khan to New Market,9.5,8,1,High,Clear,Average,High,57.46
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Clear,Good,Low,30.16
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Average,High,49.03
+AK Khan to New Market,9.5,15,0,High,Clear,Average,High,53.99
+AK Khan to New Market,9.5,12,0,Low,Clear,Average,Medium,31.19
+Oxygen to Chawkbazar,6.2,9,1,Severe,Clear,Poor,Low,56.04
+New Market to Bahaddarhat,5.8,15,0,High,Clear,Poor,Medium,34.43
+New Market to Bahaddarhat,5.8,14,0,Low,Clear,Good,Medium,16.66
+Oxygen to Chawkbazar,6.2,14,0,Low,Clear,Good,Low,15.31
+2 No. Gate to Halishahar,7.5,9,1,Severe,Clear,Good,High,56.56
+GEC Circle to Agrabad,6.5,13,0,Severe,Rainy,Average,Low,49.95
+New Market to Bahaddarhat,5.8,22,0,High,Clear,Average,Medium,31.01
+New Market to Bahaddarhat,5.8,17,1,Medium,Clear,Good,Medium,23.66
+New Market to Bahaddarhat,5.8,13,0,Low,Heavy Rain,Good,Medium,26.37
+AK Khan to New Market,9.5,7,0,Low,Clear,Good,Medium,26.71
+Muradpur to Patenga,18.0,7,0,Medium,Cloudy,Good,Medium,64.02
+Oxygen to Chawkbazar,6.2,9,1,,Heavy Rain,Poor,High,70.14
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Good,Low,28.75
+Bahaddarhat to Agrabad,9.0,11,0,Low,Cloudy,Average,High,36.47
+Muradpur to Patenga,18.0,15,0,Low,Clear,Good,Low,46.85
+Muradpur to Patenga,18.0,10,1,Medium,Rainy,Good,Medium,93.55
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Average,Low,50.87
+Oxygen to Chawkbazar,6.2,11,0,High,Rainy,Poor,Medium,47.15
+AK Khan to New Market,9.5,14,0,High,Clear,,Medium,50.2
+2 No. Gate to Halishahar,7.5,8,1,High,Clear,Poor,Medium,55.36
+Nasirabad to EPZ,11.5,13,0,Medium,Clear,Poor,Medium,53.88
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Clear,Average,High,46.34
+New Market to Bahaddarhat,5.8,15,0,Medium,Rainy,Poor,Medium,32.74
+GEC Circle to Agrabad,6.5,12,0,High,Heavy Rain,Average,Low,47.2
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Average,High,38.31
+2 No. Gate to Halishahar,7.5,12,0,Medium,Clear,Good,Low,25.2
+Oxygen to Chawkbazar,6.2,17,1,High,Clear,Average,Medium,38.61
+Muradpur to Patenga,18.0,18,1,Medium,Clear,,Medium,94.87
+New Market to Bahaddarhat,5.8,7,0,Low,Clear,Average,High,18.63
+New Market to Bahaddarhat,5.8,9,1,Medium,Cloudy,Average,Medium,27.73
+Oxygen to Chawkbazar,6.2,11,0,Medium,Cloudy,Good,High,25.14
+Nasirabad to EPZ,11.5,18,1,High,Rainy,Average,Medium,88.32
+Nasirabad to EPZ,11.5,19,1,High,Cloudy,Good,Medium,62.22
+Nasirabad to EPZ,11.5,11,0,Medium,Heavy Rain,Average,High,73.86
+Oxygen to Chawkbazar,6.2,22,0,Low,Clear,Average,High,21.59
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Average,Medium,55.03
+GEC Circle to Agrabad,6.5,14,0,High,Cloudy,Average,Medium,35.41
+2 No. Gate to Halishahar,7.5,6,0,Medium,Clear,Good,Low,24.79
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Average,Medium,31.38
+Bahaddarhat to Agrabad,9.0,15,0,Low,Rainy,Good,Medium,30.66
+Bahaddarhat to Agrabad,9.0,14,0,Low,Rainy,Average,Medium,31.74
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Clear,Average,High,37.41
+Muradpur to Patenga,18.0,22,0,Low,Rainy,Average,Medium,74.06
+Nasirabad to EPZ,11.5,17,1,Severe,Cloudy,Good,Medium,81.72
+Oxygen to Chawkbazar,6.2,21,0,High,Clear,Good,Low,26.5
+New Market to Bahaddarhat,5.8,7,0,Medium,Cloudy,Poor,Low,26.49
+Nasirabad to EPZ,11.5,7,0,High,Clear,Good,Low,53.45
+2 No. Gate to Halishahar,7.5,7,0,Medium,Cloudy,Average,Low,30.58
+AK Khan to New Market,9.5,13,0,,Cloudy,Average,Medium,33.76
+AK Khan to New Market,9.5,15,0,Low,Cloudy,Good,High,31.1
+Oxygen to Chawkbazar,6.2,9,1,Low,Clear,Good,Low,18.29
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Cloudy,Good,High,40.42
+Oxygen to Chawkbazar,6.2,18,1,High,Clear,Good,Medium,38.1
+Bahaddarhat to Agrabad,9.0,17,1,High,Rainy,Average,Medium,70.89
+Oxygen to Chawkbazar,6.2,10,1,Severe,Clear,Good,High,46.25
+Muradpur to Patenga,18.0,8,1,Medium,Clear,Poor,Low,93.31
+AK Khan to New Market,9.5,13,0,Severe,Clear,Poor,High,82.38
+AK Khan to New Market,9.5,19,1,High,Clear,Average,High,63.32
+GEC Circle to Agrabad,6.5,18,1,Severe,Clear,Poor,High,63.75
+Nasirabad to EPZ,11.5,6,0,Medium,Rainy,Good,Medium,50.87
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Poor,Low,50.16
+Nasirabad to EPZ,11.5,9,1,Severe,Cloudy,Good,Low,78.45
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Average,Medium,60.5
+Muradpur to Patenga,18.0,17,1,High,Cloudy,Poor,Medium,132.61
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Poor,Medium,41.69
+Nasirabad to EPZ,11.5,19,1,Medium,Rainy,Good,Medium,60.96
+2 No. Gate to Halishahar,7.5,19,1,Severe,Clear,Poor,Medium,74.37
+Bahaddarhat to Agrabad,9.0,7,0,Low,Cloudy,Good,Medium,25.91
+New Market to Bahaddarhat,5.8,21,0,,Rainy,Good,Medium,21.82
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Average,High,31.12
+GEC Circle to Agrabad,6.5,8,1,High,Clear,Average,High,42.85
+Oxygen to Chawkbazar,6.2,20,0,Medium,Rainy,Good,Low,25.47
+AK Khan to New Market,9.5,6,0,High,Cloudy,Poor,Medium,58.11
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Clear,Average,High,43.85
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Average,Medium,26.46
+Oxygen to Chawkbazar,6.2,14,0,Low,Cloudy,Good,Medium,19.11
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Good,Low,26.97
+GEC Circle to Agrabad,6.5,20,0,High,Clear,Good,Medium,30.12
+AK Khan to New Market,9.5,9,1,High,Clear,Average,Medium,56.8
+AK Khan to New Market,9.5,9,1,High,Clear,Average,High,65.26
+AK Khan to New Market,9.5,6,0,Low,Clear,Average,High,32.81
+Muradpur to Patenga,18.0,20,0,Low,Clear,Good,Medium,53.16
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Good,Low,46.48
+Muradpur to Patenga,18.0,11,0,,Cloudy,Good,Medium,54.46
+AK Khan to New Market,9.5,9,1,Medium,Clear,Good,Medium,40.34
+2 No. Gate to Halishahar,7.5,20,0,Medium,Cloudy,Average,High,35.12
+Muradpur to Patenga,18.0,11,0,Low,Clear,Good,High,54.61
+AK Khan to New Market,9.5,7,0,Medium,Clear,Average,Medium,39.1
+New Market to Bahaddarhat,5.8,20,0,Severe,Cloudy,Average,Medium,40.72
+Bahaddarhat to Agrabad,9.0,8,1,High,Clear,Poor,Medium,63.56
+Muradpur to Patenga,18.0,11,0,Severe,Clear,Good,Low,103.5
+Nasirabad to EPZ,11.5,22,0,Low,Rainy,Good,Medium,42.18
+Nasirabad to EPZ,11.5,14,0,Medium,Clear,Good,High,39.47
+Oxygen to Chawkbazar,6.2,13,0,Medium,Rainy,Good,High,29.51
+Muradpur to Patenga,18.0,19,1,Medium,Clear,Average,Medium,85.88
+New Market to Bahaddarhat,5.8,22,0,Low,Clear,Average,Medium,17.76
+New Market to Bahaddarhat,5.8,20,0,High,Clear,Average,Medium,29.58
+GEC Circle to Agrabad,6.5,8,1,High,Clear,Good,High,39.59
+2 No. Gate to Halishahar,7.5,16,1,High,Rainy,Good,Low,47.16
+Bahaddarhat to Agrabad,9.0,13,0,Low,Cloudy,Good,Low,26.06
+Nasirabad to EPZ,11.5,19,1,Severe,Cloudy,Average,Medium,94.22
+2 No. Gate to Halishahar,7.5,9,1,High,Rainy,Good,Medium,48.05
+AK Khan to New Market,9.5,14,0,Low,Cloudy,Poor,Low,38.49
+Nasirabad to EPZ,11.5,6,0,Low,Heavy Rain,Average,Medium,55.84
+Bahaddarhat to Agrabad,9.0,22,0,Low,Cloudy,Good,Low,26.26
+New Market to Bahaddarhat,5.8,6,0,Medium,Clear,Average,High,23.54
+Oxygen to Chawkbazar,6.2,6,0,,Heavy Rain,Good,Low,30.6
+GEC Circle to Agrabad,6.5,8,1,High,Cloudy,Good,Medium,38.31
+AK Khan to New Market,9.5,11,0,High,Clear,Average,High,54.64
+Muradpur to Patenga,18.0,19,1,Low,Clear,Good,Medium,60.73
+Nasirabad to EPZ,11.5,20,0,Severe,Cloudy,Average,Medium,84.2
+GEC Circle to Agrabad,6.5,16,1,Severe,Clear,Average,Medium,52.57
+Oxygen to Chawkbazar,6.2,9,1,Severe,Clear,Good,Medium,44.7
+Oxygen to Chawkbazar,6.2,16,1,Severe,Heavy Rain,Average,Medium,71.7
+Nasirabad to EPZ,11.5,20,0,Low,Clear,Poor,High,47.72
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Good,Low,35.22
+AK Khan to New Market,9.5,13,0,Medium,Clear,Poor,Medium,44.1
+AK Khan to New Market,9.5,7,0,Medium,Rainy,Good,Low,39.26
+Muradpur to Patenga,18.0,10,1,High,Clear,Good,Medium,96.32
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Good,Low,25.56
+GEC Circle to Agrabad,6.5,14,0,Low,Clear,Poor,High,27.35
+2 No. Gate to Halishahar,7.5,11,0,Medium,Rainy,Poor,Low,36.69
+2 No. Gate to Halishahar,7.5,20,0,High,Clear,Average,Low,36.81
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Average,Medium,31.49
+Nasirabad to EPZ,11.5,11,0,High,Clear,Good,Medium,55.55
+2 No. Gate to Halishahar,7.5,10,1,High,Clear,Good,Low,39.73
+2 No. Gate to Halishahar,7.5,20,0,High,Clear,Average,Medium,40.51
+Muradpur to Patenga,18.0,13,0,High,Cloudy,Average,Low,92.71
+2 No. Gate to Halishahar,7.5,20,0,Medium,Cloudy,Average,Medium,31.15
+Nasirabad to EPZ,11.5,19,1,Severe,Clear,Good,Medium,81.8
+2 No. Gate to Halishahar,7.5,11,0,Low,Clear,Good,Medium,22.2
+Oxygen to Chawkbazar,6.2,10,1,High,Rainy,Average,Low,46.08
+Oxygen to Chawkbazar,6.2,16,1,High,Clear,Average,Medium,38.32
+Nasirabad to EPZ,11.5,16,1,Low,Clear,Poor,Low,51.26
+2 No. Gate to Halishahar,7.5,12,0,Low,Rainy,Good,Low,23.52
+Oxygen to Chawkbazar,6.2,18,1,High,Clear,Good,Medium,35.01
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Good,Low,32.36
+AK Khan to New Market,9.5,16,1,Severe,,Good,Medium,65.73
+New Market to Bahaddarhat,5.8,14,0,High,Clear,Average,High,32.35
+Nasirabad to EPZ,11.5,21,0,Medium,Clear,Poor,Medium,52.34
+Bahaddarhat to Agrabad,9.0,10,1,High,Cloudy,Good,Medium,50.57
+Muradpur to Patenga,18.0,12,0,Low,Clear,Good,Low,45.84
+Oxygen to Chawkbazar,6.2,7,0,Low,Cloudy,Good,High,20.92
+New Market to Bahaddarhat,5.8,15,0,Severe,Rainy,Good,Medium,43.87
+New Market to Bahaddarhat,5.8,17,1,High,Clear,Good,High,34.34
+New Market to Bahaddarhat,5.8,9,1,Medium,Clear,Poor,High,32.71
+New Market to Bahaddarhat,5.8,9,1,Low,Clear,Poor,Medium,24.85
+Bahaddarhat to Agrabad,9.0,16,1,High,Cloudy,Average,Medium,57.3
+Oxygen to Chawkbazar,6.2,21,0,Medium,,Good,Medium,23.34
+Nasirabad to EPZ,11.5,15,0,Medium,Clear,Average,Medium,47.47
+Muradpur to Patenga,18.0,12,0,Low,Clear,Average,High,65.94
+GEC Circle to Agrabad,6.5,11,0,Medium,Cloudy,Good,High,26.4
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Poor,Medium,23.59
+Bahaddarhat to Agrabad,9.0,13,0,Medium,Clear,Good,Medium,32.25
+Bahaddarhat to Agrabad,9.0,19,1,Medium,,Poor,Low,46.36
+New Market to Bahaddarhat,5.8,22,0,Medium,Cloudy,Good,Low,20.45
+GEC Circle to Agrabad,6.5,21,0,Low,Rainy,Average,Low,22.92
+Oxygen to Chawkbazar,6.2,10,1,High,Cloudy,Average,Low,39.49
+New Market to Bahaddarhat,5.8,15,0,Medium,Cloudy,Good,Medium,22.0
+Nasirabad to EPZ,11.5,12,0,Low,Cloudy,Average,Medium,36.55
+New Market to Bahaddarhat,5.8,20,0,Low,Cloudy,Average,High,22.86
+Nasirabad to EPZ,11.5,10,1,High,Clear,Average,Medium,67.79
+Nasirabad to EPZ,11.5,14,0,High,Rainy,Average,Medium,75.64
+Nasirabad to EPZ,11.5,20,0,Medium,Cloudy,Poor,Low,54.28
+Oxygen to Chawkbazar,6.2,9,1,,Clear,Average,High,29.72
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Poor,Medium,48.24
+Bahaddarhat to Agrabad,9.0,10,1,Severe,Clear,Good,Low,64.09
+Muradpur to Patenga,18.0,18,1,,Cloudy,Average,High,92.82
+Oxygen to Chawkbazar,6.2,16,1,Medium,Clear,Average,Medium,29.54
+Oxygen to Chawkbazar,6.2,20,0,Low,Cloudy,Poor,Medium,25.13
+GEC Circle to Agrabad,6.5,16,1,High,Cloudy,Average,Low,37.55
+AK Khan to New Market,9.5,10,1,Severe,Clear,Good,High,68.73
+GEC Circle to Agrabad,6.5,12,0,Medium,Clear,Good,Medium,21.58
+New Market to Bahaddarhat,5.8,10,1,Low,Clear,Good,Low,17.37
+AK Khan to New Market,9.5,16,1,Low,Clear,Poor,Medium,40.63
+GEC Circle to Agrabad,6.5,13,0,Low,Rainy,Poor,High,29.79
+Bahaddarhat to Agrabad,9.0,11,0,Low,Clear,Good,Medium,24.47
+New Market to Bahaddarhat,5.8,21,0,Low,Clear,Poor,Medium,20.3
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Clear,Average,Medium,42.79
+Muradpur to Patenga,18.0,9,1,High,Cloudy,Good,Low,98.39
+Bahaddarhat to Agrabad,9.0,19,1,High,Cloudy,Average,Low,55.21
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Good,Medium,36.42
+Oxygen to Chawkbazar,6.2,16,1,High,Rainy,Poor,High,57.53
+Muradpur to Patenga,18.0,16,1,High,Clear,Good,Medium,96.98
+GEC Circle to Agrabad,6.5,6,0,High,Clear,Average,Medium,36.21
+Muradpur to Patenga,18.0,21,0,Low,Rainy,Average,Low,65.92
+New Market to Bahaddarhat,5.8,11,0,Medium,Clear,Poor,Low,27.03
+Nasirabad to EPZ,11.5,8,1,Severe,Clear,Average,Medium,95.86
+AK Khan to New Market,9.5,19,1,Medium,Clear,Average,Medium,45.49
+AK Khan to New Market,9.5,8,1,Medium,Clear,Good,High,41.79
+Nasirabad to EPZ,11.5,16,1,Medium,Clear,Average,Medium,56.01
+New Market to Bahaddarhat,5.8,13,0,Medium,Heavy Rain,Good,Medium,31.11
+GEC Circle to Agrabad,6.5,11,0,Medium,Clear,Average,Medium,26.62
+2 No. Gate to Halishahar,7.5,21,0,Medium,Rainy,Average,High,39.0
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Average,High,31.72
+GEC Circle to Agrabad,6.5,17,1,High,Rainy,Poor,Medium,57.28
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Rainy,Average,Low,42.59
+AK Khan to New Market,9.5,14,0,High,Clear,Average,High,53.08
+GEC Circle to Agrabad,6.5,7,0,High,Cloudy,Average,Low,34.13
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Clear,Average,Medium,42.29
+Bahaddarhat to Agrabad,9.0,13,0,Low,Rainy,Poor,Medium,42.61
+Bahaddarhat to Agrabad,9.0,9,1,High,Rainy,Average,Low,62.92
+2 No. Gate to Halishahar,7.5,9,1,Severe,Cloudy,Average,Medium,64.01
+Muradpur to Patenga,18.0,11,0,High,,Average,High,124.48
+GEC Circle to Agrabad,6.5,17,1,Medium,Clear,Good,Low,25.42
+Oxygen to Chawkbazar,6.2,11,0,Medium,Clear,Good,High,22.55
+AK Khan to New Market,9.5,8,1,High,Cloudy,Average,Medium,63.19
+New Market to Bahaddarhat,5.8,8,1,Medium,Cloudy,Average,High,30.39
+Bahaddarhat to Agrabad,9.0,8,1,Low,Clear,Good,Medium,29.45
+Oxygen to Chawkbazar,6.2,17,1,High,Clear,Average,Low,34.78
+Muradpur to Patenga,18.0,6,0,Medium,Rainy,Average,Medium,86.55
+Bahaddarhat to Agrabad,9.0,8,1,High,Rainy,Poor,Medium,80.43
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Good,Low,44.88
+Muradpur to Patenga,18.0,8,1,Low,Clear,Poor,Low,70.04
+Nasirabad to EPZ,11.5,13,0,Low,Heavy Rain,Poor,Medium,61.02
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Good,Low,14.77
+2 No. Gate to Halishahar,7.5,7,0,Low,Clear,Average,Low,22.96
+Muradpur to Patenga,18.0,9,1,Medium,Rainy,Poor,Medium,117.99
+2 No. Gate to Halishahar,7.5,18,1,High,Clear,Good,Medium,42.29
+Muradpur to Patenga,18.0,8,1,Medium,Clear,Good,Medium,73.67
+GEC Circle to Agrabad,6.5,14,0,Low,Clear,Poor,Medium,24.76
+Oxygen to Chawkbazar,6.2,10,1,Severe,Cloudy,Poor,Medium,59.28
+2 No. Gate to Halishahar,7.5,13,0,Low,Cloudy,Average,Low,23.56
+2 No. Gate to Halishahar,7.5,12,0,Low,Clear,Poor,High,32.32
+Oxygen to Chawkbazar,6.2,22,0,High,Rainy,Poor,Medium,46.96
+Nasirabad to EPZ,11.5,15,0,Medium,Clear,Average,High,48.25
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Good,High,42.31
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Average,High,33.4
+Nasirabad to EPZ,11.5,18,1,High,Heavy Rain,Good,Low,92.72
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Cloudy,Good,Low,31.81
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Medium,18.79
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Good,High,81.7
+2 No. Gate to Halishahar,7.5,11,0,Low,Cloudy,Poor,Low,27.34
+AK Khan to New Market,9.5,8,1,High,Rainy,Average,Medium,70.78
+Muradpur to Patenga,18.0,18,1,Medium,Clear,Average,High,91.85
+Bahaddarhat to Agrabad,9.0,17,1,Severe,Clear,Good,Low,62.74
+Bahaddarhat to Agrabad,9.0,15,0,Low,Clear,Average,Medium,29.81
+2 No. Gate to Halishahar,7.5,9,1,Severe,Cloudy,Average,Medium,62.0
+Muradpur to Patenga,18.0,21,0,Medium,Clear,Average,High,76.84
+GEC Circle to Agrabad,6.5,7,0,Low,Rainy,Poor,High,30.9
+Oxygen to Chawkbazar,6.2,19,1,Severe,Clear,Good,High,46.97
+AK Khan to New Market,9.5,16,1,High,Cloudy,Good,Medium,57.3
+AK Khan to New Market,9.5,20,0,Low,Cloudy,Average,Low,27.48
+GEC Circle to Agrabad,6.5,19,1,Medium,Clear,Average,High,31.03
+Oxygen to Chawkbazar,6.2,12,0,Severe,Clear,Average,Medium,44.19
+Muradpur to Patenga,18.0,11,0,Medium,Clear,Average,Low,69.15
+Bahaddarhat to Agrabad,9.0,8,1,,Cloudy,Average,Low,52.54
+AK Khan to New Market,9.5,19,1,Medium,Rainy,Good,Low,47.12
+Muradpur to Patenga,18.0,13,0,Low,Heavy Rain,Good,Medium,77.37
+Nasirabad to EPZ,11.5,14,0,High,Clear,Poor,Medium,69.63
+Muradpur to Patenga,18.0,19,1,Severe,Cloudy,Average,Medium,150.33
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Poor,Low,81.46
+2 No. Gate to Halishahar,7.5,8,1,Medium,Rainy,,Medium,46.67
+Oxygen to Chawkbazar,6.2,10,1,Severe,Clear,Average,Medium,49.66
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Poor,Medium,31.02
+GEC Circle to Agrabad,6.5,16,1,Medium,,Average,Low,29.53
+2 No. Gate to Halishahar,7.5,18,1,Low,Rainy,Average,Low,32.32
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Clear,Poor,Low,40.75
+GEC Circle to Agrabad,6.5,8,1,Medium,Clear,Average,High,32.0
+GEC Circle to Agrabad,6.5,6,0,Medium,Clear,Poor,High,32.39
+2 No. Gate to Halishahar,7.5,8,1,High,Cloudy,Good,Medium,45.64
+2 No. Gate to Halishahar,7.5,11,0,High,Clear,Poor,Medium,46.95
+AK Khan to New Market,9.5,10,1,Medium,Clear,Good,Medium,38.9
+Oxygen to Chawkbazar,6.2,12,0,High,Cloudy,Good,Medium,31.21
+Bahaddarhat to Agrabad,9.0,11,0,Low,Heavy Rain,Good,Low,35.87
+AK Khan to New Market,9.5,15,0,Medium,Clear,Average,Medium,38.97
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Poor,High,27.52
+Oxygen to Chawkbazar,6.2,20,0,Medium,Clear,Poor,High,31.33
+New Market to Bahaddarhat,5.8,16,1,Medium,Clear,Poor,Medium,32.19
+Oxygen to Chawkbazar,6.2,16,1,High,Clear,Poor,Medium,44.94
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Average,Low,17.52
+Muradpur to Patenga,18.0,20,0,Low,Clear,Average,Low,58.44
+Muradpur to Patenga,18.0,12,0,Low,Clear,Poor,Low,60.59
+2 No. Gate to Halishahar,7.5,8,1,Medium,Rainy,Good,Low,35.86
+Muradpur to Patenga,18.0,20,0,Low,Clear,Poor,Medium,62.14
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Good,Medium,52.39
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Average,Medium,25.83
+AK Khan to New Market,9.5,19,1,High,Clear,Average,Medium,56.6
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,Low,24.45
+Oxygen to Chawkbazar,6.2,21,0,Medium,Cloudy,Good,Medium,22.26
+Muradpur to Patenga,18.0,18,1,Low,Cloudy,Good,Medium,62.29
+2 No. Gate to Halishahar,7.5,9,1,High,Rainy,Average,Low,51.62
+Muradpur to Patenga,18.0,11,0,Medium,Cloudy,Good,Medium,70.34
+AK Khan to New Market,9.5,19,1,Low,Clear,Average,Low,32.48
+New Market to Bahaddarhat,5.8,7,0,Low,Cloudy,Good,Medium,16.87
+New Market to Bahaddarhat,5.8,15,0,Medium,Rainy,Average,Medium,26.93
+2 No. Gate to Halishahar,7.5,7,0,Medium,Clear,Poor,Medium,36.4
+New Market to Bahaddarhat,5.8,12,0,,Clear,Poor,High,23.06
+2 No. Gate to Halishahar,7.5,18,1,High,Clear,Average,Low,42.44
+Nasirabad to EPZ,11.5,17,1,Medium,Rainy,Average,High,67.65
+AK Khan to New Market,9.5,20,0,Medium,Clear,Average,High,42.08
+Nasirabad to EPZ,11.5,15,0,Medium,Clear,Poor,Medium,54.76
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Good,Low,30.38
+GEC Circle to Agrabad,6.5,21,0,Medium,Clear,Average,High,30.06
+New Market to Bahaddarhat,5.8,8,1,Severe,Rainy,Good,High,55.4
+2 No. Gate to Halishahar,7.5,7,0,Medium,Clear,Average,High,30.12
+2 No. Gate to Halishahar,7.5,6,0,Medium,Rainy,Average,High,38.27
+Bahaddarhat to Agrabad,9.0,7,0,Low,Rainy,Poor,Low,37.98
+Bahaddarhat to Agrabad,9.0,18,1,Low,Clear,Poor,High,41.58
+2 No. Gate to Halishahar,7.5,17,1,Medium,Rainy,Good,Low,35.6
+New Market to Bahaddarhat,5.8,17,1,Severe,Clear,Poor,Medium,54.59
+GEC Circle to Agrabad,6.5,21,0,Medium,,Average,High,29.45
+Muradpur to Patenga,18.0,17,1,Low,Clear,Poor,High,85.58
+New Market to Bahaddarhat,5.8,6,0,Medium,Cloudy,Average,Low,25.84
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Good,Low,30.46
+Muradpur to Patenga,18.0,18,1,Severe,Clear,Average,Medium,137.24
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Rainy,Poor,Low,49.43
+Muradpur to Patenga,18.0,9,1,Low,Cloudy,Average,Medium,72.08
+Oxygen to Chawkbazar,6.2,22,0,Severe,Clear,Poor,Low,45.38
+2 No. Gate to Halishahar,7.5,20,0,High,Rainy,Average,High,51.33
+Muradpur to Patenga,18.0,8,1,Medium,Rainy,Average,Medium,103.51
+AK Khan to New Market,9.5,17,1,High,Clear,Average,High,62.8
+AK Khan to New Market,9.5,14,0,Medium,Cloudy,Poor,Low,43.84
+2 No. Gate to Halishahar,7.5,14,0,Low,Cloudy,Average,Medium,25.59
+New Market to Bahaddarhat,5.8,11,0,Low,Clear,Average,Medium,17.68
+Oxygen to Chawkbazar,6.2,18,1,Medium,Clear,Good,Medium,27.91
+Muradpur to Patenga,18.0,14,0,High,Cloudy,Good,Medium,90.15
+AK Khan to New Market,9.5,15,0,Low,Rainy,Average,Medium,38.61
+Muradpur to Patenga,18.0,12,0,Low,Clear,Average,Medium,58.85
+Bahaddarhat to Agrabad,9.0,22,0,Low,Clear,Average,High,28.47
+GEC Circle to Agrabad,6.5,6,0,Low,Clear,,Medium,24.62
+Oxygen to Chawkbazar,6.2,15,0,Low,Cloudy,Good,Medium,16.62
+Nasirabad to EPZ,11.5,17,1,Medium,Rainy,Average,Low,64.61
+AK Khan to New Market,9.5,16,1,Medium,Clear,Good,Low,34.01
+AK Khan to New Market,9.5,16,1,Medium,Cloudy,Good,Medium,42.0
+Oxygen to Chawkbazar,6.2,19,1,Severe,Clear,Good,Low,42.27
+Bahaddarhat to Agrabad,9.0,20,0,Low,Heavy Rain,Average,Medium,41.67
+AK Khan to New Market,9.5,6,0,High,Clear,Poor,Medium,57.83
+New Market to Bahaddarhat,5.8,20,0,Low,Clear,Average,Medium,18.66
+AK Khan to New Market,9.5,16,1,High,Clear,Good,High,60.16
+AK Khan to New Market,9.5,14,0,Low,Clear,Average,High,32.29
+2 No. Gate to Halishahar,7.5,20,0,Low,Clear,Good,Medium,22.45
+Muradpur to Patenga,18.0,15,0,,Rainy,Poor,High,86.46
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Low,17.98
+GEC Circle to Agrabad,6.5,10,1,High,Cloudy,Poor,Medium,49.59
+2 No. Gate to Halishahar,7.5,8,1,Severe,Clear,Good,Low,49.13
+AK Khan to New Market,9.5,12,0,Medium,Clear,Average,Medium,37.7
+AK Khan to New Market,9.5,13,0,Medium,Clear,Good,Medium,31.92
+2 No. Gate to Halishahar,7.5,6,0,Low,Clear,Good,Medium,25.3
+GEC Circle to Agrabad,6.5,19,1,Medium,Cloudy,Average,Medium,30.46
+Bahaddarhat to Agrabad,9.0,15,0,Severe,Heavy Rain,Good,High,85.81
+2 No. Gate to Halishahar,7.5,8,1,High,Clear,Average,High,50.17
+AK Khan to New Market,9.5,17,1,Medium,,Average,High,49.08
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Heavy Rain,Poor,Medium,62.54
+2 No. Gate to Halishahar,7.5,15,0,High,Rainy,Poor,Medium,57.43
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Poor,High,53.14
+Oxygen to Chawkbazar,6.2,18,1,High,Clear,Average,Low,37.25
+Nasirabad to EPZ,11.5,8,1,Severe,Cloudy,Poor,High,117.68
+Bahaddarhat to Agrabad,9.0,8,1,Severe,Rainy,Poor,Low,99.65
+AK Khan to New Market,9.5,21,0,Low,Clear,Average,Low,28.56
+Nasirabad to EPZ,11.5,22,0,High,Rainy,Good,Low,64.09
+Oxygen to Chawkbazar,6.2,13,0,Low,Rainy,Poor,Medium,28.23
+2 No. Gate to Halishahar,7.5,12,0,Low,Clear,Average,Medium,25.31
+GEC Circle to Agrabad,6.5,20,0,Low,Clear,Good,Low,18.38
+New Market to Bahaddarhat,5.8,19,1,Severe,Cloudy,Average,Low,45.29
+2 No. Gate to Halishahar,7.5,11,0,High,Clear,Good,Medium,35.63
+Muradpur to Patenga,18.0,21,0,Low,Clear,Good,High,54.63
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Clear,Poor,Low,46.29
+GEC Circle to Agrabad,6.5,15,0,Low,Clear,Poor,Medium,25.95
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Good,Medium,23.85
+New Market to Bahaddarhat,5.8,22,0,Medium,Clear,Average,Medium,23.62
+AK Khan to New Market,9.5,15,0,Low,Rainy,Poor,Medium,41.01
+New Market to Bahaddarhat,5.8,22,0,Low,Clear,Average,Low,17.62
+Oxygen to Chawkbazar,6.2,10,1,Severe,Clear,Average,Medium,49.57
+AK Khan to New Market,9.5,20,0,Low,Clear,Average,Medium,28.22
+Nasirabad to EPZ,11.5,7,0,Low,Clear,Good,Medium,27.8
+GEC Circle to Agrabad,6.5,10,1,High,Cloudy,Good,Medium,34.45
+Muradpur to Patenga,18.0,22,0,Low,Clear,Average,Low,55.75
+2 No. Gate to Halishahar,7.5,7,0,Medium,Cloudy,Average,High,34.89
+Bahaddarhat to Agrabad,9.0,21,0,Medium,Rainy,Average,Medium,44.12
+2 No. Gate to Halishahar,7.5,13,0,Low,Clear,Good,Low,19.21
+New Market to Bahaddarhat,5.8,17,1,High,Clear,Average,High,37.88
+Bahaddarhat to Agrabad,9.0,16,1,High,Clear,Average,High,59.8
+AK Khan to New Market,9.5,12,0,Medium,Clear,Poor,Medium,47.57
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Average,High,50.81
+Bahaddarhat to Agrabad,9.0,9,1,High,Cloudy,Good,Medium,49.03
+GEC Circle to Agrabad,6.5,20,0,Low,Clear,,Low,19.66
+Oxygen to Chawkbazar,6.2,19,1,Medium,Clear,Poor,Medium,34.26
+Muradpur to Patenga,18.0,8,1,High,Clear,Good,Low,90.16
+AK Khan to New Market,9.5,6,0,Medium,Clear,Average,Low,36.91
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Average,Medium,34.14
+Muradpur to Patenga,18.0,15,0,Low,Clear,Good,Medium,48.96
+New Market to Bahaddarhat,5.8,13,0,,Rainy,Average,High,29.31
+Oxygen to Chawkbazar,6.2,11,0,Low,Clear,Average,High,20.59
+Nasirabad to EPZ,11.5,16,1,Medium,Clear,Average,Low,52.73
+Muradpur to Patenga,18.0,21,0,Severe,Cloudy,Average,High,136.49
+Oxygen to Chawkbazar,6.2,13,0,Medium,Rainy,Poor,Medium,38.43
+Nasirabad to EPZ,11.5,14,0,Low,Rainy,Good,Low,36.72
+Bahaddarhat to Agrabad,9.0,13,0,High,Clear,,Low,51.9
+2 No. Gate to Halishahar,7.5,13,0,Low,Cloudy,Good,Low,19.19
+Bahaddarhat to Agrabad,9.0,9,1,High,Cloudy,Good,High,54.49
+2 No. Gate to Halishahar,7.5,12,0,Low,Rainy,Average,Medium,28.11
+Muradpur to Patenga,18.0,11,0,High,Cloudy,Poor,High,130.49
+Bahaddarhat to Agrabad,9.0,8,1,High,Rainy,Average,Low,60.1
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Good,Medium,39.45
+GEC Circle to Agrabad,6.5,17,1,Severe,Clear,Average,Low,47.81
+GEC Circle to Agrabad,6.5,22,0,Low,Cloudy,Average,Medium,23.89
+Nasirabad to EPZ,11.5,14,0,Medium,Clear,Average,High,52.53
+AK Khan to New Market,9.5,16,1,Medium,Rainy,Average,Medium,52.55
+Muradpur to Patenga,18.0,14,0,Medium,Cloudy,Average,Medium,69.09
+Oxygen to Chawkbazar,6.2,8,1,High,Rainy,Poor,High,59.53
+Oxygen to Chawkbazar,6.2,10,1,High,Heavy Rain,Average,Medium,57.01
+Nasirabad to EPZ,11.5,19,1,Severe,Cloudy,Average,Low,88.68
+GEC Circle to Agrabad,6.5,14,0,Medium,Clear,Average,Medium,26.23
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Good,Medium,40.18
+Muradpur to Patenga,18.0,22,0,Medium,Clear,Good,Medium,65.02
+Muradpur to Patenga,18.0,10,1,High,Cloudy,Poor,Medium,133.57
+AK Khan to New Market,9.5,8,1,Severe,Clear,Good,High,71.19
+Oxygen to Chawkbazar,6.2,8,1,High,Clear,Good,Medium,33.82
+Oxygen to Chawkbazar,6.2,19,1,Medium,Cloudy,Poor,Low,34.21
+GEC Circle to Agrabad,6.5,6,0,Medium,Clear,Average,High,26.99
+Oxygen to Chawkbazar,6.2,17,1,Medium,Clear,Average,Medium,30.05
+AK Khan to New Market,9.5,15,0,Low,Clear,Good,High,27.26
+GEC Circle to Agrabad,6.5,11,0,Medium,Cloudy,Average,Low,25.87
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Good,Medium,66.33
+Muradpur to Patenga,18.0,7,0,High,Cloudy,Average,Medium,102.57
+2 No. Gate to Halishahar,7.5,20,0,Medium,Clear,Poor,High,38.45
+2 No. Gate to Halishahar,7.5,9,1,Medium,Cloudy,Average,Medium,36.41
+GEC Circle to Agrabad,6.5,11,0,Low,Clear,Good,Medium,17.37
+Bahaddarhat to Agrabad,9.0,14,0,Medium,Clear,Average,Low,37.06
+Muradpur to Patenga,18.0,18,1,Medium,Cloudy,Poor,Low,89.85
+AK Khan to New Market,9.5,22,0,High,Clear,Average,High,55.13
+AK Khan to New Market,9.5,7,0,Low,Rainy,Average,Low,38.94
+Bahaddarhat to Agrabad,9.0,18,1,High,Rainy,Average,High,71.48
+Nasirabad to EPZ,11.5,10,1,High,Clear,Poor,Low,76.41
+Muradpur to Patenga,18.0,20,0,Low,Rainy,Good,Medium,57.35
+New Market to Bahaddarhat,5.8,12,0,Medium,Rainy,Good,Medium,25.6
+Nasirabad to EPZ,11.5,19,1,Low,Rainy,Good,Medium,49.25
+2 No. Gate to Halishahar,7.5,19,1,Medium,Clear,Average,Low,31.76
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Good,High,53.89
+Muradpur to Patenga,18.0,6,0,Low,Clear,Poor,Medium,66.76
+GEC Circle to Agrabad,6.5,14,0,Low,Clear,Poor,Medium,23.26
+AK Khan to New Market,9.5,13,0,Low,Clear,Average,Medium,29.56
+Muradpur to Patenga,18.0,21,0,Low,Rainy,Average,Low,65.74
+Nasirabad to EPZ,11.5,6,0,Medium,Cloudy,Good,High,49.33
+GEC Circle to Agrabad,6.5,20,0,Low,Clear,Average,High,22.91
+AK Khan to New Market,9.5,20,0,Low,Clear,Average,Low,27.15
+AK Khan to New Market,9.5,13,0,Medium,Cloudy,Average,Medium,39.66
+Muradpur to Patenga,18.0,17,1,High,Cloudy,Average,Medium,121.05
+Nasirabad to EPZ,11.5,18,1,Severe,Heavy Rain,Poor,Medium,161.14
+New Market to Bahaddarhat,5.8,9,1,High,Clear,Good,High,30.96
+Muradpur to Patenga,18.0,14,0,Low,Cloudy,Average,High,68.88
+Nasirabad to EPZ,11.5,10,1,Medium,Clear,Good,Low,45.83
+Oxygen to Chawkbazar,6.2,8,1,High,Clear,Poor,Low,42.43
+Muradpur to Patenga,18.0,6,0,Medium,Clear,Average,Low,74.3
+Bahaddarhat to Agrabad,9.0,8,1,High,Rainy,Good,Low,56.27
+Muradpur to Patenga,18.0,10,1,Low,Clear,Good,High,62.5
+AK Khan to New Market,9.5,15,0,Low,Cloudy,Average,Low,30.32
+Bahaddarhat to Agrabad,9.0,15,0,High,Clear,Good,Medium,44.15
+GEC Circle to Agrabad,6.5,12,0,Low,Rainy,Good,Medium,22.87
+GEC Circle to Agrabad,6.5,7,0,Low,Clear,Poor,Medium,24.0
+AK Khan to New Market,9.5,22,0,Medium,Clear,Average,Medium,37.06
+2 No. Gate to Halishahar,7.5,22,0,High,Clear,Good,High,38.31
+2 No. Gate to Halishahar,7.5,20,0,Low,Cloudy,Poor,Medium,31.11
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Average,Medium,45.32
+GEC Circle to Agrabad,6.5,8,1,High,Rainy,Good,Medium,44.01
+New Market to Bahaddarhat,5.8,21,0,Medium,Rainy,Good,Medium,26.03
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Average,Low,28.94
+Nasirabad to EPZ,11.5,19,1,High,Clear,Good,Low,58.87
+AK Khan to New Market,9.5,15,0,Low,Cloudy,Poor,Low,32.9
+Nasirabad to EPZ,11.5,14,0,Low,Clear,Average,Low,36.62
+AK Khan to New Market,9.5,20,0,Low,Cloudy,Average,High,28.96
+Oxygen to Chawkbazar,6.2,20,0,Medium,Clear,Average,Medium,24.31
+GEC Circle to Agrabad,6.5,8,1,High,Clear,Good,Low,33.63
+GEC Circle to Agrabad,6.5,15,0,High,Clear,Poor,High,44.42
+AK Khan to New Market,9.5,22,0,Low,Cloudy,Average,Medium,34.69
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Good,Low,14.04
+GEC Circle to Agrabad,6.5,14,0,Medium,Cloudy,Good,Low,22.87
+AK Khan to New Market,9.5,21,0,Medium,Clear,Average,High,41.68
+Nasirabad to EPZ,11.5,10,1,Low,Cloudy,Poor,Medium,51.17
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Poor,Medium,70.61
+GEC Circle to Agrabad,6.5,15,0,Medium,Heavy Rain,Average,Medium,39.71
+GEC Circle to Agrabad,6.5,15,0,Medium,,,Medium,29.45
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Average,Medium,72.37
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Average,Medium,23.35
+New Market to Bahaddarhat,5.8,15,0,High,Clear,Average,Low,28.84
+Muradpur to Patenga,18.0,17,1,High,Clear,Poor,High,137.52
+GEC Circle to Agrabad,6.5,22,0,Medium,Rainy,Good,Medium,27.36
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Average,Low,22.76
+GEC Circle to Agrabad,6.5,22,0,Medium,Rainy,Average,Low,31.98
+Muradpur to Patenga,18.0,15,0,Low,Rainy,Average,Medium,79.5
+AK Khan to New Market,9.5,16,1,Medium,Heavy Rain,Average,Low,63.21
+New Market to Bahaddarhat,5.8,16,1,Severe,Rainy,Average,High,58.56
+New Market to Bahaddarhat,5.8,11,0,Medium,Clear,Good,Medium,21.57
+Oxygen to Chawkbazar,6.2,22,0,Severe,Clear,Average,Medium,42.84
+GEC Circle to Agrabad,6.5,11,0,,Clear,Good,Low,17.42
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Average,Medium,23.87
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Cloudy,Average,Medium,35.61
+GEC Circle to Agrabad,6.5,11,0,Low,Clear,Good,Medium,19.79
+Nasirabad to EPZ,11.5,7,0,Low,Cloudy,Average,High,39.1
+Bahaddarhat to Agrabad,9.0,22,0,Medium,Clear,Average,Medium,39.03
+Oxygen to Chawkbazar,6.2,11,0,Low,Clear,Good,Low,18.22
+AK Khan to New Market,9.5,6,0,Medium,Rainy,Average,Medium,46.31
+2 No. Gate to Halishahar,7.5,11,0,Medium,Rainy,Average,High,38.63
+Bahaddarhat to Agrabad,9.0,12,0,Medium,Cloudy,Average,Medium,38.78
+GEC Circle to Agrabad,6.5,17,1,Medium,Cloudy,Average,High,34.4
+Oxygen to Chawkbazar,6.2,14,0,Low,Clear,Good,High,18.57
+GEC Circle to Agrabad,6.5,22,0,Low,Cloudy,Average,Medium,21.51
+GEC Circle to Agrabad,6.5,18,1,Severe,Cloudy,Good,Low,47.78
+Nasirabad to EPZ,11.5,14,0,Medium,Cloudy,Average,High,49.04
+Nasirabad to EPZ,11.5,18,1,High,Rainy,Average,High,94.42
+Nasirabad to EPZ,11.5,16,1,,Clear,Good,Medium,59.21
+New Market to Bahaddarhat,5.8,21,0,Medium,Clear,Average,Medium,23.87
+Nasirabad to EPZ,11.5,15,0,Medium,Clear,Average,Medium,47.39
+Nasirabad to EPZ,11.5,12,0,Low,Heavy Rain,Average,Low,53.33
+2 No. Gate to Halishahar,7.5,9,1,High,Cloudy,Poor,High,58.74
+Oxygen to Chawkbazar,6.2,19,1,Medium,Cloudy,Average,Low,28.36
+AK Khan to New Market,9.5,6,0,Low,Clear,Poor,Medium,33.88
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Poor,Medium,24.41
+GEC Circle to Agrabad,6.5,21,0,Medium,Clear,Poor,Medium,29.12
+GEC Circle to Agrabad,6.5,6,0,Low,Clear,Good,High,19.9
+Oxygen to Chawkbazar,6.2,18,1,Medium,Heavy Rain,Average,Low,41.04
+GEC Circle to Agrabad,6.5,15,0,Severe,Heavy Rain,Good,Medium,62.13
+GEC Circle to Agrabad,6.5,10,1,High,Rainy,Good,Low,43.08
+Oxygen to Chawkbazar,6.2,8,1,Medium,Cloudy,Good,Medium,26.89
+New Market to Bahaddarhat,5.8,21,0,Medium,Clear,Good,Low,18.18
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Average,Medium,43.88
+Muradpur to Patenga,18.0,9,1,Medium,Clear,Good,Medium,68.94
+Nasirabad to EPZ,11.5,8,1,High,Clear,Good,Low,59.24
+New Market to Bahaddarhat,5.8,7,0,Medium,Rainy,Average,High,29.0
+GEC Circle to Agrabad,6.5,18,1,High,Clear,Good,Medium,34.16
+Oxygen to Chawkbazar,6.2,13,0,Low,,Good,High,28.83
+Muradpur to Patenga,18.0,20,0,High,Clear,Average,High,110.51
+New Market to Bahaddarhat,5.8,10,1,Medium,Clear,Average,Medium,26.06
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Average,Medium,36.41
+2 No. Gate to Halishahar,7.5,6,0,Low,Clear,Average,Low,22.58
+Muradpur to Patenga,18.0,6,0,Medium,Cloudy,Good,Low,64.47
+AK Khan to New Market,9.5,15,0,Medium,Clear,Poor,High,47.41
+Oxygen to Chawkbazar,6.2,17,1,Medium,Cloudy,Average,Low,29.73
+AK Khan to New Market,9.5,20,0,Low,Heavy Rain,Good,Medium,44.0
+Oxygen to Chawkbazar,6.2,11,0,Medium,Cloudy,,Medium,24.04
+Oxygen to Chawkbazar,6.2,17,1,Medium,Clear,Average,Low,27.76
+Muradpur to Patenga,18.0,18,1,High,Clear,Poor,Medium,132.1
+Muradpur to Patenga,18.0,18,1,High,Cloudy,Average,Medium,108.6
+2 No. Gate to Halishahar,7.5,15,0,High,Cloudy,Poor,High,50.76
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Average,High,38.81
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,Low,24.86
+Muradpur to Patenga,18.0,15,0,Medium,Cloudy,Average,Low,73.09
+Nasirabad to EPZ,11.5,22,0,High,Clear,Good,Medium,56.41
+Muradpur to Patenga,18.0,12,0,,Clear,Good,Medium,49.95
+AK Khan to New Market,9.5,17,1,High,Clear,Average,Medium,59.25
+Muradpur to Patenga,18.0,22,0,Low,Rainy,Average,Medium,73.74
+Nasirabad to EPZ,11.5,6,0,Severe,Cloudy,Average,Medium,84.37
+Nasirabad to EPZ,11.5,8,1,High,Clear,Average,Medium,67.99
+AK Khan to New Market,9.5,19,1,Low,Cloudy,Average,Low,36.79
+Muradpur to Patenga,18.0,9,1,Medium,Clear,Good,Medium,77.3
+Bahaddarhat to Agrabad,9.0,6,0,Low,Clear,Poor,Medium,37.2
+2 No. Gate to Halishahar,7.5,9,1,Medium,Cloudy,Average,Medium,36.34
+2 No. Gate to Halishahar,7.5,14,0,High,Cloudy,Good,Medium,37.83
+GEC Circle to Agrabad,6.5,13,0,Severe,Rainy,Good,High,53.74
+AK Khan to New Market,9.5,15,0,Medium,Rainy,Average,Medium,46.3
+Muradpur to Patenga,18.0,13,0,High,Cloudy,Good,High,98.2
+Nasirabad to EPZ,11.5,15,0,Low,Cloudy,Good,Medium,34.48
+Muradpur to Patenga,18.0,21,0,Medium,Rainy,Poor,Low,101.58
+2 No. Gate to Halishahar,7.5,18,1,High,Clear,Average,Medium,44.17
+New Market to Bahaddarhat,5.8,18,1,Medium,Clear,Good,High,26.08
+Muradpur to Patenga,18.0,19,1,Medium,Cloudy,Good,Medium,78.43
+New Market to Bahaddarhat,5.8,20,0,Low,Cloudy,,Medium,21.11
+AK Khan to New Market,9.5,21,0,Medium,Clear,Average,High,41.92
+Muradpur to Patenga,18.0,15,0,Medium,Clear,Average,Low,69.24
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Average,Medium,18.16
+2 No. Gate to Halishahar,7.5,20,0,Severe,Clear,Good,Low,45.28
+Oxygen to Chawkbazar,6.2,12,0,High,Cloudy,Good,High,33.3
+New Market to Bahaddarhat,5.8,10,1,High,Clear,Poor,Medium,42.3
+AK Khan to New Market,9.5,12,0,High,Cloudy,Average,Low,50.2
+New Market to Bahaddarhat,5.8,15,0,Low,Rainy,Good,Medium,20.64
+GEC Circle to Agrabad,6.5,11,0,Medium,Clear,Good,Low,21.55
+AK Khan to New Market,9.5,22,0,Medium,Clear,Average,Medium,38.58
+GEC Circle to Agrabad,6.5,10,1,High,Clear,Average,High,43.32
+Oxygen to Chawkbazar,6.2,9,1,Medium,Clear,Average,High,29.49
+Oxygen to Chawkbazar,6.2,11,0,High,Clear,Poor,Medium,38.22
+GEC Circle to Agrabad,6.5,7,0,Severe,Clear,Average,Medium,45.34
+Bahaddarhat to Agrabad,9.0,22,0,Low,Clear,Average,Medium,29.21
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Good,Low,15.16
+Nasirabad to EPZ,11.5,20,0,High,Clear,Good,High,58.75
+Nasirabad to EPZ,11.5,15,0,Low,Clear,,Medium,37.49
+GEC Circle to Agrabad,6.5,22,0,Medium,Cloudy,Good,High,27.36
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Cloudy,Poor,Low,41.55
+Bahaddarhat to Agrabad,9.0,13,0,Low,Clear,Good,Medium,21.99
+New Market to Bahaddarhat,5.8,18,1,Medium,Heavy Rain,Good,Medium,35.12
+Nasirabad to EPZ,11.5,20,0,Medium,Cloudy,Good,Low,40.1
+Nasirabad to EPZ,11.5,7,0,Medium,Clear,Poor,High,60.19
+2 No. Gate to Halishahar,7.5,18,1,Medium,Clear,Average,Medium,35.79
+AK Khan to New Market,9.5,10,1,Medium,Clear,,High,47.97
+AK Khan to New Market,9.5,18,1,Severe,Clear,Average,Medium,78.14
+Bahaddarhat to Agrabad,9.0,6,0,,Heavy Rain,Good,Low,60.87
+Nasirabad to EPZ,11.5,19,1,High,Clear,Poor,Medium,80.14
+Oxygen to Chawkbazar,6.2,12,0,Medium,Clear,Good,Medium,22.11
+AK Khan to New Market,9.5,14,0,High,Cloudy,Average,Medium,51.78
+Oxygen to Chawkbazar,6.2,10,1,Low,Clear,Good,High,21.11
+GEC Circle to Agrabad,6.5,21,0,Medium,Clear,,Medium,25.71
+GEC Circle to Agrabad,6.5,14,0,Medium,Clear,Average,Medium,23.13
+Muradpur to Patenga,18.0,22,0,High,Cloudy,Average,Medium,102.32
+Muradpur to Patenga,18.0,7,0,Medium,Cloudy,Average,High,79.51
+Nasirabad to EPZ,11.5,12,0,Low,Clear,Average,Medium,36.17
+Muradpur to Patenga,18.0,9,1,Medium,Rainy,Average,Medium,104.12
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Good,Medium,28.37
+AK Khan to New Market,9.5,14,0,High,Clear,Good,High,48.57
+New Market to Bahaddarhat,5.8,17,1,Severe,Cloudy,Good,Medium,42.6
+Muradpur to Patenga,18.0,7,0,Low,Rainy,Average,Medium,75.74
+Bahaddarhat to Agrabad,9.0,17,1,Severe,Clear,Good,High,68.23
+Nasirabad to EPZ,11.5,21,0,Low,Clear,Average,Medium,37.08
+Nasirabad to EPZ,11.5,6,0,Medium,Rainy,Poor,Medium,67.44
+AK Khan to New Market,9.5,7,0,Medium,Clear,Poor,High,46.22
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Clear,Poor,Low,41.45
+Oxygen to Chawkbazar,6.2,15,0,Medium,Clear,Poor,Medium,28.05
+GEC Circle to Agrabad,6.5,12,0,High,Rainy,Poor,Medium,49.47
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Clear,Average,High,36.56
+GEC Circle to Agrabad,6.5,14,0,Medium,Rainy,Poor,High,39.53
+Oxygen to Chawkbazar,6.2,11,0,High,Cloudy,Average,Medium,34.06
+Muradpur to Patenga,18.0,12,0,High,Clear,Average,Medium,98.75
+AK Khan to New Market,9.5,11,0,Medium,Clear,Good,Medium,36.46
+New Market to Bahaddarhat,5.8,22,0,High,Clear,Poor,Medium,37.17
+Nasirabad to EPZ,11.5,21,0,Medium,Clear,Good,Medium,39.13
+AK Khan to New Market,9.5,15,0,Medium,Clear,Poor,Medium,43.59
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Clear,Average,Medium,40.52
+Bahaddarhat to Agrabad,9.0,19,1,Medium,Clear,Good,Low,35.54
+New Market to Bahaddarhat,5.8,19,1,High,Clear,Average,Medium,36.99
+Nasirabad to EPZ,11.5,17,1,Severe,Clear,Average,High,100.25
+Oxygen to Chawkbazar,6.2,16,1,High,Heavy Rain,Good,High,54.21
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Poor,High,85.81
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Poor,Low,26.87
+Bahaddarhat to Agrabad,9.0,14,0,Medium,Clear,Average,Low,33.32
+AK Khan to New Market,9.5,12,0,Low,Clear,Average,Medium,29.36
+New Market to Bahaddarhat,5.8,7,0,Medium,Clear,Average,Medium,23.33
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,Medium,26.78
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Good,Low,29.77
+GEC Circle to Agrabad,6.5,15,0,High,Cloudy,Average,Low,36.0
+Muradpur to Patenga,18.0,6,0,Medium,Rainy,Average,Low,83.17
+Nasirabad to EPZ,11.5,16,1,Medium,Cloudy,Average,Medium,59.16
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Average,Low,40.03
+AK Khan to New Market,9.5,14,0,Medium,Rainy,Poor,High,60.82
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Poor,High,32.11
+New Market to Bahaddarhat,5.8,21,0,High,Clear,Poor,Low,34.54
+Muradpur to Patenga,18.0,11,0,Medium,Clear,Poor,Low,79.11
+Oxygen to Chawkbazar,6.2,16,1,Low,Cloudy,Average,High,26.71
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Poor,Medium,22.15
+Oxygen to Chawkbazar,6.2,9,1,Severe,Clear,Average,High,52.41
+Oxygen to Chawkbazar,6.2,14,0,Low,Clear,Poor,Medium,24.4
+Bahaddarhat to Agrabad,9.0,15,0,Low,Cloudy,Average,Low,29.87
+2 No. Gate to Halishahar,7.5,16,1,High,Clear,Poor,Medium,52.9
+Nasirabad to EPZ,11.5,9,1,Severe,Clear,Average,Low,88.68
+AK Khan to New Market,9.5,19,1,Medium,Rainy,Good,Low,46.04
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Cloudy,Good,Medium,38.38
+Muradpur to Patenga,18.0,22,0,Medium,Cloudy,Average,Medium,75.62
+AK Khan to New Market,9.5,22,0,Low,Rainy,Good,High,37.28
+New Market to Bahaddarhat,5.8,22,0,Medium,Clear,Average,Medium,25.0
+Muradpur to Patenga,18.0,10,1,High,Cloudy,Good,High,109.24
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Clear,Good,Medium,32.92
+Oxygen to Chawkbazar,6.2,9,1,High,Clear,Poor,Medium,45.49
+GEC Circle to Agrabad,6.5,10,1,High,Clear,Good,High,39.54
+2 No. Gate to Halishahar,7.5,16,1,Low,Clear,Average,Medium,26.09
+Muradpur to Patenga,18.0,6,0,Low,Cloudy,Average,Low,59.01
+Nasirabad to EPZ,11.5,10,1,Medium,Clear,Good,Medium,48.9
+GEC Circle to Agrabad,6.5,22,0,High,Clear,Good,Medium,31.93
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Good,Medium,24.3
+GEC Circle to Agrabad,6.5,15,0,High,Clear,Good,Medium,30.5
+Oxygen to Chawkbazar,6.2,15,0,Low,Heavy Rain,Good,Medium,27.75
+2 No. Gate to Halishahar,7.5,22,0,Medium,Heavy Rain,Good,Medium,41.72
+GEC Circle to Agrabad,6.5,14,0,Medium,Heavy Rain,Good,Medium,32.2
+Nasirabad to EPZ,11.5,21,0,,Rainy,Good,High,90.58
+AK Khan to New Market,9.5,17,1,High,Rainy,Average,High,74.14
+Muradpur to Patenga,18.0,9,1,High,Clear,Average,Medium,112.54
+2 No. Gate to Halishahar,7.5,7,0,Low,,Good,Low,22.16
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Average,Medium,40.17
+AK Khan to New Market,9.5,16,1,Medium,Rainy,Average,Medium,54.35
+Nasirabad to EPZ,11.5,17,1,High,Rainy,Good,High,83.1
+Oxygen to Chawkbazar,6.2,12,0,Low,Clear,Poor,Low,21.91
+Muradpur to Patenga,18.0,17,1,High,Clear,Poor,Medium,124.55
+2 No. Gate to Halishahar,7.5,7,0,Low,Cloudy,Good,Medium,22.28
+New Market to Bahaddarhat,5.8,19,1,Severe,Rainy,Poor,High,70.75
+Bahaddarhat to Agrabad,9.0,12,0,High,Rainy,Poor,High,71.88
+2 No. Gate to Halishahar,7.5,22,0,High,Cloudy,Poor,Medium,47.08
+Muradpur to Patenga,18.0,7,0,High,Clear,Good,Low,76.27
+New Market to Bahaddarhat,5.8,9,1,Severe,Cloudy,Poor,Low,53.29
+2 No. Gate to Halishahar,7.5,19,1,High,Clear,Poor,High,53.08
+Muradpur to Patenga,18.0,22,0,Medium,Cloudy,Average,Low,74.9
+AK Khan to New Market,9.5,18,1,High,Clear,Average,Low,54.72
+Muradpur to Patenga,18.0,22,0,Medium,Clear,Average,Medium,74.75
+Muradpur to Patenga,18.0,22,0,Medium,Cloudy,Average,Medium,74.99
+Oxygen to Chawkbazar,6.2,6,0,High,Clear,Average,Low,32.43
+AK Khan to New Market,9.5,8,1,High,Rainy,Average,High,78.17
+Bahaddarhat to Agrabad,9.0,18,1,Severe,Clear,Average,Medium,72.07
+Nasirabad to EPZ,11.5,21,0,Medium,Rainy,Average,Medium,55.99
+Nasirabad to EPZ,11.5,18,1,Severe,Cloudy,Good,Medium,85.36
+Oxygen to Chawkbazar,6.2,21,0,Low,Clear,Average,Low,19.78
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,High,29.1
+2 No. Gate to Halishahar,7.5,6,0,Low,Heavy Rain,Poor,Low,37.37
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Poor,High,88.09
+AK Khan to New Market,9.5,13,0,Low,Clear,Good,Low,29.61
+Oxygen to Chawkbazar,6.2,6,0,High,Clear,Average,Medium,34.0
+2 No. Gate to Halishahar,7.5,9,1,Medium,Cloudy,Average,Medium,35.93
+2 No. Gate to Halishahar,7.5,10,1,Severe,Cloudy,Average,Medium,62.61
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Poor,Medium,50.35
+New Market to Bahaddarhat,5.8,12,0,Medium,Clear,Average,Medium,25.4
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Average,Medium,44.93
+Nasirabad to EPZ,11.5,17,1,Severe,Rainy,Poor,Low,124.15
+Muradpur to Patenga,18.0,15,0,Low,Cloudy,Good,Medium,54.26
+Muradpur to Patenga,18.0,10,1,Medium,Cloudy,Average,Low,83.29
+New Market to Bahaddarhat,5.8,20,0,Low,Clear,Average,Medium,18.56
+New Market to Bahaddarhat,5.8,16,1,Severe,Rainy,Good,Low,46.68
+Bahaddarhat to Agrabad,9.0,12,0,Medium,,Good,Medium,33.31
+2 No. Gate to Halishahar,7.5,17,1,Severe,Clear,Average,High,63.13
+New Market to Bahaddarhat,5.8,16,1,High,,Poor,Medium,40.42
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Average,Medium,35.79
+AK Khan to New Market,9.5,12,0,High,Clear,Average,Medium,49.69
+New Market to Bahaddarhat,5.8,17,1,Severe,Clear,Poor,High,57.82
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Clear,Good,Low,32.08
+2 No. Gate to Halishahar,7.5,10,1,High,Clear,Average,Medium,43.65
+2 No. Gate to Halishahar,7.5,16,1,Severe,Clear,Poor,Medium,71.34
+New Market to Bahaddarhat,5.8,10,1,Low,Rainy,Average,Medium,25.8
+Nasirabad to EPZ,11.5,11,0,High,Clear,Poor,Low,67.56
+2 No. Gate to Halishahar,7.5,17,1,Medium,Rainy,Average,Low,37.85
+AK Khan to New Market,9.5,21,0,Medium,Rainy,Good,High,44.88
+AK Khan to New Market,9.5,17,1,Medium,Clear,Poor,High,52.94
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Medium,19.48
+AK Khan to New Market,9.5,12,0,Low,Cloudy,Poor,Medium,39.63
+AK Khan to New Market,9.5,19,1,Medium,Cloudy,Average,Medium,46.97
+2 No. Gate to Halishahar,7.5,20,0,High,Cloudy,Poor,High,53.54
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Clear,Good,High,38.38
+Nasirabad to EPZ,11.5,10,1,Medium,Clear,Average,High,54.89
+AK Khan to New Market,9.5,14,0,Medium,Clear,Average,Low,37.39
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Good,Medium,28.42
+GEC Circle to Agrabad,6.5,13,0,Low,Cloudy,Average,Medium,21.22
+Nasirabad to EPZ,11.5,6,0,Low,Cloudy,Average,Low,39.47
+2 No. Gate to Halishahar,7.5,18,1,Medium,Cloudy,Average,Medium,35.12
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Good,Low,19.78
+Muradpur to Patenga,18.0,21,0,High,Clear,Average,Low,93.89
+Nasirabad to EPZ,11.5,7,0,High,Rainy,Good,Medium,69.82
+Bahaddarhat to Agrabad,9.0,19,1,High,Clear,Average,Low,50.51
+New Market to Bahaddarhat,5.8,9,1,High,Rainy,Good,Medium,40.49
+Oxygen to Chawkbazar,6.2,8,1,High,Cloudy,Average,High,42.09
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Good,High,79.13
+Bahaddarhat to Agrabad,9.0,19,1,Medium,Clear,Average,Medium,38.89
+Oxygen to Chawkbazar,6.2,21,0,Low,Clear,Poor,Medium,21.93
+Oxygen to Chawkbazar,6.2,15,0,Severe,Clear,Average,Medium,41.55
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Average,Medium,74.52
+New Market to Bahaddarhat,5.8,18,1,Severe,,Average,Medium,46.69
+Muradpur to Patenga,18.0,7,0,,Clear,Average,High,68.17
+AK Khan to New Market,9.5,13,0,Medium,Cloudy,Average,Medium,41.01
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Average,High,25.53
+Oxygen to Chawkbazar,6.2,14,0,Low,,Poor,High,27.35
+Muradpur to Patenga,18.0,9,1,High,Rainy,,Medium,134.92
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Poor,High,99.89
+New Market to Bahaddarhat,5.8,11,0,Low,Clear,,Medium,20.8
+New Market to Bahaddarhat,5.8,11,0,Medium,Rainy,,High,26.51
+New Market to Bahaddarhat,5.8,6,0,Low,Rainy,,High,24.24
+Muradpur to Patenga,18.0,13,0,High,Rainy,Good,High,107.62
+GEC Circle to Agrabad,6.5,11,0,Medium,Rainy,Good,Medium,28.93
+Muradpur to Patenga,18.0,7,0,High,Rainy,Good,Low,96.52
+AK Khan to New Market,9.5,9,1,Low,Heavy Rain,,Medium,61.81
+GEC Circle to Agrabad,6.5,21,0,Medium,Cloudy,Poor,Medium,31.7
+GEC Circle to Agrabad,6.5,12,0,Medium,,Average,Medium,25.88
+2 No. Gate to Halishahar,7.5,13,0,,Clear,Good,High,24.73
+GEC Circle to Agrabad,6.5,10,1,Severe,Clear,Good,High,50.03
+Oxygen to Chawkbazar,6.2,19,1,Severe,Rainy,Good,High,56.45
+Muradpur to Patenga,18.0,9,1,Severe,Clear,Poor,Medium,165.82
+GEC Circle to Agrabad,6.5,8,1,Severe,Cloudy,Good,Low,44.95
+2 No. Gate to Halishahar,7.5,8,1,High,Cloudy,,Medium,40.79
+New Market to Bahaddarhat,5.8,22,0,High,Clear,Average,Medium,29.55
+AK Khan to New Market,9.5,12,0,Medium,Rainy,Good,Medium,42.75
+Oxygen to Chawkbazar,6.2,16,1,Medium,Heavy Rain,Average,Low,38.09
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Good,Medium,37.38
+Nasirabad to EPZ,11.5,9,1,Severe,Cloudy,Good,Low,84.23
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Good,Medium,28.6
+2 No. Gate to Halishahar,7.5,11,0,Medium,Cloudy,Average,Medium,32.92
+Muradpur to Patenga,18.0,16,1,High,Rainy,Average,High,142.68
+Muradpur to Patenga,18.0,17,1,High,Clear,Poor,Medium,120.85
+Nasirabad to EPZ,11.5,20,0,Low,Clear,Average,High,41.61
+2 No. Gate to Halishahar,7.5,17,1,High,Cloudy,Poor,High,59.72
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Good,Medium,22.21
+Oxygen to Chawkbazar,6.2,15,0,Medium,Clear,Good,High,21.56
+Oxygen to Chawkbazar,6.2,8,1,High,Clear,Average,Medium,38.31
+Oxygen to Chawkbazar,6.2,20,0,Medium,Clear,Average,Medium,24.83
+Bahaddarhat to Agrabad,9.0,13,0,Medium,Clear,Good,Medium,30.56
+Oxygen to Chawkbazar,6.2,17,1,High,Clear,Average,Low,36.68
+Muradpur to Patenga,18.0,8,1,High,Cloudy,Good,Low,96.57
+2 No. Gate to Halishahar,7.5,15,0,Medium,Clear,Average,High,31.92
+New Market to Bahaddarhat,5.8,9,1,High,Clear,Good,Medium,31.4
+Muradpur to Patenga,18.0,12,0,High,Clear,Average,Low,91.15
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Average,Medium,24.89
+New Market to Bahaddarhat,5.8,10,1,Severe,Clear,Good,Medium,41.36
+Bahaddarhat to Agrabad,9.0,17,1,Medium,,Average,Medium,43.21
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Good,Low,19.72
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Good,High,24.34
+2 No. Gate to Halishahar,7.5,7,0,Medium,Clear,Average,Medium,29.99
+GEC Circle to Agrabad,6.5,7,0,Low,Heavy Rain,Good,Low,26.93
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Average,Low,43.94
+AK Khan to New Market,9.5,19,1,Severe,Clear,Good,High,72.56
+New Market to Bahaddarhat,5.8,6,0,High,Clear,Good,Low,25.71
+GEC Circle to Agrabad,6.5,19,1,High,Clear,Average,Low,38.53
+Oxygen to Chawkbazar,6.2,10,1,High,Clear,Good,Medium,34.96
+AK Khan to New Market,9.5,8,1,Low,Clear,Average,Medium,35.46
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Good,Low,31.65
+GEC Circle to Agrabad,6.5,15,0,Low,Rainy,Average,Medium,25.68
+Bahaddarhat to Agrabad,9.0,14,0,High,Heavy Rain,Average,Low,66.37
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Average,High,43.26
+2 No. Gate to Halishahar,7.5,15,0,Low,Rainy,Average,Low,27.12
+Bahaddarhat to Agrabad,9.0,8,1,High,Cloudy,Average,Medium,56.01
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Average,High,46.98
+Muradpur to Patenga,18.0,8,1,Medium,Clear,Good,Medium,78.04
+Nasirabad to EPZ,11.5,16,1,Medium,Clear,Average,Medium,52.44
+GEC Circle to Agrabad,6.5,19,1,Severe,Cloudy,Good,Low,44.47
+AK Khan to New Market,9.5,17,1,High,Cloudy,Good,Medium,55.02
+Muradpur to Patenga,18.0,20,0,Low,Cloudy,Good,High,57.8
+Oxygen to Chawkbazar,6.2,18,1,Medium,Cloudy,Average,Medium,28.6
+2 No. Gate to Halishahar,7.5,21,0,High,Clear,,Medium,36.86
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Average,Low,23.47
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Rainy,Average,Low,49.63
+Muradpur to Patenga,18.0,21,0,High,Rainy,Poor,Medium,131.57
+AK Khan to New Market,9.5,22,0,Low,Rainy,Average,High,39.33
+GEC Circle to Agrabad,6.5,12,0,Medium,Cloudy,Average,High,29.19
+GEC Circle to Agrabad,6.5,18,1,Severe,Clear,Poor,Low,57.93
+AK Khan to New Market,9.5,7,0,Medium,Clear,Good,Medium,37.04
+Nasirabad to EPZ,11.5,8,1,High,Clear,Good,Low,60.96
+Muradpur to Patenga,18.0,19,1,High,Rainy,Average,High,137.52
+Muradpur to Patenga,18.0,12,0,Low,Clear,Average,Medium,57.36
+Muradpur to Patenga,18.0,20,0,Severe,Clear,Good,Low,106.02
+Nasirabad to EPZ,11.5,20,0,Medium,Clear,Average,Low,44.55
+Oxygen to Chawkbazar,6.2,12,0,Medium,Clear,Poor,Low,27.19
+Oxygen to Chawkbazar,6.2,6,0,Low,Rainy,Average,Low,21.57
+New Market to Bahaddarhat,5.8,18,1,Severe,Cloudy,Good,Medium,43.83
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Rainy,Good,High,44.7
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Clear,Good,Low,34.64
+Nasirabad to EPZ,11.5,11,0,Low,Clear,Poor,High,47.85
+Muradpur to Patenga,18.0,22,0,Low,Clear,Poor,Medium,62.88
+2 No. Gate to Halishahar,7.5,12,0,Medium,Cloudy,Average,Medium,31.26
+Bahaddarhat to Agrabad,9.0,15,0,Low,Rainy,Average,Medium,37.57
+Muradpur to Patenga,18.0,6,0,Low,Clear,Average,Medium,63.1
+2 No. Gate to Halishahar,7.5,12,0,Medium,Cloudy,Good,Low,27.96
+Bahaddarhat to Agrabad,9.0,19,1,Severe,Clear,Good,Medium,65.47
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Clear,Average,High,43.16
+Nasirabad to EPZ,11.5,6,0,,Clear,Good,Medium,41.57
+Oxygen to Chawkbazar,6.2,11,0,Severe,Clear,Average,Medium,43.6
+AK Khan to New Market,9.5,6,0,Medium,Clear,Average,Medium,37.18
+Bahaddarhat to Agrabad,9.0,12,0,Low,Clear,Good,High,26.55
+Oxygen to Chawkbazar,6.2,20,0,Medium,Rainy,Good,Medium,27.66
+GEC Circle to Agrabad,6.5,6,0,,Cloudy,Average,Medium,37.31
+Muradpur to Patenga,18.0,16,1,Severe,Cloudy,Average,Medium,145.91
+GEC Circle to Agrabad,6.5,6,0,Medium,Rainy,Good,Low,23.67
+GEC Circle to Agrabad,6.5,13,0,High,Rainy,Average,High,44.73
+Bahaddarhat to Agrabad,9.0,20,0,Low,Clear,Good,Low,26.92
+2 No. Gate to Halishahar,7.5,8,1,High,Cloudy,Good,Medium,43.96
+GEC Circle to Agrabad,6.5,21,0,Low,Heavy Rain,Poor,Medium,35.83
+AK Khan to New Market,9.5,18,1,Severe,Clear,Poor,High,95.07
+2 No. Gate to Halishahar,7.5,18,1,High,Cloudy,Poor,Low,50.34
+Muradpur to Patenga,18.0,11,0,High,Clear,Poor,Medium,107.71
+AK Khan to New Market,9.5,21,0,Medium,Clear,Good,Low,32.17
+Bahaddarhat to Agrabad,9.0,12,0,Medium,Clear,Good,Low,29.97
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Average,High,27.7
+Muradpur to Patenga,18.0,20,0,High,Cloudy,Poor,Low,114.57
+Nasirabad to EPZ,11.5,20,0,High,Clear,Average,Low,54.85
+Muradpur to Patenga,18.0,12,0,Medium,Cloudy,Good,Low,65.4
+Bahaddarhat to Agrabad,9.0,17,1,High,Cloudy,Good,High,56.27
+Bahaddarhat to Agrabad,9.0,6,0,Low,Clear,Average,Low,28.44
+Nasirabad to EPZ,11.5,6,0,Low,Clear,Poor,Medium,41.47
+Nasirabad to EPZ,11.5,17,1,High,Clear,Good,Low,60.6
+2 No. Gate to Halishahar,7.5,13,0,Medium,Cloudy,Poor,Medium,36.39
+New Market to Bahaddarhat,5.8,14,0,Medium,Cloudy,Average,Low,24.02
+Muradpur to Patenga,18.0,19,1,High,Heavy Rain,Average,Medium,158.77
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Average,Medium,34.11
+AK Khan to New Market,9.5,16,1,Severe,Rainy,Good,High,90.24
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Average,Low,53.13
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Average,Medium,26.31
+2 No. Gate to Halishahar,7.5,11,0,Low,Clear,Poor,Low,25.17
+AK Khan to New Market,9.5,6,0,Medium,Clear,Average,Medium,40.9
+New Market to Bahaddarhat,5.8,11,0,Medium,Clear,Poor,Medium,26.28
+Bahaddarhat to Agrabad,9.0,13,0,Low,Clear,Average,Medium,31.37
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Average,Medium,37.37
+Bahaddarhat to Agrabad,9.0,11,0,Low,Cloudy,Good,Low,25.38
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Average,Low,44.7
+AK Khan to New Market,9.5,7,0,Medium,Heavy Rain,Average,High,58.63
+2 No. Gate to Halishahar,7.5,16,1,High,Cloudy,Average,Medium,48.58
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Average,Low,51.04
+Bahaddarhat to Agrabad,9.0,14,0,Low,Heavy Rain,Average,Medium,42.36
+2 No. Gate to Halishahar,7.5,20,0,Medium,Clear,,Medium,29.16
+2 No. Gate to Halishahar,7.5,12,0,Low,Clear,Good,Medium,23.38
+Nasirabad to EPZ,11.5,22,0,High,Clear,Poor,Medium,74.73
+GEC Circle to Agrabad,6.5,17,1,Low,Rainy,Poor,High,36.03
+Muradpur to Patenga,18.0,12,0,Low,Rainy,Average,High,83.12
+New Market to Bahaddarhat,5.8,11,0,Medium,Cloudy,Average,High,26.46
+Nasirabad to EPZ,11.5,14,0,Low,Clear,Average,Medium,39.82
+Nasirabad to EPZ,11.5,12,0,Medium,Rainy,Good,Medium,49.46
+Nasirabad to EPZ,11.5,19,1,Severe,Clear,Average,High,97.73
+AK Khan to New Market,9.5,13,0,Severe,,Average,High,69.91
+New Market to Bahaddarhat,5.8,18,1,High,Rainy,Poor,High,52.98
+Bahaddarhat to Agrabad,9.0,18,1,Severe,Cloudy,Average,Low,72.5
+New Market to Bahaddarhat,5.8,6,0,Low,Rainy,Poor,High,27.34
+GEC Circle to Agrabad,6.5,9,1,High,,Poor,Medium,45.82
+New Market to Bahaddarhat,5.8,7,0,Medium,Rainy,Average,Low,26.72
+AK Khan to New Market,9.5,12,0,Low,Rainy,Average,Low,34.33
+2 No. Gate to Halishahar,7.5,12,0,Low,Cloudy,Good,Medium,19.99
+AK Khan to New Market,9.5,21,0,Low,Cloudy,Good,Medium,28.48
+Nasirabad to EPZ,11.5,15,0,Low,,Poor,Medium,53.65
+New Market to Bahaddarhat,5.8,7,0,Medium,Clear,Good,Medium,21.88
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Good,Medium,27.03
+Nasirabad to EPZ,11.5,12,0,Medium,Cloudy,,Medium,57.22
+GEC Circle to Agrabad,6.5,15,0,Low,Clear,Good,High,21.21
+Bahaddarhat to Agrabad,9.0,16,1,High,Clear,Poor,Medium,63.87
+GEC Circle to Agrabad,6.5,19,1,High,Clear,Average,Medium,41.13
+2 No. Gate to Halishahar,7.5,22,0,Medium,Cloudy,Good,Low,25.24
+GEC Circle to Agrabad,6.5,16,1,High,Cloudy,Good,Medium,37.61
+Nasirabad to EPZ,11.5,19,1,High,Rainy,Good,Medium,79.77
+AK Khan to New Market,9.5,15,0,Low,Heavy Rain,Good,Medium,41.5
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,,Medium,35.03
+2 No. Gate to Halishahar,7.5,21,0,High,Clear,Good,Medium,37.48
+Muradpur to Patenga,18.0,15,0,Low,Cloudy,Average,Medium,66.01
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Average,Medium,42.62
+2 No. Gate to Halishahar,7.5,18,1,High,Clear,Good,Medium,40.72
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Clear,Poor,High,43.25
+2 No. Gate to Halishahar,7.5,12,0,Medium,Clear,Poor,Low,32.83
+Muradpur to Patenga,18.0,15,0,Low,Cloudy,Average,Low,54.91
+New Market to Bahaddarhat,5.8,17,1,Severe,Clear,Good,Medium,42.88
+Nasirabad to EPZ,11.5,19,1,High,Clear,Average,Medium,68.63
+New Market to Bahaddarhat,5.8,15,0,High,Cloudy,Good,Medium,28.31
+New Market to Bahaddarhat,5.8,15,0,Medium,Clear,Good,High,22.35
+AK Khan to New Market,9.5,19,1,High,Clear,Good,Low,50.28
+2 No. Gate to Halishahar,7.5,15,0,Severe,Rainy,Good,Low,53.42
+Oxygen to Chawkbazar,6.2,22,0,Low,Clear,Average,Medium,20.87
+AK Khan to New Market,9.5,17,1,Medium,Clear,Good,Medium,38.17
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Average,High,36.19
+Nasirabad to EPZ,11.5,22,0,Medium,,Good,Medium,42.79
+New Market to Bahaddarhat,5.8,22,0,High,Clear,Poor,High,37.27
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Good,High,24.68
+Oxygen to Chawkbazar,6.2,17,1,High,Cloudy,Good,Medium,35.37
+Oxygen to Chawkbazar,6.2,15,0,Low,Cloudy,Good,Medium,19.05
+New Market to Bahaddarhat,5.8,10,1,Severe,Clear,Poor,High,56.41
+Muradpur to Patenga,18.0,11,0,Low,Rainy,Average,Low,66.55
+Nasirabad to EPZ,11.5,7,0,Medium,Clear,Good,High,43.77
+Oxygen to Chawkbazar,6.2,15,0,Medium,Heavy Rain,Average,High,36.75
+Oxygen to Chawkbazar,6.2,20,0,Low,Cloudy,Good,High,21.86
+Muradpur to Patenga,18.0,13,0,Medium,Cloudy,Good,Medium,64.84
+Oxygen to Chawkbazar,6.2,14,0,Low,Rainy,Good,Medium,20.83
+Bahaddarhat to Agrabad,9.0,8,1,Low,Clear,Average,Medium,32.38
+AK Khan to New Market,9.5,17,1,Medium,Clear,Average,Medium,43.11
+Oxygen to Chawkbazar,6.2,10,1,Severe,Clear,Average,Low,46.31
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Average,Low,23.0
+Oxygen to Chawkbazar,6.2,8,1,Low,Cloudy,Good,Low,21.81
+Nasirabad to EPZ,11.5,19,1,Severe,,Average,High,98.54
+2 No. Gate to Halishahar,7.5,18,1,Medium,Rainy,Average,Medium,42.95
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Average,Low,29.67
+Nasirabad to EPZ,11.5,12,0,Low,Rainy,Average,Medium,51.31
+New Market to Bahaddarhat,5.8,12,0,High,Cloudy,Average,Low,29.34
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Average,Medium,18.19
+Bahaddarhat to Agrabad,9.0,18,1,Severe,Cloudy,Average,Medium,77.54
+GEC Circle to Agrabad,6.5,12,0,High,Cloudy,Average,High,41.03
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Clear,Average,High,40.05
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Poor,Low,31.57
+2 No. Gate to Halishahar,7.5,14,0,Medium,Clear,Good,Medium,25.85
+Nasirabad to EPZ,11.5,19,1,Medium,Cloudy,Poor,High,70.41
+Oxygen to Chawkbazar,6.2,6,0,High,Clear,Average,High,35.19
+Oxygen to Chawkbazar,6.2,20,0,Low,Cloudy,Poor,High,26.12
+2 No. Gate to Halishahar,7.5,20,0,Low,Heavy Rain,Poor,Medium,41.3
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Average,Medium,41.07
+Muradpur to Patenga,18.0,6,0,Severe,Clear,Good,Low,111.53
+Bahaddarhat to Agrabad,9.0,20,0,Low,Clear,Average,Low,24.65
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Clear,Average,Medium,35.96
+Muradpur to Patenga,18.0,9,1,Low,Clear,Poor,Low,71.29
+Muradpur to Patenga,18.0,8,1,High,Rainy,Average,Medium,131.62
+AK Khan to New Market,9.5,12,0,High,Rainy,Good,Medium,55.48
+Bahaddarhat to Agrabad,9.0,7,0,High,Clear,Average,High,49.43
+GEC Circle to Agrabad,6.5,12,0,Medium,Rainy,Good,Low,28.19
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Poor,Low,30.09
+Bahaddarhat to Agrabad,9.0,16,1,Low,Clear,Average,Medium,33.68
+Oxygen to Chawkbazar,6.2,12,0,Medium,Cloudy,Poor,High,33.05
+Nasirabad to EPZ,11.5,21,0,High,Clear,Poor,High,73.04
+2 No. Gate to Halishahar,7.5,6,0,Medium,Clear,Average,Medium,30.1
+Bahaddarhat to Agrabad,9.0,10,1,Severe,Clear,Average,Medium,70.73
+GEC Circle to Agrabad,6.5,15,0,Low,Cloudy,Average,Low,21.92
+AK Khan to New Market,9.5,18,1,High,Clear,Average,Low,59.96
+New Market to Bahaddarhat,5.8,17,1,High,Rainy,Good,Medium,38.36
+Bahaddarhat to Agrabad,9.0,9,1,High,Cloudy,Good,Medium,49.19
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Good,Low,26.13
+New Market to Bahaddarhat,5.8,16,1,Low,Clear,,Medium,19.99
+AK Khan to New Market,9.5,16,1,High,Cloudy,Good,High,59.14
+New Market to Bahaddarhat,5.8,6,0,Medium,Cloudy,Good,Medium,21.86
+Bahaddarhat to Agrabad,9.0,6,0,Severe,Clear,Good,Low,52.07
+GEC Circle to Agrabad,6.5,21,0,High,Rainy,Average,Medium,42.31
+Oxygen to Chawkbazar,6.2,6,0,High,Clear,Average,Medium,34.25
+New Market to Bahaddarhat,5.8,9,1,High,Cloudy,Poor,Low,39.11
+Oxygen to Chawkbazar,6.2,14,0,High,Heavy Rain,Average,Low,46.98
+Nasirabad to EPZ,11.5,16,1,Medium,Cloudy,Poor,Medium,64.73
+GEC Circle to Agrabad,6.5,6,0,Low,Cloudy,Average,Low,22.14
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Average,Medium,40.95
+AK Khan to New Market,9.5,14,0,Low,Rainy,Good,Medium,33.53
+Muradpur to Patenga,18.0,19,1,Medium,Rainy,Good,High,99.97
+Muradpur to Patenga,18.0,10,1,Medium,Clear,Poor,High,105.55
+Muradpur to Patenga,18.0,12,0,Low,Clear,Average,Medium,60.72
+AK Khan to New Market,9.5,20,0,Medium,Rainy,Good,High,46.9
+2 No. Gate to Halishahar,7.5,14,0,Low,Rainy,Average,High,31.97
+Nasirabad to EPZ,11.5,19,1,High,Rainy,Good,Low,68.87
+Nasirabad to EPZ,11.5,14,0,Medium,Cloudy,Average,High,53.2
+2 No. Gate to Halishahar,7.5,20,0,Low,Cloudy,Poor,Low,29.29
+Oxygen to Chawkbazar,6.2,11,0,Medium,Clear,Good,High,25.29
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Good,High,35.35
+Bahaddarhat to Agrabad,9.0,6,0,High,Clear,Good,Medium,45.35
+GEC Circle to Agrabad,6.5,9,1,Severe,Clear,Good,Low,43.57
+Oxygen to Chawkbazar,6.2,18,1,,Clear,Average,Medium,49.38
+New Market to Bahaddarhat,5.8,6,0,High,Clear,Average,Medium,31.04
+AK Khan to New Market,9.5,22,0,High,Clear,Average,Medium,47.56
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Average,Medium,35.73
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Average,Medium,20.43
+New Market to Bahaddarhat,5.8,15,0,Medium,Clear,Poor,Medium,27.48
+Nasirabad to EPZ,11.5,7,0,,Rainy,Good,Low,48.81
+Bahaddarhat to Agrabad,9.0,6,0,Severe,Cloudy,Average,High,72.38
+AK Khan to New Market,9.5,19,1,Medium,Clear,Good,Medium,33.89
+Oxygen to Chawkbazar,6.2,8,1,Medium,Clear,Good,Low,21.3
+Muradpur to Patenga,18.0,14,0,Medium,Cloudy,Good,Low,65.61
+Oxygen to Chawkbazar,6.2,8,1,High,Heavy Rain,Good,Medium,48.17
+GEC Circle to Agrabad,6.5,14,0,Low,Clear,Poor,Low,23.24
+AK Khan to New Market,9.5,19,1,Medium,Cloudy,Good,Medium,42.39
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Poor,Low,23.07
+New Market to Bahaddarhat,5.8,17,1,High,,Average,Low,32.88
+Muradpur to Patenga,18.0,21,0,Medium,Clear,Average,Low,63.07
+Muradpur to Patenga,18.0,17,1,Medium,Clear,Average,Medium,85.29
+GEC Circle to Agrabad,6.5,17,1,Low,Clear,Average,Medium,22.56
+Oxygen to Chawkbazar,6.2,8,1,Low,Clear,Average,High,24.46
+GEC Circle to Agrabad,6.5,14,0,High,Clear,Average,High,36.78
+Muradpur to Patenga,18.0,22,0,Low,,Average,High,64.05
+Oxygen to Chawkbazar,6.2,19,1,Medium,Cloudy,Average,Low,29.2
+AK Khan to New Market,9.5,18,1,High,Clear,Good,High,54.98
+AK Khan to New Market,9.5,19,1,High,Rainy,Good,Medium,64.4
+2 No. Gate to Halishahar,7.5,7,0,Low,Cloudy,Poor,Medium,30.05
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Poor,High,28.32
+Nasirabad to EPZ,11.5,19,1,High,Clear,Good,High,63.31
+Muradpur to Patenga,18.0,12,0,Medium,Clear,,High,70.15
+GEC Circle to Agrabad,6.5,13,0,High,Clear,Average,Medium,36.51
+AK Khan to New Market,9.5,9,1,Medium,Clear,Good,Medium,39.62
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Poor,Low,22.36
+Bahaddarhat to Agrabad,9.0,20,0,Medium,Clear,Average,Medium,41.18
+Nasirabad to EPZ,11.5,6,0,Low,Rainy,Good,Low,37.41
+New Market to Bahaddarhat,5.8,21,0,Low,Clear,Average,Medium,16.96
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Average,Medium,22.94
+GEC Circle to Agrabad,6.5,19,1,Medium,Cloudy,Good,Medium,28.09
+AK Khan to New Market,9.5,15,0,Low,Heavy Rain,Poor,High,56.76
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Poor,Low,39.65
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Cloudy,Good,Medium,35.23
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Good,Low,73.3
+Nasirabad to EPZ,11.5,11,0,Low,Clear,Poor,Low,39.06
+New Market to Bahaddarhat,5.8,14,0,Low,Rainy,Good,Medium,20.36
+GEC Circle to Agrabad,6.5,19,1,High,Cloudy,Average,Medium,43.1
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Good,Medium,23.33
+Oxygen to Chawkbazar,6.2,13,0,Low,Cloudy,Average,Medium,19.73
+AK Khan to New Market,9.5,6,0,Low,Cloudy,Poor,Medium,38.44
+2 No. Gate to Halishahar,7.5,18,1,High,Cloudy,Average,Low,44.31
+GEC Circle to Agrabad,6.5,12,0,Medium,Cloudy,Good,Low,23.26
+Bahaddarhat to Agrabad,9.0,10,1,Severe,Clear,Average,Medium,73.47
+Muradpur to Patenga,18.0,6,0,Low,Clear,Good,High,58.45
+2 No. Gate to Halishahar,7.5,12,0,Low,Rainy,Average,High,31.85
+Nasirabad to EPZ,11.5,11,0,Medium,Clear,Poor,Medium,54.0
+2 No. Gate to Halishahar,7.5,21,0,High,Heavy Rain,Good,Low,48.93
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Average,Low,27.57
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Good,Low,21.16
+New Market to Bahaddarhat,5.8,13,0,Low,Heavy Rain,Average,High,30.8
+Bahaddarhat to Agrabad,9.0,22,0,Low,Clear,Poor,High,34.03
+AK Khan to New Market,9.5,8,1,Medium,Cloudy,Poor,Medium,51.91
+Oxygen to Chawkbazar,6.2,17,1,High,Clear,Average,High,41.1
+Oxygen to Chawkbazar,6.2,16,1,High,Rainy,Average,Medium,49.26
+New Market to Bahaddarhat,5.8,17,1,Medium,Clear,Average,Medium,24.22
+New Market to Bahaddarhat,5.8,18,1,Severe,Clear,Average,High,49.26
+Nasirabad to EPZ,11.5,19,1,High,Clear,Average,Low,66.5
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Clear,Poor,Medium,47.76
+Bahaddarhat to Agrabad,9.0,15,0,Low,Clear,Poor,Medium,32.85
+GEC Circle to Agrabad,6.5,11,0,Medium,Rainy,Poor,Low,32.78
+GEC Circle to Agrabad,6.5,12,0,High,Clear,Average,Medium,33.39
+Oxygen to Chawkbazar,6.2,10,1,High,Cloudy,Average,Medium,39.04
+2 No. Gate to Halishahar,7.5,14,0,Medium,Cloudy,Average,High,33.13
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Good,High,44.84
+GEC Circle to Agrabad,6.5,14,0,Severe,Clear,,Low,36.69
+Muradpur to Patenga,18.0,18,1,High,Cloudy,Good,Medium,103.54
+Oxygen to Chawkbazar,6.2,17,1,,Clear,Poor,High,46.43
+GEC Circle to Agrabad,6.5,16,1,High,Clear,Good,Medium,36.92
+AK Khan to New Market,9.5,15,0,Medium,Cloudy,Average,Low,38.24
+AK Khan to New Market,9.5,21,0,High,Rainy,Good,Medium,52.13
+GEC Circle to Agrabad,6.5,9,1,Medium,Rainy,Average,Medium,36.64
+2 No. Gate to Halishahar,7.5,14,0,Low,Clear,Average,Medium,23.18
+Nasirabad to EPZ,11.5,14,0,Low,Clear,Average,Low,31.93
+GEC Circle to Agrabad,6.5,13,0,Low,Cloudy,,Low,20.04
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Average,Medium,28.28
+2 No. Gate to Halishahar,7.5,11,0,Severe,Clear,Poor,High,65.85
+GEC Circle to Agrabad,6.5,11,0,Medium,,Average,Medium,38.25
+Bahaddarhat to Agrabad,9.0,20,0,Low,Clear,Good,Medium,25.77
+Muradpur to Patenga,18.0,19,1,Medium,Clear,Average,Medium,84.83
+Nasirabad to EPZ,11.5,12,0,Medium,Heavy Rain,Average,Low,69.32
+Bahaddarhat to Agrabad,9.0,10,1,Severe,Clear,Good,Medium,64.38
+2 No. Gate to Halishahar,7.5,10,1,High,Cloudy,Poor,Medium,56.79
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Poor,High,31.68
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Average,Low,37.32
+Muradpur to Patenga,18.0,22,0,Medium,Clear,Average,High,75.17
+2 No. Gate to Halishahar,7.5,21,0,,Clear,Average,Medium,39.83
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Average,High,19.96
+Muradpur to Patenga,18.0,15,0,Low,Clear,Average,Medium,56.19
+New Market to Bahaddarhat,5.8,8,1,High,Rainy,Good,Low,36.31
+Muradpur to Patenga,18.0,16,1,Severe,Rainy,Average,Low,169.44
+Muradpur to Patenga,18.0,21,0,Medium,Heavy Rain,Average,Low,102.27
+New Market to Bahaddarhat,5.8,17,1,Low,Clear,Average,Low,21.28
+New Market to Bahaddarhat,5.8,17,1,High,Clear,Poor,High,42.84
+2 No. Gate to Halishahar,7.5,8,1,High,Clear,Poor,Medium,52.63
+New Market to Bahaddarhat,5.8,15,0,Medium,Rainy,Good,High,27.79
+New Market to Bahaddarhat,5.8,19,1,Severe,Clear,Good,High,43.26
+Oxygen to Chawkbazar,6.2,11,0,Medium,Rainy,Good,Medium,26.92
+2 No. Gate to Halishahar,7.5,8,1,Severe,Clear,Poor,Medium,69.18
+AK Khan to New Market,9.5,13,0,Medium,Rainy,Average,High,51.52
+GEC Circle to Agrabad,6.5,10,1,Medium,Rainy,Average,Medium,35.2
+New Market to Bahaddarhat,5.8,13,0,Medium,Cloudy,Poor,Low,25.96
+AK Khan to New Market,9.5,7,0,High,Cloudy,Average,High,52.95
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Poor,Medium,53.35
+Muradpur to Patenga,18.0,20,0,High,Clear,Good,Medium,83.11
+2 No. Gate to Halishahar,7.5,22,0,Medium,Clear,Good,High,28.72
+AK Khan to New Market,9.5,15,0,Medium,Clear,Average,High,39.88
+Nasirabad to EPZ,11.5,14,0,Medium,Rainy,Average,Medium,53.8
+Bahaddarhat to Agrabad,9.0,10,1,Low,Rainy,Average,Low,37.41
+2 No. Gate to Halishahar,7.5,22,0,Medium,Cloudy,Good,High,29.77
+2 No. Gate to Halishahar,7.5,15,0,Low,,Poor,High,31.79
+AK Khan to New Market,9.5,16,1,Medium,Clear,Poor,Low,45.8
+AK Khan to New Market,9.5,18,1,High,Rainy,Good,Medium,64.12
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Average,Low,41.11
+AK Khan to New Market,9.5,22,0,High,Clear,Average,Medium,49.6
+GEC Circle to Agrabad,6.5,9,1,Medium,Clear,Average,Medium,30.39
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Average,Low,22.88
+Bahaddarhat to Agrabad,9.0,14,0,High,Rainy,Poor,Medium,67.29
+New Market to Bahaddarhat,5.8,20,0,High,Clear,Poor,High,38.56
+GEC Circle to Agrabad,6.5,7,0,Low,Rainy,Good,Medium,24.11
+Oxygen to Chawkbazar,6.2,20,0,High,Cloudy,Average,Low,31.89
+Bahaddarhat to Agrabad,9.0,9,1,High,Heavy Rain,Average,Medium,80.96
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Good,Medium,21.28
+GEC Circle to Agrabad,6.5,14,0,Medium,Clear,Average,Low,25.2
+Bahaddarhat to Agrabad,9.0,6,0,Low,Heavy Rain,Poor,Medium,51.72
+Muradpur to Patenga,18.0,19,1,Severe,Clear,Good,Medium,134.6
+AK Khan to New Market,9.5,10,1,High,Clear,Average,Medium,58.45
+Bahaddarhat to Agrabad,9.0,21,0,High,Clear,Poor,High,59.2
+GEC Circle to Agrabad,6.5,14,0,High,Clear,Good,Medium,30.66
+Nasirabad to EPZ,11.5,17,1,Medium,Cloudy,Average,High,61.13
+Bahaddarhat to Agrabad,9.0,21,0,High,Clear,Average,Low,41.88
+GEC Circle to Agrabad,6.5,16,1,Medium,Clear,Average,High,33.93
+New Market to Bahaddarhat,5.8,6,0,Low,Clear,Average,Low,16.12
+2 No. Gate to Halishahar,7.5,21,0,Medium,Cloudy,Average,Medium,28.53
+AK Khan to New Market,9.5,10,1,Medium,Heavy Rain,Poor,Medium,75.67
+GEC Circle to Agrabad,6.5,6,0,Low,Rainy,Poor,Medium,30.44
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Good,High,32.48
+GEC Circle to Agrabad,6.5,7,0,Low,Cloudy,Good,Medium,20.52
+GEC Circle to Agrabad,6.5,10,1,Medium,Clear,Poor,Medium,33.19
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Clear,Good,Medium,31.56
+GEC Circle to Agrabad,6.5,10,1,Medium,Heavy Rain,Good,Low,36.82
+Bahaddarhat to Agrabad,9.0,10,1,High,Cloudy,Average,Medium,58.4
+GEC Circle to Agrabad,6.5,18,1,Low,Clear,Average,Medium,26.11
+Nasirabad to EPZ,11.5,11,0,Medium,Clear,Average,High,49.75
+New Market to Bahaddarhat,5.8,10,1,Severe,Clear,Poor,Medium,53.01
+2 No. Gate to Halishahar,7.5,19,1,High,Clear,Average,Medium,44.46
+AK Khan to New Market,9.5,21,0,Low,Cloudy,,Medium,34.53
+AK Khan to New Market,9.5,12,0,Medium,Clear,Good,Medium,33.75
+New Market to Bahaddarhat,5.8,6,0,Low,Cloudy,Poor,Medium,22.99
+Bahaddarhat to Agrabad,9.0,19,1,Medium,Heavy Rain,Average,Low,61.29
+New Market to Bahaddarhat,5.8,11,0,High,Clear,Poor,High,39.51
+Muradpur to Patenga,18.0,21,0,Low,Clear,Poor,Medium,65.1
+Bahaddarhat to Agrabad,9.0,10,1,Medium,Rainy,Average,Medium,53.26
+Muradpur to Patenga,18.0,11,0,Medium,Clear,Good,Low,59.21
+Bahaddarhat to Agrabad,9.0,12,0,Medium,Clear,Good,Medium,32.07
+2 No. Gate to Halishahar,7.5,19,1,Severe,Cloudy,Average,Medium,62.88
+Nasirabad to EPZ,11.5,21,0,Severe,Clear,Average,High,85.39
+New Market to Bahaddarhat,5.8,14,0,Medium,Cloudy,Average,Medium,23.89
+Oxygen to Chawkbazar,6.2,15,0,High,Rainy,Average,Low,38.64
+AK Khan to New Market,9.5,18,1,High,Clear,Good,High,59.16
+Nasirabad to EPZ,11.5,12,0,High,Cloudy,Poor,Medium,73.15
+Oxygen to Chawkbazar,6.2,21,0,Severe,Heavy Rain,Poor,Medium,75.94
+GEC Circle to Agrabad,6.5,12,0,High,Clear,,High,39.3
+GEC Circle to Agrabad,6.5,22,0,Medium,Clear,Poor,Low,28.14
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Good,Medium,40.41
+2 No. Gate to Halishahar,7.5,16,1,High,Cloudy,Poor,High,59.95
+Oxygen to Chawkbazar,6.2,16,1,Medium,Clear,Good,Medium,24.62
+GEC Circle to Agrabad,6.5,11,0,Low,Clear,Good,Medium,17.39
+Muradpur to Patenga,18.0,8,1,Severe,Clear,Poor,Medium,173.43
+AK Khan to New Market,9.5,15,0,Low,Rainy,Poor,Medium,43.15
+GEC Circle to Agrabad,6.5,15,0,High,Rainy,Good,High,38.97
+2 No. Gate to Halishahar,7.5,18,1,,Rainy,Average,Medium,42.5
+AK Khan to New Market,9.5,15,0,High,Cloudy,Good,High,48.51
+Bahaddarhat to Agrabad,9.0,14,0,Medium,Clear,Average,Medium,37.38
+Bahaddarhat to Agrabad,9.0,22,0,Medium,Clear,Average,Low,35.47
+Muradpur to Patenga,18.0,14,0,High,Clear,Good,High,89.84
+New Market to Bahaddarhat,5.8,20,0,High,Clear,Average,Medium,32.57
+Oxygen to Chawkbazar,6.2,22,0,Low,Cloudy,Good,Medium,18.25
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Good,Low,28.23
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Average,Low,22.17
+Bahaddarhat to Agrabad,9.0,21,0,Low,Clear,Average,Low,27.05
+Muradpur to Patenga,18.0,9,1,Medium,Rainy,Average,Medium,101.71
+2 No. Gate to Halishahar,7.5,22,0,Low,Rainy,Good,High,29.71
+2 No. Gate to Halishahar,7.5,7,0,Medium,Clear,Average,Medium,31.1
+Bahaddarhat to Agrabad,9.0,9,1,High,Clear,Poor,Medium,63.36
+AK Khan to New Market,9.5,20,0,Medium,Cloudy,Good,Medium,34.78
+Nasirabad to EPZ,11.5,19,1,Low,Cloudy,Good,Medium,43.02
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Poor,Low,44.15
+New Market to Bahaddarhat,5.8,13,0,Medium,Clear,Average,Medium,22.03
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Good,Medium,27.61
+Nasirabad to EPZ,11.5,17,1,Severe,Cloudy,Average,Low,87.89
+Oxygen to Chawkbazar,6.2,11,0,Medium,Clear,Good,High,22.33
+Muradpur to Patenga,18.0,10,1,Medium,Heavy Rain,Average,High,137.61
+AK Khan to New Market,9.5,21,0,Medium,Clear,Good,Medium,32.66
+GEC Circle to Agrabad,6.5,6,0,Low,Cloudy,Good,Low,20.16
+AK Khan to New Market,9.5,17,1,Medium,Clear,Good,High,44.07
+GEC Circle to Agrabad,6.5,6,0,High,Rainy,Good,Low,36.79
+New Market to Bahaddarhat,5.8,18,1,Medium,Rainy,Poor,Medium,38.31
+GEC Circle to Agrabad,6.5,21,0,Medium,Rainy,Good,Medium,29.36
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Average,Medium,48.66
+2 No. Gate to Halishahar,7.5,16,1,Medium,Clear,Average,High,38.12
+Muradpur to Patenga,18.0,12,0,High,Clear,Good,Medium,87.23
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Average,Medium,39.4
+Muradpur to Patenga,18.0,8,1,Medium,Clear,Average,Low,78.24
+Nasirabad to EPZ,11.5,9,1,Medium,Clear,Average,Medium,49.27
+Nasirabad to EPZ,11.5,8,1,High,Rainy,Good,Low,71.2
+Nasirabad to EPZ,11.5,7,0,High,Clear,Average,High,59.72
+Muradpur to Patenga,18.0,17,1,Low,Clear,Good,Low,55.64
+2 No. Gate to Halishahar,7.5,18,1,High,Cloudy,Good,High,47.09
+Nasirabad to EPZ,11.5,20,0,Medium,Cloudy,Average,High,47.04
+Bahaddarhat to Agrabad,9.0,8,1,High,Clear,Average,Medium,53.64
+New Market to Bahaddarhat,5.8,13,0,Low,Clear,Good,Medium,15.68
+GEC Circle to Agrabad,6.5,19,1,Medium,Clear,Average,Low,29.2
+2 No. Gate to Halishahar,7.5,12,0,Medium,Clear,Average,High,31.45
+GEC Circle to Agrabad,6.5,10,1,Low,Clear,Average,Medium,23.64
+Oxygen to Chawkbazar,6.2,9,1,Medium,Clear,Poor,Low,30.92
+Nasirabad to EPZ,11.5,12,0,Low,Clear,Average,Medium,39.81
+Muradpur to Patenga,18.0,16,1,High,Clear,Poor,Medium,126.79
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Poor,Medium,36.07
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Rainy,Average,High,45.24
+Muradpur to Patenga,18.0,16,1,High,Heavy Rain,Poor,High,203.34
+Muradpur to Patenga,18.0,15,0,Low,Rainy,Good,Low,60.83
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Good,Low,24.36
+GEC Circle to Agrabad,6.5,6,0,Medium,Clear,Average,Medium,26.23
+AK Khan to New Market,9.5,20,0,Low,Clear,Average,Low,27.28
+Nasirabad to EPZ,11.5,22,0,Medium,Heavy Rain,,Medium,72.27
+AK Khan to New Market,9.5,6,0,Low,Clear,Average,Low,30.99
+Muradpur to Patenga,18.0,9,1,Medium,Clear,Average,Medium,88.7
+New Market to Bahaddarhat,5.8,6,0,Medium,Heavy Rain,Good,Medium,30.61
+Oxygen to Chawkbazar,6.2,8,1,High,,Average,High,41.98
+2 No. Gate to Halishahar,7.5,7,0,High,Clear,Poor,Medium,46.53
+Bahaddarhat to Agrabad,9.0,21,0,Low,Rainy,Average,High,40.07
+Bahaddarhat to Agrabad,9.0,13,0,Low,Heavy Rain,Good,Low,36.77
+New Market to Bahaddarhat,5.8,11,0,Medium,Clear,Average,Low,22.63
+Muradpur to Patenga,18.0,15,0,Low,Clear,Good,Medium,51.2
+Oxygen to Chawkbazar,6.2,10,1,Medium,Clear,Average,Medium,27.3
+AK Khan to New Market,9.5,17,1,Severe,Cloudy,Good,High,76.02
+Nasirabad to EPZ,11.5,15,0,Low,Clear,Average,Medium,35.57
+AK Khan to New Market,9.5,12,0,Medium,Clear,Good,Low,34.33
+New Market to Bahaddarhat,5.8,15,0,High,Cloudy,Average,Medium,30.89
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Average,Low,22.59
+Muradpur to Patenga,18.0,17,1,Severe,Clear,Good,High,137.35
+New Market to Bahaddarhat,5.8,6,0,Medium,Rainy,Average,Medium,27.0
+Oxygen to Chawkbazar,6.2,10,1,High,,Good,Low,38.77
+Bahaddarhat to Agrabad,9.0,6,0,Low,Clear,Average,Low,28.44
+Oxygen to Chawkbazar,6.2,15,0,High,Heavy Rain,Average,Low,44.88
+2 No. Gate to Halishahar,7.5,9,1,Low,Rainy,Good,Medium,29.84
+2 No. Gate to Halishahar,7.5,17,1,Medium,Rainy,Average,Medium,41.14
+New Market to Bahaddarhat,5.8,19,1,High,Clear,Good,Low,30.86
+Muradpur to Patenga,18.0,6,0,Low,Clear,Poor,High,68.52
+AK Khan to New Market,9.5,16,1,High,Clear,Average,Medium,57.78
+GEC Circle to Agrabad,6.5,22,0,High,Clear,Average,Low,33.32
+2 No. Gate to Halishahar,7.5,6,0,Low,Cloudy,Average,Low,20.57
+Muradpur to Patenga,18.0,15,0,Medium,Clear,Average,Medium,66.59
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Good,High,23.87
+2 No. Gate to Halishahar,7.5,10,1,Severe,Cloudy,Good,Low,51.44
+Oxygen to Chawkbazar,6.2,22,0,Medium,Clear,Average,Medium,25.56
+Nasirabad to EPZ,11.5,20,0,Low,Rainy,Average,Low,43.44
+Nasirabad to EPZ,11.5,19,1,High,,Good,Low,58.15
+GEC Circle to Agrabad,6.5,7,0,Low,Clear,Good,High,21.14
+Nasirabad to EPZ,11.5,20,0,Low,Clear,Poor,Medium,44.96
+2 No. Gate to Halishahar,7.5,16,1,Medium,Clear,Average,Low,31.53
+Oxygen to Chawkbazar,6.2,15,0,Low,Cloudy,Average,Low,17.77
+Muradpur to Patenga,18.0,18,1,High,Rainy,Average,Medium,135.69
+Oxygen to Chawkbazar,6.2,8,1,High,Clear,Average,Medium,39.69
+New Market to Bahaddarhat,5.8,20,0,Severe,Clear,Poor,High,49.34
+Bahaddarhat to Agrabad,9.0,11,0,Low,Cloudy,Average,Medium,30.61
+Nasirabad to EPZ,11.5,11,0,Medium,Rainy,Poor,High,75.48
+Nasirabad to EPZ,11.5,7,0,Low,Clear,Good,High,36.98
+Bahaddarhat to Agrabad,9.0,13,0,Low,Clear,Average,Medium,26.38
+New Market to Bahaddarhat,5.8,20,0,Low,Clear,Poor,Low,21.89
+Muradpur to Patenga,18.0,16,1,High,Clear,Good,Low,93.49
+New Market to Bahaddarhat,5.8,9,1,High,Rainy,Good,Medium,38.58
+Nasirabad to EPZ,11.5,10,1,Medium,Rainy,Good,Medium,59.74
+GEC Circle to Agrabad,6.5,19,1,Medium,Clear,Poor,Medium,35.77
+AK Khan to New Market,9.5,17,1,High,Clear,Good,Medium,51.97
+New Market to Bahaddarhat,5.8,19,1,High,Rainy,Poor,Medium,51.66
+GEC Circle to Agrabad,6.5,12,0,Medium,Cloudy,Good,Medium,26.29
+Muradpur to Patenga,18.0,11,0,High,Clear,Average,Medium,92.92
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Average,Low,41.49
+Nasirabad to EPZ,11.5,19,1,High,Clear,Average,Medium,69.58
+2 No. Gate to Halishahar,7.5,17,1,Severe,Clear,Average,Medium,60.29
+GEC Circle to Agrabad,6.5,14,0,High,Clear,Good,Medium,32.32
+Muradpur to Patenga,18.0,14,0,Medium,Clear,Average,High,73.73
+GEC Circle to Agrabad,6.5,20,0,High,Clear,Good,Medium,31.69
+Bahaddarhat to Agrabad,9.0,9,1,High,Clear,Good,Medium,47.86
+Nasirabad to EPZ,11.5,18,1,High,Rainy,Poor,Medium,99.15
+2 No. Gate to Halishahar,7.5,9,1,High,Clear,Average,Medium,47.21
+Muradpur to Patenga,18.0,13,0,Medium,Cloudy,Good,Low,59.5
+Bahaddarhat to Agrabad,9.0,20,0,High,Clear,,Medium,51.65
+GEC Circle to Agrabad,6.5,7,0,Medium,Cloudy,Good,Low,22.27
+Bahaddarhat to Agrabad,9.0,13,0,Medium,Cloudy,Good,High,36.09
+Muradpur to Patenga,18.0,22,0,Low,Rainy,Poor,High,83.72
+Nasirabad to EPZ,11.5,12,0,Medium,Cloudy,Average,High,51.02
+2 No. Gate to Halishahar,7.5,13,0,High,Clear,Good,Medium,35.95
+GEC Circle to Agrabad,6.5,20,0,Low,Cloudy,Average,Medium,22.44
+Muradpur to Patenga,18.0,22,0,Low,Clear,Average,Medium,61.22
+Oxygen to Chawkbazar,6.2,7,0,Low,Rainy,Good,Medium,21.79
+Bahaddarhat to Agrabad,9.0,6,0,Low,Clear,Average,Medium,28.97
+Oxygen to Chawkbazar,6.2,9,1,Low,Clear,Good,Medium,19.91
+2 No. Gate to Halishahar,7.5,6,0,Medium,Cloudy,Average,Medium,31.43
+GEC Circle to Agrabad,6.5,16,1,Medium,Rainy,Good,Medium,32.94
+Nasirabad to EPZ,11.5,17,1,Medium,Cloudy,Average,Medium,58.43
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Cloudy,Average,Medium,45.86
+AK Khan to New Market,9.5,17,1,High,Cloudy,Average,Low,55.76
+AK Khan to New Market,9.5,22,0,Medium,Rainy,Poor,Medium,55.46
+Muradpur to Patenga,18.0,16,1,,Clear,Average,High,94.32
+New Market to Bahaddarhat,5.8,19,1,High,Cloudy,Good,Medium,34.36
+Nasirabad to EPZ,11.5,10,1,Medium,Clear,Good,Medium,49.66
+Oxygen to Chawkbazar,6.2,10,1,Severe,Clear,Poor,Medium,57.74
+AK Khan to New Market,9.5,21,0,High,Cloudy,,Medium,57.41
+2 No. Gate to Halishahar,7.5,19,1,High,Clear,Good,Low,38.81
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Good,Low,26.81
+Oxygen to Chawkbazar,6.2,16,1,High,Heavy Rain,Poor,High,70.99
+Bahaddarhat to Agrabad,9.0,12,0,Medium,Clear,Average,Low,32.47
+Nasirabad to EPZ,11.5,6,0,Medium,Cloudy,,Medium,43.19
+Nasirabad to EPZ,11.5,19,1,Low,,Average,Medium,40.45
+Oxygen to Chawkbazar,6.2,16,1,Severe,Clear,Average,High,51.75
+New Market to Bahaddarhat,5.8,19,1,Low,Clear,Good,Medium,19.73
+Nasirabad to EPZ,11.5,6,0,Low,Clear,Good,Medium,30.35
+AK Khan to New Market,9.5,7,0,Medium,Clear,Good,Low,30.29
+New Market to Bahaddarhat,5.8,16,1,Severe,Clear,Average,High,50.79
+Muradpur to Patenga,18.0,21,0,Low,Heavy Rain,Poor,High,108.19
+2 No. Gate to Halishahar,7.5,22,0,Medium,Cloudy,Average,Medium,31.61
+Nasirabad to EPZ,11.5,9,1,Medium,Clear,Average,Medium,52.62
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Average,High,40.82
+New Market to Bahaddarhat,5.8,21,0,Severe,Clear,Average,Medium,39.94
+Muradpur to Patenga,18.0,10,1,Medium,Clear,Average,Low,82.73
+AK Khan to New Market,9.5,14,0,Medium,Rainy,Average,Low,44.0
+AK Khan to New Market,9.5,18,1,Medium,Cloudy,Good,Medium,41.43
+GEC Circle to Agrabad,6.5,18,1,,Clear,Good,Medium,26.31
+2 No. Gate to Halishahar,7.5,14,0,,Rainy,Good,High,29.81
+GEC Circle to Agrabad,6.5,7,0,Low,,Average,Low,20.13
+Bahaddarhat to Agrabad,9.0,14,0,Low,Clear,Good,Low,25.45
+Muradpur to Patenga,18.0,7,0,Low,Rainy,Average,High,75.5
+AK Khan to New Market,9.5,20,0,Medium,Clear,Poor,Low,40.92
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Average,Low,35.18
+Oxygen to Chawkbazar,6.2,8,1,Medium,Clear,Poor,High,34.1
+Bahaddarhat to Agrabad,9.0,22,0,Low,Rainy,Good,Medium,33.99
+Muradpur to Patenga,18.0,22,0,High,Cloudy,Good,Low,89.64
+AK Khan to New Market,9.5,11,0,Low,Cloudy,Average,High,31.3
+AK Khan to New Market,9.5,11,0,Medium,Clear,Average,High,41.32
+Muradpur to Patenga,18.0,11,0,High,Clear,Average,Medium,95.55
+Muradpur to Patenga,18.0,7,0,High,Rainy,Good,Low,96.56
+Oxygen to Chawkbazar,6.2,16,1,High,Clear,Average,Medium,37.83
+New Market to Bahaddarhat,5.8,7,0,Medium,Rainy,Average,Medium,29.22
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Average,Medium,47.97
+GEC Circle to Agrabad,6.5,11,0,Medium,Clear,Poor,Low,29.45
+Nasirabad to EPZ,11.5,17,1,Medium,Clear,Good,Medium,44.88
+AK Khan to New Market,9.5,13,0,Severe,Clear,Average,High,70.46
+New Market to Bahaddarhat,5.8,11,0,Medium,Rainy,Average,Medium,28.87
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Good,Medium,23.89
+Muradpur to Patenga,18.0,14,0,Medium,Clear,Good,High,65.36
+Bahaddarhat to Agrabad,9.0,8,1,High,Clear,Average,Medium,54.82
+GEC Circle to Agrabad,6.5,17,1,Medium,Clear,Good,Medium,27.6
+Bahaddarhat to Agrabad,9.0,18,1,Medium,Cloudy,Good,Medium,36.13
+Bahaddarhat to Agrabad,9.0,7,0,Low,Clear,Average,Low,29.34
+Oxygen to Chawkbazar,6.2,22,0,High,Clear,Average,Low,29.54
+GEC Circle to Agrabad,6.5,14,0,Low,Clear,Poor,High,26.33
+Bahaddarhat to Agrabad,9.0,14,0,Medium,,Average,Medium,44.79
+Nasirabad to EPZ,11.5,20,0,Low,Clear,Good,Medium,32.8
+Nasirabad to EPZ,11.5,9,1,High,Clear,Poor,High,86.6
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Rainy,,Low,45.77
+GEC Circle to Agrabad,6.5,6,0,Medium,Clear,Average,Low,27.49
+GEC Circle to Agrabad,6.5,13,0,Severe,Clear,Average,Medium,47.86
+GEC Circle to Agrabad,6.5,10,1,High,Heavy Rain,Good,Medium,52.45
+2 No. Gate to Halishahar,7.5,11,0,Medium,Clear,Poor,High,37.71
+AK Khan to New Market,9.5,16,1,High,Clear,Good,Low,45.91
+Oxygen to Chawkbazar,6.2,17,1,Medium,Clear,Average,Low,26.81
+AK Khan to New Market,9.5,8,1,Medium,Clear,Average,High,47.16
+Muradpur to Patenga,18.0,16,1,Severe,Clear,Average,Medium,152.42
+Oxygen to Chawkbazar,6.2,11,0,Low,Rainy,Good,Medium,22.68
+Oxygen to Chawkbazar,6.2,14,0,Low,Clear,Good,High,18.56
+Oxygen to Chawkbazar,6.2,18,1,High,Cloudy,Average,Low,39.6
+Oxygen to Chawkbazar,6.2,6,0,Medium,Rainy,Average,Medium,29.85
+AK Khan to New Market,9.5,8,1,Low,Rainy,Poor,Medium,51.12
+Nasirabad to EPZ,11.5,22,0,Medium,Cloudy,Good,Medium,41.91
+Muradpur to Patenga,18.0,20,0,Medium,Clear,Average,Medium,75.08
+AK Khan to New Market,9.5,7,0,Low,Cloudy,Good,Low,27.72
+2 No. Gate to Halishahar,7.5,17,1,Low,Clear,Average,Medium,25.37
+Bahaddarhat to Agrabad,9.0,13,0,Low,Cloudy,Good,Medium,26.37
+Muradpur to Patenga,18.0,6,0,Low,Rainy,Good,Low,59.39
+Muradpur to Patenga,18.0,18,1,High,Rainy,Average,Medium,134.47
+2 No. Gate to Halishahar,7.5,6,0,Severe,Heavy Rain,Good,Medium,67.22
+Muradpur to Patenga,18.0,15,0,,Rainy,Good,Medium,102.58
+AK Khan to New Market,9.5,9,1,High,Cloudy,Average,High,65.37
+Oxygen to Chawkbazar,6.2,9,1,Medium,Clear,Average,High,29.43
+Bahaddarhat to Agrabad,9.0,17,1,Medium,Clear,Poor,Medium,50.1
+Muradpur to Patenga,18.0,21,0,Medium,Clear,Average,Medium,75.95
+New Market to Bahaddarhat,5.8,20,0,Medium,Clear,Poor,Medium,27.02
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Good,Medium,23.88
+AK Khan to New Market,9.5,9,1,High,Clear,Average,Medium,60.16
+GEC Circle to Agrabad,6.5,7,0,Medium,Clear,Average,Medium,28.35
+2 No. Gate to Halishahar,7.5,13,0,High,Clear,Poor,High,49.32
+Nasirabad to EPZ,11.5,8,1,Medium,Rainy,Good,High,62.03
+New Market to Bahaddarhat,5.8,13,0,Medium,Clear,Average,High,27.4
+Nasirabad to EPZ,11.5,21,0,Severe,Clear,Average,Low,80.52
+AK Khan to New Market,9.5,22,0,High,Rainy,Good,Medium,54.09
+Muradpur to Patenga,18.0,21,0,Low,Clear,Good,Low,47.76
+New Market to Bahaddarhat,5.8,7,0,High,Rainy,Good,High,35.46
+GEC Circle to Agrabad,6.5,19,1,Medium,Cloudy,Average,Low,28.72
+Bahaddarhat to Agrabad,9.0,18,1,High,Clear,Average,High,59.9
+Oxygen to Chawkbazar,6.2,7,0,Medium,,Average,Low,25.19
+Bahaddarhat to Agrabad,9.0,17,1,High,Cloudy,Average,High,58.36
+AK Khan to New Market,9.5,14,0,Low,Cloudy,Average,Medium,32.72
+Bahaddarhat to Agrabad,9.0,21,0,High,Cloudy,Poor,High,61.95
+Nasirabad to EPZ,11.5,16,1,Medium,Clear,Good,Medium,47.47
+Nasirabad to EPZ,11.5,10,1,Low,Cloudy,Poor,High,56.4
+GEC Circle to Agrabad,6.5,10,1,Severe,Clear,Poor,Medium,60.33
+Nasirabad to EPZ,11.5,7,0,,Clear,Average,High,39.41
+Oxygen to Chawkbazar,6.2,13,0,Low,Clear,Good,Medium,16.59
+AK Khan to New Market,9.5,19,1,High,Clear,Poor,Medium,65.74
+Bahaddarhat to Agrabad,9.0,14,0,High,Clear,Average,High,51.1
+GEC Circle to Agrabad,6.5,19,1,Medium,Clear,Good,High,29.12
+Muradpur to Patenga,18.0,10,1,Medium,Clear,Good,Medium,69.74
+Bahaddarhat to Agrabad,9.0,9,1,Low,Cloudy,Average,Medium,33.1
+2 No. Gate to Halishahar,7.5,22,0,Medium,,Average,Low,36.09
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,,High,36.24
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Poor,Medium,24.83
+GEC Circle to Agrabad,6.5,13,0,Medium,Clear,Good,Medium,22.71
+New Market to Bahaddarhat,5.8,10,1,Severe,,Good,Medium,43.06
+Muradpur to Patenga,18.0,20,0,Medium,Clear,Good,Low,59.27
+Oxygen to Chawkbazar,6.2,14,0,Medium,Clear,Good,Low,20.25
+Nasirabad to EPZ,11.5,12,0,Medium,Rainy,Good,Medium,49.62
+GEC Circle to Agrabad,6.5,18,1,Low,Cloudy,Good,Low,22.89
+New Market to Bahaddarhat,5.8,12,0,Medium,Clear,Poor,Medium,28.3
+New Market to Bahaddarhat,5.8,20,0,,Clear,Average,Low,22.53
+Muradpur to Patenga,18.0,13,0,Medium,Rainy,Good,Low,73.59
+Muradpur to Patenga,18.0,15,0,Medium,Cloudy,Average,High,81.92
+Nasirabad to EPZ,11.5,7,0,Low,Cloudy,Good,Low,35.56
+Nasirabad to EPZ,11.5,18,1,Severe,Clear,Good,Medium,80.17
+Oxygen to Chawkbazar,6.2,22,0,Medium,Cloudy,Poor,Medium,32.34
+Bahaddarhat to Agrabad,9.0,16,1,High,Clear,Poor,Low,63.72
+Nasirabad to EPZ,11.5,8,1,Medium,Cloudy,Average,Medium,51.9
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Average,Medium,27.69
+Muradpur to Patenga,18.0,19,1,Medium,Cloudy,Average,High,93.52
+AK Khan to New Market,9.5,17,1,High,Cloudy,Poor,High,73.89
+GEC Circle to Agrabad,6.5,9,1,High,Cloudy,Poor,Medium,49.69
+AK Khan to New Market,9.5,17,1,Medium,Clear,Average,Low,40.22
+GEC Circle to Agrabad,6.5,15,0,Medium,Clear,Poor,Medium,30.92
+Oxygen to Chawkbazar,6.2,19,1,High,Rainy,Average,Medium,46.25
+2 No. Gate to Halishahar,7.5,10,1,High,Clear,Average,High,47.09
+New Market to Bahaddarhat,5.8,7,0,Medium,Clear,Average,Medium,21.94
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Good,Medium,32.84
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Clear,Average,Low,39.92
+Muradpur to Patenga,18.0,7,0,Medium,Clear,Average,Low,67.64
+Oxygen to Chawkbazar,6.2,22,0,Low,Heavy Rain,Good,Medium,25.78
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Average,Medium,39.65
+2 No. Gate to Halishahar,7.5,10,1,Severe,Clear,Average,Medium,60.9
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Average,High,27.6
+Nasirabad to EPZ,11.5,6,0,Low,Clear,Average,Medium,36.28
+New Market to Bahaddarhat,5.8,8,1,High,Clear,Average,High,38.66
+Bahaddarhat to Agrabad,9.0,14,0,High,Cloudy,Average,High,52.12
+GEC Circle to Agrabad,6.5,15,0,Medium,Cloudy,Average,Medium,25.96
+GEC Circle to Agrabad,6.5,10,1,Medium,Clear,Good,Medium,24.37
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Good,Medium,39.62
+Muradpur to Patenga,18.0,12,0,Low,Clear,Good,Low,52.03
+GEC Circle to Agrabad,6.5,7,0,Low,Rainy,Average,Medium,25.98
+Muradpur to Patenga,18.0,21,0,Low,Clear,Poor,High,78.06
+Bahaddarhat to Agrabad,9.0,11,0,High,Clear,Average,High,51.65
+New Market to Bahaddarhat,5.8,9,1,High,Rainy,Good,High,40.35
+2 No. Gate to Halishahar,7.5,12,0,Low,Rainy,Good,Medium,25.93
+Oxygen to Chawkbazar,6.2,21,0,High,Clear,Good,Medium,28.79
+Oxygen to Chawkbazar,6.2,19,1,High,Clear,Average,Medium,38.12
+GEC Circle to Agrabad,6.5,7,0,Low,Cloudy,Good,Medium,19.36
+New Market to Bahaddarhat,5.8,17,1,Low,Clear,Good,Medium,19.63
+Muradpur to Patenga,18.0,13,0,Medium,Clear,Average,Medium,72.61
+Nasirabad to EPZ,11.5,16,1,Medium,Cloudy,Average,High,59.7
+New Market to Bahaddarhat,5.8,17,1,Medium,Clear,Good,Low,22.8
+Bahaddarhat to Agrabad,9.0,20,0,Low,Cloudy,Average,High,31.47
+AK Khan to New Market,9.5,7,0,Low,Cloudy,Good,High,28.88
+AK Khan to New Market,9.5,22,0,Low,Cloudy,Average,Low,29.85
+2 No. Gate to Halishahar,7.5,9,1,Medium,Heavy Rain,Poor,Medium,59.58
+Muradpur to Patenga,18.0,9,1,Medium,Clear,Average,Medium,87.42
+Oxygen to Chawkbazar,6.2,20,0,Low,Cloudy,Good,Medium,19.15
+New Market to Bahaddarhat,5.8,6,0,Low,Clear,Good,High,18.83
+Bahaddarhat to Agrabad,9.0,14,0,Severe,Cloudy,Average,High,67.53
+AK Khan to New Market,9.5,9,1,High,Clear,Average,Low,58.74
+Bahaddarhat to Agrabad,9.0,18,1,Severe,Clear,Good,High,68.76
+New Market to Bahaddarhat,5.8,6,0,Low,Rainy,Average,Medium,22.99
+2 No. Gate to Halishahar,7.5,10,1,Medium,Cloudy,Poor,Low,39.37
+Oxygen to Chawkbazar,6.2,8,1,Medium,Rainy,Good,Low,30.14
+Oxygen to Chawkbazar,6.2,12,0,Medium,Rainy,Good,Medium,28.69
+Oxygen to Chawkbazar,6.2,7,0,Medium,Clear,Poor,High,33.56
+GEC Circle to Agrabad,6.5,11,0,Low,Rainy,Average,Medium,24.33
+New Market to Bahaddarhat,5.8,10,1,Medium,Cloudy,Average,Low,25.58
+New Market to Bahaddarhat,5.8,19,1,Medium,Clear,Average,High,29.66
+2 No. Gate to Halishahar,7.5,8,1,Severe,Cloudy,Average,Medium,62.69
+Muradpur to Patenga,18.0,14,0,Low,Clear,Poor,Low,66.86
+GEC Circle to Agrabad,6.5,14,0,High,Clear,Average,Medium,35.46
+AK Khan to New Market,9.5,9,1,Medium,Rainy,Good,Medium,49.17
+Nasirabad to EPZ,11.5,7,0,,Cloudy,Average,Medium,46.46
+New Market to Bahaddarhat,5.8,22,0,Low,Clear,Good,High,15.71
+Muradpur to Patenga,18.0,17,1,High,Cloudy,Poor,Medium,131.31
+Oxygen to Chawkbazar,6.2,10,1,High,Clear,Poor,Medium,44.15
+AK Khan to New Market,9.5,10,1,High,Rainy,Good,Low,61.21
+2 No. Gate to Halishahar,7.5,22,0,High,Clear,Average,High,42.32
+Nasirabad to EPZ,11.5,14,0,Medium,Cloudy,Good,Low,38.55
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Rainy,Poor,Low,49.46
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Poor,Low,48.06
+Muradpur to Patenga,18.0,18,1,High,Clear,Average,High,119.32
+New Market to Bahaddarhat,5.8,16,1,Medium,Clear,Average,Medium,28.02
+New Market to Bahaddarhat,5.8,19,1,Medium,Rainy,Average,High,34.47
+New Market to Bahaddarhat,5.8,12,0,Medium,Rainy,Average,Medium,29.77
+Oxygen to Chawkbazar,6.2,15,0,Medium,Cloudy,Average,Medium,28.02
+Nasirabad to EPZ,11.5,22,0,Low,Clear,Good,Medium,31.69
+Bahaddarhat to Agrabad,9.0,12,0,Low,Rainy,Average,Medium,37.51
+AK Khan to New Market,9.5,7,0,Low,Clear,Average,Low,30.27
+Oxygen to Chawkbazar,6.2,6,0,Medium,Clear,Good,Low,20.45
+2 No. Gate to Halishahar,7.5,21,0,Medium,Clear,Poor,High,35.32
+Muradpur to Patenga,18.0,7,0,Medium,Heavy Rain,Average,Medium,112.23
+Bahaddarhat to Agrabad,9.0,22,0,Low,Clear,Poor,Low,32.09
+AK Khan to New Market,9.5,10,1,Medium,Clear,Average,Medium,43.62
+Muradpur to Patenga,18.0,11,0,High,Cloudy,Poor,Medium,116.24
+GEC Circle to Agrabad,6.5,19,1,Severe,Clear,Average,Medium,52.45
+Bahaddarhat to Agrabad,9.0,15,0,Low,Clear,Poor,Medium,33.47
+Nasirabad to EPZ,11.5,18,1,Severe,Clear,Average,Medium,92.07
+GEC Circle to Agrabad,6.5,14,0,Medium,Clear,Good,High,24.59
+AK Khan to New Market,9.5,11,0,Medium,Clear,Average,Medium,37.47
+New Market to Bahaddarhat,5.8,6,0,Low,Rainy,Average,Low,21.99
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Average,High,52.56
+Muradpur to Patenga,18.0,19,1,Medium,Clear,Good,Low,75.13
+AK Khan to New Market,9.5,7,0,High,Clear,Poor,Medium,59.05
+Bahaddarhat to Agrabad,9.0,9,1,High,Clear,Poor,High,66.47
+2 No. Gate to Halishahar,7.5,16,1,High,,Good,Medium,43.91
+New Market to Bahaddarhat,5.8,11,0,Medium,,Poor,Low,26.43
+GEC Circle to Agrabad,6.5,11,0,High,Cloudy,Good,Low,30.42
+2 No. Gate to Halishahar,7.5,12,0,Low,Heavy Rain,Good,Medium,29.77
+New Market to Bahaddarhat,5.8,18,1,High,Clear,Average,High,39.28
+Oxygen to Chawkbazar,6.2,13,0,Medium,Rainy,Good,Low,27.25
+Oxygen to Chawkbazar,6.2,20,0,Low,Clear,Average,Low,17.69
+GEC Circle to Agrabad,6.5,13,0,Low,Heavy Rain,Good,High,30.15
+AK Khan to New Market,9.5,8,1,Medium,Clear,Average,Low,42.21
+Bahaddarhat to Agrabad,9.0,13,0,High,Clear,Good,Medium,43.27
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Clear,Average,Medium,40.41
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Clear,Average,High,47.94
+Oxygen to Chawkbazar,6.2,6,0,Medium,Rainy,Good,Medium,27.22
+2 No. Gate to Halishahar,7.5,13,0,Medium,Clear,Poor,Medium,34.6
+GEC Circle to Agrabad,6.5,18,1,Medium,Clear,Average,High,33.15
+Nasirabad to EPZ,11.5,21,0,Medium,Cloudy,Average,Medium,47.12
+Oxygen to Chawkbazar,6.2,17,1,Medium,Cloudy,Average,Medium,29.03
+GEC Circle to Agrabad,6.5,9,1,High,Clear,Average,Medium,39.36
+Muradpur to Patenga,18.0,18,1,Medium,Clear,Average,Low,76.87
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Heavy Rain,Good,Medium,56.37
+New Market to Bahaddarhat,5.8,22,0,Low,Rainy,Good,High,21.57
+AK Khan to New Market,9.5,12,0,Low,Cloudy,Good,Medium,29.42
+New Market to Bahaddarhat,5.8,6,0,,Clear,Good,Low,24.89
+Bahaddarhat to Agrabad,9.0,9,1,High,Cloudy,Average,Medium,56.7
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Rainy,Good,Medium,40.62
+AK Khan to New Market,9.5,15,0,Severe,Clear,Average,Medium,66.07
+Oxygen to Chawkbazar,6.2,22,0,Low,Heavy Rain,Average,High,30.6
+Nasirabad to EPZ,11.5,15,0,Severe,Cloudy,Average,Medium,86.65
+Muradpur to Patenga,18.0,6,0,Low,Clear,Good,Medium,50.76
+2 No. Gate to Halishahar,7.5,17,1,Severe,Heavy Rain,Poor,Medium,104.03
+GEC Circle to Agrabad,6.5,22,0,Low,Clear,Good,Medium,19.77
+Oxygen to Chawkbazar,6.2,6,0,High,Clear,Good,Medium,30.38
+Oxygen to Chawkbazar,6.2,18,1,Low,Clear,Good,High,20.4
+New Market to Bahaddarhat,5.8,17,1,High,Rainy,Good,Low,36.71
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Good,Medium,49.18
+Nasirabad to EPZ,11.5,7,0,High,Cloudy,Good,Low,52.92
+New Market to Bahaddarhat,5.8,7,0,Low,Clear,Poor,High,23.54
+New Market to Bahaddarhat,5.8,16,1,High,Cloudy,Poor,Medium,45.01
+New Market to Bahaddarhat,5.8,19,1,High,Clear,Good,Medium,33.47
+AK Khan to New Market,9.5,8,1,Low,Clear,Poor,Medium,39.07
+Nasirabad to EPZ,11.5,12,0,Low,Cloudy,Average,Low,36.05
+Bahaddarhat to Agrabad,9.0,6,0,Medium,Rainy,Poor,Low,47.3
+New Market to Bahaddarhat,5.8,19,1,Severe,Clear,Average,Low,43.28
+Muradpur to Patenga,18.0,17,1,High,Clear,Poor,Medium,124.76
+Bahaddarhat to Agrabad,9.0,19,1,Severe,Rainy,Good,Low,74.64
+GEC Circle to Agrabad,6.5,8,1,High,Cloudy,Good,Low,36.68
+GEC Circle to Agrabad,6.5,12,0,Medium,Clear,Average,Low,25.47
+Oxygen to Chawkbazar,6.2,7,0,Low,Rainy,Good,Medium,21.32
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Rainy,Average,Low,47.83
+AK Khan to New Market,9.5,12,0,High,Heavy Rain,Average,Medium,71.82
+GEC Circle to Agrabad,6.5,22,0,Medium,Clear,Poor,High,33.24
+Nasirabad to EPZ,11.5,11,0,Medium,Rainy,Average,Medium,57.93
+Muradpur to Patenga,18.0,11,0,Low,Rainy,Good,Medium,63.99
+New Market to Bahaddarhat,5.8,11,0,High,Clear,Poor,Low,34.7
+AK Khan to New Market,9.5,16,1,Medium,Clear,Good,Medium,39.71
+GEC Circle to Agrabad,6.5,19,1,High,Clear,Good,Medium,36.87
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Good,Medium,48.32
+2 No. Gate to Halishahar,7.5,10,1,High,Cloudy,Good,Low,41.52
+Muradpur to Patenga,18.0,16,1,High,Cloudy,Average,High,120.18
+AK Khan to New Market,9.5,8,1,Medium,Clear,Average,High,46.66
+Nasirabad to EPZ,11.5,8,1,High,Heavy Rain,Good,High,97.85
+Nasirabad to EPZ,11.5,12,0,Medium,Clear,Good,Medium,40.87
+Nasirabad to EPZ,11.5,18,1,Severe,Clear,Average,Low,86.83
+New Market to Bahaddarhat,5.8,17,1,Medium,Rainy,Good,High,29.94
+2 No. Gate to Halishahar,7.5,12,0,Medium,Clear,Good,High,26.51
+AK Khan to New Market,9.5,7,0,Medium,Cloudy,Average,High,41.93
+AK Khan to New Market,9.5,9,1,Medium,Clear,Average,Low,38.77
+2 No. Gate to Halishahar,7.5,16,1,High,Clear,Good,High,46.12
+GEC Circle to Agrabad,6.5,13,0,Medium,Rainy,Good,High,28.68
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Good,High,20.48
+Nasirabad to EPZ,11.5,11,0,Low,Clear,Good,High,37.3
+Muradpur to Patenga,18.0,22,0,High,Clear,Average,High,107.88
+Muradpur to Patenga,18.0,18,1,Low,Clear,Average,Medium,65.21
+Nasirabad to EPZ,11.5,18,1,High,Clear,Average,High,77.31
+GEC Circle to Agrabad,6.5,7,0,Severe,Cloudy,Average,High,51.1
+GEC Circle to Agrabad,6.5,22,0,High,Clear,Average,Low,32.08
+New Market to Bahaddarhat,5.8,16,1,High,Heavy Rain,Average,High,56.54
+New Market to Bahaddarhat,5.8,14,0,Low,Cloudy,Average,Low,18.13
+2 No. Gate to Halishahar,7.5,13,0,Low,Rainy,Good,Medium,27.98
+New Market to Bahaddarhat,5.8,6,0,Medium,Clear,Good,Medium,20.86
+Bahaddarhat to Agrabad,9.0,22,0,Medium,Clear,Poor,Medium,38.69
+Muradpur to Patenga,18.0,17,1,Severe,Clear,Good,High,136.59
+Nasirabad to EPZ,11.5,18,1,High,Cloudy,Average,High,76.71
+Muradpur to Patenga,18.0,16,1,High,Clear,Poor,Medium,127.59
+Muradpur to Patenga,18.0,20,0,High,Clear,Average,Low,90.46
+New Market to Bahaddarhat,5.8,10,1,Severe,Clear,Good,Medium,41.09
+Oxygen to Chawkbazar,6.2,8,1,Medium,Rainy,Average,High,35.31
+Nasirabad to EPZ,11.5,13,0,High,Clear,Good,Medium,57.19
+AK Khan to New Market,9.5,9,1,Severe,Clear,Average,Low,68.47
+GEC Circle to Agrabad,6.5,15,0,High,Clear,Average,Medium,32.88
+AK Khan to New Market,9.5,21,0,Medium,Cloudy,Poor,High,45.58
+New Market to Bahaddarhat,5.8,9,1,High,Heavy Rain,Average,Medium,51.67
+2 No. Gate to Halishahar,7.5,7,0,Low,Clear,Good,Medium,19.24
+Nasirabad to EPZ,11.5,8,1,High,Clear,Average,Medium,70.87
+AK Khan to New Market,9.5,17,1,Medium,Clear,Good,Medium,40.46
+Bahaddarhat to Agrabad,9.0,11,0,Low,Clear,Poor,Medium,38.34
+AK Khan to New Market,9.5,14,0,Low,Rainy,Good,Medium,34.5
+AK Khan to New Market,9.5,8,1,Medium,Cloudy,Poor,Medium,54.31
+Muradpur to Patenga,18.0,8,1,High,Clear,Average,Low,105.15
+GEC Circle to Agrabad,6.5,10,1,High,,Poor,High,49.34
+2 No. Gate to Halishahar,7.5,17,1,Low,Rainy,Average,Medium,34.61
+Bahaddarhat to Agrabad,9.0,18,1,Severe,Rainy,Average,Medium,86.6
+GEC Circle to Agrabad,6.5,16,1,High,Cloudy,Average,Medium,40.93
+2 No. Gate to Halishahar,7.5,20,0,High,Clear,Good,Medium,37.72
+AK Khan to New Market,9.5,14,0,High,Clear,Good,High,49.13
+Oxygen to Chawkbazar,6.2,13,0,Low,Clear,Average,Medium,20.32
+Oxygen to Chawkbazar,6.2,11,0,Medium,Cloudy,Average,Medium,27.46
+Bahaddarhat to Agrabad,9.0,11,0,Severe,Clear,Average,Medium,62.68
+2 No. Gate to Halishahar,7.5,12,0,Medium,Rainy,Good,Medium,32.8
+Muradpur to Patenga,18.0,22,0,Medium,Clear,Poor,Medium,88.31
+AK Khan to New Market,9.5,10,1,Medium,Cloudy,Average,High,49.26
+Muradpur to Patenga,18.0,16,1,Medium,Cloudy,Good,Medium,79.04
+Muradpur to Patenga,18.0,16,1,Medium,Rainy,Good,Medium,89.22
+Oxygen to Chawkbazar,6.2,6,0,Low,Clear,Average,High,22.52
+Bahaddarhat to Agrabad,9.0,17,1,High,Cloudy,Average,High,61.26
+Oxygen to Chawkbazar,6.2,20,0,Low,Rainy,Poor,High,29.86
+GEC Circle to Agrabad,6.5,20,0,,Cloudy,Good,Medium,19.75
+GEC Circle to Agrabad,6.5,6,0,Low,Clear,Average,High,23.34
+Muradpur to Patenga,18.0,19,1,Severe,Clear,Average,Medium,139.8
+Nasirabad to EPZ,11.5,16,1,High,Cloudy,Average,Low,68.96
+Nasirabad to EPZ,11.5,9,1,Severe,Clear,Average,Medium,91.89
+Bahaddarhat to Agrabad,9.0,12,0,Low,Cloudy,Poor,Medium,35.03
+New Market to Bahaddarhat,5.8,20,0,Medium,Rainy,Average,Medium,28.17
+AK Khan to New Market,9.5,8,1,High,Rainy,Good,High,64.81
+Oxygen to Chawkbazar,6.2,13,0,High,Rainy,Average,Low,37.42
+Nasirabad to EPZ,11.5,10,1,High,Clear,Average,Low,71.12
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Cloudy,Poor,High,45.89
+Nasirabad to EPZ,11.5,8,1,Severe,Rainy,Poor,Medium,131.03
+Muradpur to Patenga,18.0,18,1,High,Clear,Average,Medium,104.03
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Good,High,37.3
+AK Khan to New Market,9.5,13,0,Medium,Clear,Average,Low,32.82
+Muradpur to Patenga,18.0,7,0,Severe,Cloudy,Good,Medium,113.68
+GEC Circle to Agrabad,6.5,22,0,Medium,Clear,Average,High,27.72
+GEC Circle to Agrabad,6.5,14,0,,Clear,Average,Medium,25.36
+Nasirabad to EPZ,11.5,15,0,Medium,Clear,Average,Medium,48.6
+Oxygen to Chawkbazar,6.2,11,0,Medium,Rainy,Average,Medium,28.71
+AK Khan to New Market,9.5,9,1,Low,Rainy,Poor,Low,46.42
+2 No. Gate to Halishahar,7.5,13,0,High,Rainy,Poor,High,61.7
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Average,Low,76.5
+AK Khan to New Market,9.5,9,1,Severe,Clear,Poor,High,95.31
+Oxygen to Chawkbazar,6.2,17,1,Medium,Rainy,Poor,Medium,40.66
+Muradpur to Patenga,18.0,13,0,Low,Rainy,Good,High,62.48
+Muradpur to Patenga,18.0,21,0,Medium,Clear,Poor,Medium,81.18
+2 No. Gate to Halishahar,7.5,12,0,Low,Heavy Rain,Poor,Low,37.55
+Muradpur to Patenga,18.0,6,0,,Clear,Average,Low,70.1
+2 No. Gate to Halishahar,7.5,13,0,Low,Clear,Average,Medium,25.05
+Nasirabad to EPZ,11.5,10,1,Low,Rainy,Poor,High,63.08
+Oxygen to Chawkbazar,6.2,16,1,Severe,Clear,Average,High,53.45
+AK Khan to New Market,9.5,13,0,Medium,Clear,Average,High,39.63
+GEC Circle to Agrabad,6.5,10,1,High,Clear,Average,Medium,39.8
+Nasirabad to EPZ,11.5,18,1,High,Cloudy,Average,Medium,71.37
+Nasirabad to EPZ,11.5,14,0,Medium,Cloudy,Poor,Medium,60.81
+Muradpur to Patenga,18.0,11,0,Medium,Rainy,Average,High,92.3
+Muradpur to Patenga,18.0,10,1,Severe,Rainy,Average,Low,167.98
+Oxygen to Chawkbazar,6.2,20,0,Severe,Rainy,Average,Low,49.39
+Muradpur to Patenga,18.0,12,0,Low,Clear,Good,Low,49.19
+AK Khan to New Market,9.5,12,0,Medium,Cloudy,Poor,High,49.85
+AK Khan to New Market,9.5,18,1,High,Cloudy,Average,Medium,61.92
+GEC Circle to Agrabad,6.5,12,0,Low,Clear,Average,Medium,21.52
+AK Khan to New Market,9.5,12,0,Medium,Clear,Good,Low,34.65
+Muradpur to Patenga,18.0,9,1,High,Cloudy,Poor,Medium,134.22
+AK Khan to New Market,9.5,12,0,High,Clear,Poor,Medium,61.63
+Oxygen to Chawkbazar,6.2,10,1,Severe,Heavy Rain,Poor,Medium,85.13
+AK Khan to New Market,9.5,9,1,High,Cloudy,Poor,Medium,74.68
+Oxygen to Chawkbazar,6.2,9,1,High,Clear,Poor,Low,40.77
+Muradpur to Patenga,18.0,10,1,High,Clear,Average,Medium,111.52
+Oxygen to Chawkbazar,6.2,21,0,Low,Cloudy,Poor,Medium,25.1
+GEC Circle to Agrabad,6.5,22,0,High,Cloudy,Average,Medium,33.93
+Oxygen to Chawkbazar,6.2,22,0,Low,Rainy,Average,Low,22.78
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Average,High,51.58
+GEC Circle to Agrabad,6.5,19,1,Medium,Clear,Poor,Low,33.51
+2 No. Gate to Halishahar,7.5,19,1,High,Rainy,Average,High,62.06
+AK Khan to New Market,9.5,16,1,Severe,Cloudy,Good,Medium,68.88
+AK Khan to New Market,9.5,18,1,High,Rainy,Poor,Low,81.8
+AK Khan to New Market,9.5,15,0,Low,Clear,Average,High,35.58
+Oxygen to Chawkbazar,6.2,7,0,Medium,Rainy,Average,Medium,31.57
+AK Khan to New Market,9.5,8,1,Medium,Clear,Average,High,45.09
+New Market to Bahaddarhat,5.8,19,1,High,Rainy,Poor,High,54.34
+New Market to Bahaddarhat,5.8,11,0,High,Cloudy,,High,34.23
+New Market to Bahaddarhat,5.8,7,0,Medium,Heavy Rain,Good,Low,29.58
+AK Khan to New Market,9.5,14,0,Low,Clear,Good,Medium,27.57
+GEC Circle to Agrabad,6.5,17,1,High,Clear,Average,Medium,41.67
+New Market to Bahaddarhat,5.8,22,0,Medium,Heavy Rain,Good,Medium,31.41
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Average,Low,29.93
+Oxygen to Chawkbazar,6.2,13,0,High,Cloudy,Average,Low,31.52
+New Market to Bahaddarhat,5.8,7,0,High,Clear,Good,Medium,26.19
+GEC Circle to Agrabad,6.5,12,0,Low,Clear,Average,Low,22.22
+AK Khan to New Market,9.5,6,0,High,Heavy Rain,Good,Medium,65.36
+Bahaddarhat to Agrabad,9.0,20,0,Medium,Cloudy,Good,Low,30.42
+Nasirabad to EPZ,11.5,16,1,Severe,Rainy,Average,Medium,112.98
+Nasirabad to EPZ,11.5,19,1,Severe,Heavy Rain,Average,Medium,138.43
+AK Khan to New Market,9.5,8,1,High,Clear,Average,Low,57.69
+New Market to Bahaddarhat,5.8,17,1,High,Clear,Average,Low,32.37
+New Market to Bahaddarhat,5.8,12,0,High,Clear,Average,High,32.51
+GEC Circle to Agrabad,6.5,21,0,Low,Clear,Good,Medium,17.93
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Poor,Medium,53.23
+New Market to Bahaddarhat,5.8,22,0,Medium,Clear,Good,Low,19.43
+New Market to Bahaddarhat,5.8,14,0,Severe,Clear,Average,Medium,42.15
+AK Khan to New Market,9.5,15,0,,Cloudy,Poor,Medium,48.73
+Bahaddarhat to Agrabad,9.0,16,1,Medium,Clear,Poor,Low,43.43
+GEC Circle to Agrabad,6.5,16,1,Low,Clear,Good,Low,19.83
+AK Khan to New Market,9.5,20,0,Low,Clear,Average,Medium,31.68
+New Market to Bahaddarhat,5.8,12,0,Low,Clear,Good,High,19.06
+GEC Circle to Agrabad,6.5,20,0,Low,Cloudy,Average,Low,21.6
+AK Khan to New Market,9.5,19,1,Medium,Heavy Rain,Good,Medium,59.07
+Nasirabad to EPZ,11.5,8,1,Severe,Cloudy,Good,High,91.14
+New Market to Bahaddarhat,5.8,21,0,High,Rainy,Average,Medium,37.06
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Clear,Good,Medium,36.8
+GEC Circle to Agrabad,6.5,14,0,Medium,Clear,Average,Low,25.48
+Muradpur to Patenga,18.0,16,1,,Clear,Good,Low,90.38
+Bahaddarhat to Agrabad,9.0,13,0,Medium,Rainy,Average,Low,42.55
+Bahaddarhat to Agrabad,9.0,8,1,Medium,Cloudy,Good,Medium,39.07
+Muradpur to Patenga,18.0,18,1,Severe,Rainy,Good,Medium,157.12
+New Market to Bahaddarhat,5.8,17,1,Medium,Clear,Good,High,25.29
+Nasirabad to EPZ,11.5,16,1,Severe,Cloudy,Average,Low,91.09
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Rainy,Good,Medium,36.93
+Oxygen to Chawkbazar,6.2,8,1,High,,Good,Medium,36.5
+New Market to Bahaddarhat,5.8,20,0,Low,Rainy,Good,Medium,22.53
+Nasirabad to EPZ,11.5,18,1,Medium,Cloudy,Good,Low,43.1
+2 No. Gate to Halishahar,7.5,11,0,Medium,Cloudy,Average,Medium,32.13
+GEC Circle to Agrabad,6.5,21,0,Low,Cloudy,Average,Low,21.14
+GEC Circle to Agrabad,6.5,10,1,High,Clear,Average,Medium,39.21
+Oxygen to Chawkbazar,6.2,10,1,High,Cloudy,Good,Low,33.84
+2 No. Gate to Halishahar,7.5,21,0,Low,Clear,Good,Low,19.93
+GEC Circle to Agrabad,6.5,19,1,High,Rainy,Good,Medium,43.27
+Bahaddarhat to Agrabad,9.0,17,1,Severe,Clear,Average,Medium,73.32
+Oxygen to Chawkbazar,6.2,19,1,Medium,Clear,Average,Medium,28.67
+New Market to Bahaddarhat,5.8,21,0,Low,Cloudy,Poor,Low,20.31
+GEC Circle to Agrabad,6.5,21,0,Low,Rainy,Average,High,29.8
+2 No. Gate to Halishahar,7.5,17,1,High,Clear,Average,High,50.45
+GEC Circle to Agrabad,6.5,22,0,Medium,Cloudy,Average,Medium,26.94
+Bahaddarhat to Agrabad,9.0,7,0,Medium,Clear,Good,Low,31.56
+GEC Circle to Agrabad,6.5,22,0,Medium,Rainy,Poor,Low,35.79
+GEC Circle to Agrabad,6.5,9,1,Medium,Cloudy,Good,High,31.92
+Muradpur to Patenga,18.0,12,0,Severe,Heavy Rain,Average,High,202.01
+Nasirabad to EPZ,11.5,16,1,Severe,Clear,Average,Medium,92.95
+Muradpur to Patenga,18.0,7,0,Low,,Good,Medium,49.61
+AK Khan to New Market,9.5,16,1,High,Clear,Poor,Low,63.58
+AK Khan to New Market,9.5,14,0,High,Heavy Rain,Average,Medium,74.69
+GEC Circle to Agrabad,6.5,17,1,Medium,Clear,Poor,High,38.52
+Nasirabad to EPZ,11.5,10,1,Medium,Clear,Good,Medium,50.62
+Bahaddarhat to Agrabad,9.0,7,0,Low,Rainy,Good,Medium,31.01
+Oxygen to Chawkbazar,6.2,19,1,Medium,Cloudy,Good,Medium,26.04
+Bahaddarhat to Agrabad,9.0,21,0,Severe,Rainy,Poor,Low,84.48
+Bahaddarhat to Agrabad,9.0,9,1,Medium,Clear,Average,Medium,44.4
+Muradpur to Patenga,18.0,15,0,High,Rainy,Poor,Low,126.86
+Oxygen to Chawkbazar,6.2,18,1,Severe,Clear,Good,Medium,44.64
+Oxygen to Chawkbazar,6.2,19,1,Low,Clear,Average,Medium,23.55
+New Market to Bahaddarhat,5.8,16,1,,Heavy Rain,Average,High,56.8
+Bahaddarhat to Agrabad,9.0,18,1,High,Cloudy,Average,Low,55.38
+2 No. Gate to Halishahar,7.5,20,0,High,Clear,Average,Medium,39.8
+New Market to Bahaddarhat,5.8,11,0,High,Cloudy,Average,Medium,33.56
+New Market to Bahaddarhat,5.8,8,1,Severe,Clear,Poor,High,57.8
+Muradpur to Patenga,18.0,16,1,Medium,Clear,Average,Low,75.65
+2 No. Gate to Halishahar,7.5,22,0,Low,Clear,Good,Medium,19.9
+Bahaddarhat to Agrabad,9.0,19,1,High,Clear,Average,Low,54.45
+Nasirabad to EPZ,11.5,7,0,Low,Clear,Good,Medium,32.15
+AK Khan to New Market,9.5,22,0,Low,Cloudy,Average,Low,29.97
+AK Khan to New Market,9.5,20,0,High,Rainy,Average,Medium,63.02
+2 No. Gate to Halishahar,7.5,9,1,High,Cloudy,Poor,High,61.38
+2 No. Gate to Halishahar,7.5,18,1,Medium,Rainy,Average,Low,42.37
+Nasirabad to EPZ,11.5,13,0,Medium,Heavy Rain,Average,Medium,68.72
+AK Khan to New Market,9.5,9,1,Low,Clear,Good,Medium,33.41
+Nasirabad to EPZ,11.5,9,1,High,Rainy,Good,Medium,75.74
+Bahaddarhat to Agrabad,9.0,15,0,Medium,Clear,Good,High,32.78
+New Market to Bahaddarhat,5.8,18,1,High,Clear,Average,Medium,38.06
+2 No. Gate to Halishahar,7.5,22,0,Medium,Cloudy,Good,Low,24.97
+New Market to Bahaddarhat,5.8,17,1,Medium,Cloudy,Average,Medium,27.14
+Oxygen to Chawkbazar,6.2,16,1,High,Rainy,Average,High,50.15
+2 No. Gate to Halishahar,7.5,12,0,Medium,Heavy Rain,Poor,Low,49.45
+Bahaddarhat to Agrabad,9.0,12,0,High,Rainy,Poor,Low,63.98
+AK Khan to New Market,9.5,6,0,Medium,Clear,Average,Medium,42.19
+Bahaddarhat to Agrabad,9.0,9,1,Severe,Clear,Average,Low,69.91
+Bahaddarhat to Agrabad,9.0,10,1,High,Clear,Good,High,53.8
+Muradpur to Patenga,18.0,19,1,Medium,Rainy,Good,Medium,83.94
+Bahaddarhat to Agrabad,9.0,15,0,High,Clear,Average,High,51.04
+GEC Circle to Agrabad,6.5,14,0,Medium,Cloudy,Average,High,30.52
+Oxygen to Chawkbazar,6.2,13,0,Medium,Clear,Good,High,21.43
+Muradpur to Patenga,18.0,6,0,Medium,Clear,Good,Medium,69.9
+2 No. Gate to Halishahar,7.5,14,0,Low,Cloudy,Good,High,23.93
+AK Khan to New Market,9.5,20,0,Low,Clear,Average,High,31.41
+Muradpur to Patenga,18.0,14,0,Medium,Clear,Average,Medium,71.69
+New Market to Bahaddarhat,5.8,14,0,Medium,Rainy,Good,Medium,25.34
+Nasirabad to EPZ,11.5,13,0,Medium,Rainy,Good,High,53.7
+GEC Circle to Agrabad,6.5,16,1,Medium,Clear,Good,Low,26.51
+Nasirabad to EPZ,11.5,11,0,Medium,Clear,Good,Low,35.99
+Nasirabad to EPZ,11.5,10,1,Medium,Cloudy,Average,Medium,54.73
+Oxygen to Chawkbazar,6.2,20,0,Medium,Cloudy,Good,Low,22.3
+AK Khan to New Market,9.5,10,1,High,Clear,Good,Low,49.2
+AK Khan to New Market,9.5,13,0,Low,Clear,Good,Medium,26.15
+Oxygen to Chawkbazar,6.2,20,0,Medium,Clear,Average,High,29.3
+New Market to Bahaddarhat,5.8,7,0,Medium,Clear,Average,Low,23.42
+2 No. Gate to Halishahar,7.5,19,1,High,Cloudy,Poor,High,61.2
+Nasirabad to EPZ,11.5,22,0,Medium,Clear,Poor,Medium,58.24
+GEC Circle to Agrabad,6.5,7,0,Low,Cloudy,Poor,Medium,26.0
+Nasirabad to EPZ,11.5,12,0,Low,Cloudy,Average,Low,35.69
+Nasirabad to EPZ,11.5,16,1,Medium,Clear,Average,Medium,52.28
+Nasirabad to EPZ,11.5,9,1,High,Clear,Poor,Medium,78.06
+Nasirabad to EPZ,11.5,19,1,High,Clear,Good,Medium,61.12
+2 No. Gate to Halishahar,7.5,19,1,High,Clear,Good,Low,40.32
+Oxygen to Chawkbazar,6.2,7,0,High,Clear,Average,Low,30.82
+GEC Circle to Agrabad,6.5,9,1,High,Rainy,Average,Low,45.34
+GEC Circle to Agrabad,6.5,13,0,Low,Clear,Poor,Medium,24.58
+AK Khan to New Market,9.5,17,1,High,Clear,Average,Medium,59.06
+2 No. Gate to Halishahar,7.5,11,0,High,Clear,Good,Low,34.84
+AK Khan to New Market,9.5,22,0,Medium,Cloudy,Average,Medium,39.48
+Oxygen to Chawkbazar,6.2,22,0,Medium,Cloudy,Average,High,26.1
+Oxygen to Chawkbazar,6.2,18,1,Medium,Cloudy,Poor,Medium,34.48
+Oxygen to Chawkbazar,6.2,18,1,Severe,Cloudy,Poor,High,66.4
+GEC Circle to Agrabad,6.5,11,0,Medium,Rainy,Poor,Low,35.68
+AK Khan to New Market,9.5,11,0,High,Rainy,,Low,59.9
+Bahaddarhat to Agrabad,9.0,20,0,Low,Clear,Good,High,30.78
+2 No. Gate to Halishahar,7.5,8,1,Medium,Heavy Rain,Average,Medium,52.01
+New Market to Bahaddarhat,5.8,11,0,High,Rainy,Average,High,40.17
+Muradpur to Patenga,18.0,20,0,Low,Clear,Poor,High,71.66
+Muradpur to Patenga,18.0,17,1,Severe,Cloudy,Good,Medium,134.93
+Muradpur to Patenga,18.0,15,0,High,Clear,Good,Low,86.23
+New Market to Bahaddarhat,5.8,6,0,High,Clear,Average,High,31.9
+Muradpur to Patenga,18.0,19,1,Medium,Clear,Average,High,90.44
+Bahaddarhat to Agrabad,9.0,11,0,Medium,Heavy Rain,Poor,High,66.35
+AK Khan to New Market,9.5,15,0,High,Rainy,Poor,High,76.72
+Nasirabad to EPZ,11.5,7,0,Low,Heavy Rain,Average,Low,51.94
+New Market to Bahaddarhat,5.8,16,1,Severe,Rainy,Good,Medium,50.22

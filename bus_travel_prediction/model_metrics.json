@@ -1,0 +1,7 @@
+{
+  "mae": 2.71,
+  "rmse": 4.71,
+  "r2": 0.9666,
+  "test_rows": 500,
+  "training_rows": 2000
+}
